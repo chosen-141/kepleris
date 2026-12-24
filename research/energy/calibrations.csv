@@ -1,0 +1,5 @@
+file,sha256,url
+vega.fits,60aebf5c193223f69061cd176d6309730c3210051fffad0dd6ad44475199ceaa,https://ssb.stsci.edu/trds/calspec/alpha_lyr_stis_011.fits
+tess.xml,be517b2135733f16b01aea75c01f61b50752d634f3ae33d6c09965979ad49038,https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=TESS/TESS.Red
+stassun.pdf,a4219def821de08e1059caecac23aa9bbdb754509e4c565843092113ae087a93,https://arxiv.org/pdf/1706.00495
+tess.txt,0751093d8e3384719ead1d1e82bc6423d97c52e602d80fa11176112d0b541928,https://heasarc.gsfc.nasa.gov/docs/tess/data/tess-response-function-v2.0.csv
