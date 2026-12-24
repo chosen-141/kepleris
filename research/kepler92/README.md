@@ -25,7 +25,7 @@ For each TESS signal we drew 40,000 uniform phase shifts, keeping those away fro
 
 ### How much could TESS have recovered?
 
-A nominal 99th-percentile threshold of 182.9 ppm comes from alternating matched phase draws for the trial. By linearity a box exactly filling each interior multiplies no fitted shoulder term and adds its full depth. The [box sensitivity calculation](power.csv) crosses this threshold in 124/3,602 cases at 27.57 ppm.
+A nominal 99th-percentile threshold of 182.9 ppm comes from alternating matched phase draws for the trial. By linearity a box confined exactly to each interior leaves the shoulders unchanged and adds its full depth. The [box sensitivity calculation](power.csv) crosses this threshold in 124/3,602 cases at 27.57 ppm.
 
 We also [injected trapezoids](injection.csv) into the actual normalized cadences at 1,024 additional matched offsets. Each has 10% ingress and egress, with seven samples per exposure. We refitted all 11 local lines at each offset. The blank control exceeded threshold 9 times. With exactly centered signals, **25/1,024** passed, with a mean measured increment of 24.8 ppm. Allowing timing drift from the Kepler resampling below yielded **9/1,024**. Dips drifting into the baseline shoulders can even bias the estimated depth downwards. These are conditional sensitivity tests on the same TESS exposures, without a pipeline transfer model. A weak result here cannot exclude a real signal.
 
@@ -37,6 +37,12 @@ We also [injected trapezoids](injection.csv) into the actual normalized cadences
 - **Nearby periods.** We tried [205,056 fixed-duration folds](placebos.json) from 19 to 23 days on the same Kepler data. Of 195,434 with at least 35 usable events, two match or beat the trial mean depth times the square root of event count. No inverted fold reaches that threshold. One fold samples the selected peak at 21.405 days. The other, at **21.615 days**, gives 32.6 ± 7.1 ppm and still gives 31.3 ± 7.6 ppm in 33 windows separated from the original centers by more than three durations. Its [TESS value](alternate.csv) is −57 ± 104 ppm. This is a real ambiguity in these data. Counting these correlated grid cells cannot measure a survey-wide false alarm rate.
 - **Slow variability.** A [Lomb–Scargle scan](variability.csv) of 41,283 corrected Kepler cadences with quarter trends, known transits and trial windows removed peaks at 16.31 days over 2–50 days. The two halves peak at 16.52 and 16.36 days. At 21.40466 days the fitted semi-amplitude is just 1.54 ppm. The second and third harmonics show more power. This disfavors a simple coherent stellar sinusoid at the trial period but leaves evolving variability and short correlated excursions unresolved.
 - **Instrument and location.** [Centroids, motion corrections and sky background](auxiliary.csv) show no strong consistent excursion. Position units are millionths of a pixel, sky background is electrons per second. Detector axes change with roll, so inspect the quarter-modulo-four rows. Only [one quarter of pixels](pixels.csv) could be retrieved despite retries. In Q2 the three accepted trial windows average 27 ppm in the full aperture. [Separate extractions](aperture.csv) using the brightest pixels carrying at least half the median aperture flux and the remaining rim give +198 ± 133 and −198 ± 159 ppm. Even b differs considerably between subapertures. These results cannot localize the weak signal or rule out contamination.
+
+### A specific background-source check
+
+A [Gaia DR3 cone search](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=I/355/gaiadr3&-c=289.086060%20%2B41.562958&-c.rs=10) includes the host (2102224661326132864) and source 2102224661321716864. Their catalogue positions at epoch 2016 differ by 10.08 arcseconds. Their G magnitudes of 11.74 and 20.56 imply a faint-source flux fraction of about 296 ppm with full collection in that band. An eclipse removing about 9% of that source's light could mimic the trial depth under these assumptions.
+
+We [rotated each Kepler centroid](location.csv) into east and north using the quarter's aperture WCS. We then measured the out-of-event minus in-event photocenter component toward that faint source. The 43 windows average +39 ± 65 microarcseconds before pointing correction and +36 ± 20 after subtracting POS_CORR. An ideal two-source centroid would move by about +278 microarcseconds for the proposed dip on the faint source. The observed shift disfavors that simple blend. Kepler apertures may clip the contaminant's image, the passbands differ and the control signals show residual systematics. Without a calibrated pixel response this comparison cannot exclude a background eclipse.
 
 ## Independent Keck velocities
 
@@ -59,9 +65,9 @@ Run from the repository root with its Python dependencies installed. The full ca
 
 ```bash
 export OPENBLAS_NUM_THREADS=1
-for run in fixed timing controls pixels velocities sensitivity placebos alternate scale
+for run in fixed timing controls pixels location velocities sensitivity placebos alternate scale
 do
-    python "research/kepler92/$run.py" --cache .cache/kepler92 --full .cache/full || break
+    python "research/kepler92/$run.py" --cache .cache/kepler92 --full .cache/full || exit 1
 done
 python research/kepler92/checks.py
 ```

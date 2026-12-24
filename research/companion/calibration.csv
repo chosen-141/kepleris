@@ -1,0 +1,10 @@
+file,url,sha256
+vega,https://ssb.stsci.edu/trds/calspec/alpha_lyr_stis_011.fits,60aebf5c193223f69061cd176d6309730c3210051fffad0dd6ad44475199ceaa
+ckp00_7000.fits,https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_7000.fits,b0e753298a4d1fb957dd96f529554c997fd498e95f7449c670dfc089e336562d
+ckp00_6750.fits,https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_6750.fits,6319b393d140ce059eeb8d9ecc3be008dfea664fee2bfb5e63a11e21e0c995a6
+ckp00_7250.fits,https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_7250.fits,0f5767ecca56595876fa52533bc9c0a58f1667295f044ec3dc1308974cf17552
+ckp00_7500.fits,https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_7500.fits,533d1523139f48982091604bec8da4a4656f96b3630113c048edea6b92fb6b79
+ckm05_7000.fits,https://ssb.stsci.edu/trds/grid/ck04models/ckm05/ckm05_7000.fits,28970e51766c0b8ab3fe632f91544a4f8191b7f2cddd7bbed2053d4f98d7219c
+J,https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=2MASS/2MASS.J,b4ed648ed9dd575234e84322dac582e34f5cb069f53fcab58cf6e32a9b3cd17f
+H,https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=2MASS/2MASS.H,1d91e40c2943dcdc76226a7cdbbafaf7a23a8bd2a6395c2f14660d105702cf9f
+Ks,https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=2MASS/2MASS.Ks,ac4009af55a5dabbebfc04a40440075d41c36aceb78da3f240a314b8998ec7ac

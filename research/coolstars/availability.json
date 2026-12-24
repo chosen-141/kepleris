@@ -4,16 +4,16 @@
   "eligible_both_sectors": {"104-105": 185, "108-109": 93},
   "search_order": "Sector pair, then increasing TIC",
   "fully_processed_first_n": 63,
-  "search_failure": "After 63 completed files, 92 further retrievals in sequence returned HTTP 503. The batch was stopped and later entries remain pending.",
-  "holdout_photometry_examined": 0,
+  "search_failure": "After 63 completed files, 92 further retrievals in sequence returned HTTP 503. The batch was stopped. Retrieval later recovered and was used to check the measured subset.",
+  "holdout_photometry_examined": 63,
   "download_status": {
-    "SPOC LC S104": "partial",
-    "SPOC LC S105": "HTTP 503 on spot checks",
+    "SPOC LC S104": "63 of 185",
+    "SPOC LC S105": "all 63 selected for validation",
     "SPOC LC S108 S109": "not reached",
-    "SPOC pixel stamps S104 and TESSCut": "HTTP 503",
-    "MAST TIC cone": "complete for 129740457,129764950,117874958",
-    "VSX": "two records via VizieR cones, incomplete for other targets",
-    "direct Gaia and arXiv probes": "HTTP 503",
+    "SPOC pixel stamps": {"S104": [129740457,129764950,117874958,117874959], "S105": [7129303,62301042,117874958,117874959,129764950]},
+    "MAST TIC cone": "complete for 129740457,129764950,117874958,7129303,62301042",
+    "VSX": "three records via VizieR cones, incomplete for other targets",
+    "direct Gaia and arXiv probes": "HTTP 503 on initial attempt",
     "citizen reports, SIMBAD, ExoFOP": "not evaluated"
   }
 }

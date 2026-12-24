@@ -15,7 +15,7 @@ def main():
     args = p.parse_args()
     stars = pd.read_csv(ROOT/'cohort.csv').set_index('tic')
     rows = []
-    for tic in [129740457,129764950,117874958]:
+    for tic in [129740457,129764950,117874958,7129303,62301042]:
         s = stars.loc[tic]
         path = args.cache / f'mast{tic}'
         if not path.exists():

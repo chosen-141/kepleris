@@ -22,6 +22,11 @@ def measure(t, flux, p):
     ls = LombScargle(xx, np.clip(yy,-cap,cap))
     freq, power = ls.autopower(minimum_frequency=.35,maximum_frequency=10,samples_per_peak=10)
     q = 1/freq[power.argmax()]
+    parts = fit_two(t,flux,p,q)
+    return dict(primary=p, second=q, power=power.max(), **parts)
+
+
+def fit_two(t,flux,p,q):
     y = 1e6*(flux/np.median(flux)-1)
     # Comparison uses identical timestamps and simultaneous nuisance regressors.
     fit = np.column_stack([np.ones(len(t)), t-t.mean(), model(t,p), model(t,q)])
@@ -33,7 +38,7 @@ def measure(t, flux, p):
     amp1, amp2 = np.hypot(*beta[2:4]), np.hypot(*beta[8:10])
     # Spectral window at the frequency separation, with the same retained cadences.
     leakage = abs(np.mean(np.exp(2j*np.pi*t[mask]*(1/p-1/q))))
-    return dict(primary=p, second=q, power=power.max(), retained=mask.sum(),
+    return dict(retained=mask.sum(),
                 amp1_ppm=amp1, amp2_ppm=amp2, window=leakage)
 
 
