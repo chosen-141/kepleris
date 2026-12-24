@@ -1,5 +1,7 @@
 # Reproducing KEPLERIS
 
+> **Follow-up** Use [these additional commands](research/full/RUN.md) to reproduce the later 750 light curves, timing fits and benchmarks.
+
 Use a clean clone for reruns. Some programs write to versioned results or research directories. No archive account, GPU, paid service or personal token is required. The reference environment used Python 3.12 on Linux, four CPU equivalents and 16 GiB available memory. Allow several GB for cached files and dependencies.
 
 ## Install and check the released evidence

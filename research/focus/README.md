@@ -1,5 +1,7 @@
 # Three TESS targets under review
 
+> **Follow-up** [Sector 97 images and controls](../rotation/README.md) became available after this study.
+
 **The brightening near BTJD 1341.90 is a published stellar flare.** Two catalogues identify it in the same TESS data. We independently recovered the signal and checked the sky position, nearby stars and later sectors. None of these three stars warrants a new planet or new variable-star claim.
 
 The [input manifest](inputs.csv) fixes 35 SPOC two-minute light curves for the three targets, 12 comparison curves, five target pixel files and four data-validation time series. Each light curve is a target–sector pair. BTJD means BJD in TDB minus 2,457,000 days. Positions below are the Sector 1 primary-header RA and Dec in degrees. This is the named subset of the prior investigation. Its remaining target list was unavailable.

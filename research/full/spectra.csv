@@ -1,0 +1,14 @@
+query,source,sha256,noncomment_lines
+lamost,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=V/164&-c=287.80722%20%2B43.188782&-c.rs=4&-out.all&-out.max=1000,d4c9021c8be5d718d57bde636d57efea07624f511c917f6d2dac9cc2b63aa903,10
+dr7,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=V/156&-c=287.80722%20%2B43.188782&-c.rs=4&-out.all&-out.max=1000,e8857a99f079d89e7956ae4c9e8c6449d8641cc3afffc6b7b88c00c000166881,14
+apogee,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=III/286&-c=287.80722%20%2B43.188782&-c.rs=4&-out.all&-out.max=1000,81bddbcd6be82eabf09d070d97612d15fcc44e9e67d3c175decb17e11349558e,0
+apogee2,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=III/284&-c=287.80722%20%2B43.188782&-c.rs=4&-out.all&-out.max=1000,fcf9fca216af5a87b87ce998068d52efe1de87bacf4ce92da4285eeb39cfc1d9,0
+optical,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/A+A/576/A88&-c=287.80722%20%2B43.188782&-c.rs=4&-out.all&-out.max=1000,568eca382f56a096cec521e984d1f2b95dbb4dc3eda0b6ac160c67b853f31e21,4
+medium,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=V/178&-c=287.80722%20%2B43.188782&-c.rs=4&-out.all&-out.max=1000,b0dfdda329c1476bb455c88f66899aa4138089178fc9758a6c84e958e521de0a,0
+dr9,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=V/175&-c=287.80722%20%2B43.188782&-c.rs=4&-out.all&-out.max=1000,7afc99ac3bee80f722555fde93e43576f9d82f08a2b0e6724bcca500cd1396f6,0
+rvcomp,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=III/290&-c=287.80722%20%2B43.188782&-c.rs=4&-out.all&-out.max=1000,64a830de626b8e5ba330f59887754c01dd0256af5651b1a2d79bee41affb6a62,0
+kic,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/ApJS/245/34&-c=287.80722%20%2B43.188782&-c.rs=4&-out.all&-out.max=1000,18db03afcb5e558f5c1be9928e6f96a68163f0c43ec04548a5624929ce3ff07b,5
+cfop,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/AJ/158/75&-c=287.80722%20%2B43.188782&-c.rs=4&-out.all&-out.max=1000,ae77f050a67ef9c44e683b38dc94f37fc9dfd9847fed81c7f47b78bfdcf67989,0
+other,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/ApJS/256/34&-c=287.80722%20%2B43.188782&-c.rs=4&-out.all&-out.max=1000,fcc78e557c067bedc7ef95dedb107889825938d8a32116d49f8892e43c171950,0
+cafe,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/A+A/576/A88&-out.all&-out.max=5000,eb6b3a3741b2069e7c056361d11331262e89abc7018acf826ee2bd3a4276cd76,422
+gaiaRV0,https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=select+source_id%2Cradial_velocity%2Cradial_velocity_error%2Crv_method_used%2Crv_nb_transits%2Crv_chisq_pvalue%2Crv_renormalised_gof%2Crv_amplitude_robust%2Cvbroad%2Cnon_single_star+from+gaiadr3.gaia_source+where+source_id%3D2102974833192340224,5166461ab128287f97c72a360ffca6e1f0e7ea711bac26457d534d04139ab7bd,2

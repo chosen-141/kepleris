@@ -7,3 +7,5 @@ OpenAI Codex and parallel AI agents selected additional observations, implemente
 No human analysis, independent confirmation or student discovery is claimed for this release. Future investigators should record the date, data, decision rule, predictions made before inspection, measurements and revisions in the workbook. Name actual reviewers only after their participation and consent.
 
 NASA, the Kepler and TESS mission teams, STScI/MAST, the NASA Exoplanet Archive, ESA Gaia and DPAC, CDS, the catalogue authors and scientific software maintainers supplied the underlying observations and resources. See the linked papers and source records. No researcher or organization was contacted.
+
+The follow-up computation, source checks and text were also produced by AI after the owner requested further computational research. Public sources include the CAFE velocities published by Lillo-Box and colleagues, LAMOST, the AAVSO International Variable Star Index and flare times published by Tu and colleagues. The new exercise is uncompleted.

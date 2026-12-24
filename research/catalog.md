@@ -1,5 +1,7 @@
 # Kepler noise profiles and misplaced eclipses
 
+> **Follow-up** [Pixel deficits in six images favour the three nearby binaries](full/SURVEY.md). The download failure below describes the original run.
+
 **Three highly repeatable signals are best explained by known nearby eclipsing binaries.** Each target lacks a direct KIC match in the 2016 binary catalogue. In each case the strongest Fourier peak lies near twice a neighboring binary’s orbital frequency. Folding on the published ephemeris puts the deepest of 80 median bins within 0.00625 cycles of phase zero in both quarters. Treat the signal as a likely blend and reject a new source attribution. Neither the individual stars nor their apertures are excluded from further searches for additional signals.
 
 ![Kepler aperture light curves folded on neighboring binary ephemerides](catalog_blends.svg)

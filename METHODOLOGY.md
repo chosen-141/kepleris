@@ -1,5 +1,7 @@
 # How KEPLERIS tests a signal
 
+> **Follow-up** The [follow-up study](FOLLOWUP.md) adds fast folding, pixel tests and velocity fits. The methods below describe the first release.
+
 ## Observational design
 
 Three overlapping types of evidence answer different questions. The [DR25 screen](research/catalog.md) compares stellar noise profiles. Two quarters test whether variability recurs. The transit search then asks whether a box-like dimming could explain the series. Selection using full-mission noise already includes these quarters. They are separate observations, not an untouched sample for estimating discovery rates.

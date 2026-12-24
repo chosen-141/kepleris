@@ -1,17 +1,25 @@
 # KEPLERIS
 
-[Explore the interactive atlas](https://chosen-141.github.io/kepleris/) · [Read the findings](FINDINGS.md) · [Open the continuation notebook](https://colab.research.google.com/github/chosen-141/kepleris/blob/main/notebooks/continue.ipynb)
+[Explore the interactive atlas](https://chosen-141.github.io/kepleris/) · [Read the findings](FOLLOWUP.md) · [Open the continuation notebook](https://colab.research.google.com/github/chosen-141/kepleris/blob/main/notebooks/continue.ipynb)
 
-**The brightening at BTJD 1341.90 in TIC 231090784 is a published stellar flare.** A new analysis of the same aperture found three nearly equally spaced bursts in a later sector, followed by four missed predictions. The evidence does not establish a periodic source.
+**What is crossing Kepler-1517?** Kepler and TESS show a repeatable transit every 5.546085 days. Its classification is disputed. A nearby oscillation helps predict how the signal changes across the Kepler mission, but fails to improve the later TESS predictions. We cannot determine the mass from these observations alone.
 
-This CPU-based study screened 200,038 Kepler catalogue targets, analysed 994 distinct Kepler and TESS light curves, and ran 1,024 transit injections. It recovered the known Kepler-1517 b signal after subtracting oscillations. No new planet or new astronomical phenomenon was independently established.
+[Main investigation](research/full/README.md) · [32-system search](research/full/SURVEY.md) · [Run the follow-up](research/full/RUN.md) · [First release](FINDINGS.md)
 
-![Three flare-like peaks and their predicted neighbours](candidates/triplet.svg)
+KEPLERIS screened 200,038 Kepler catalogue entries and analysed 1,744 distinct light curves across both missions. The follow-up adds 750 curves. Known-object recoveries, new measurements and unverified signals are reported separately. No new planet or distinct new astronomical phenomenon has been confirmed.
+
+![Orbit and nearby oscillation predictions across the Kepler quarters](research/full/beat.svg)
+
+## Follow-up evidence
+
+- [Independent TESS transits](research/independent/README.md) and [published velocity data](research/full/nightly.csv)
+- [KIC 5395645 and three other variables](research/oscillations/README.md)
+- [TIC 271891181 matched to published flares](research/pulse/README.md) and [TIC 231090784 pulse localization](research/rotation/README.md)
 
 ## Inspect the evidence
 
 - [Original three TESS targets](research/focus/README.md) and the [Sector 97 timing test](candidates/TIC231090784.md)
-- [An isolated brightening](candidates/TIC271891181.md), [known transit control](candidates/KIC7515679.md) and [shallow false positive](candidates/KIC8916492.md)
+- [An isolated brightening](candidates/TIC271891181.md), [disputed transit control](candidates/KIC7515679.md) and [shallow false positive](candidates/KIC8916492.md)
 - [Kepler anomaly screen](research/catalog.md) and [four stars with recurring brightenings](research/bright.md)
 - [Review records in CSV](candidates/catalogue.csv) or [JSON](candidates/catalogue.json), [all peak fits](results/searches.csv) and [failed product checks](research/catalog_lc_metrics.json)
 - [Methods and references](METHODOLOGY.md), [limitations](LIMITATIONS.md), [contributions](CONTRIBUTIONS.md) and [unsent review notes](research/drafts.md)

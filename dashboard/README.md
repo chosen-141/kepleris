@@ -11,3 +11,7 @@ The atlas reads three versioned snapshots each time the page loads. Its plots an
 ## Testing and inspection
 
 Run `python -m pip install playwright`, install Chromium with `python -m playwright install chromium` if no system Chromium is available, then execute `python dashboard/check.py`. The test starts a temporary loopback server and checks four viewport widths, both searches, filtering, all three plot types, keyboard selection, zoom and SVG download. To inspect any plot manually, focus it and use the arrow keys. Press Escape to return to the initial view.
+
+## Extended follow-up
+
+The cross-prediction panel in index.html contains the measured and predicted coefficients from [projection.csv](../research/full/projection.csv) rounded to 0.01 ppm and the per-quarter squared errors from the same table. Select the flux product and sine or cosine component. The displayed quarter count uses total residual error for the selected flux series. The original survey sample and its controls remain separate. The extended analysis and scripts are linked in [the new report](../FOLLOWUP.md).

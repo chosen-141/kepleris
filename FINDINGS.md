@@ -1,6 +1,10 @@
 # KEPLERIS | What survived the search?
 
-**No new planet, independently validated new candidate or established new phenomenon emerged.** The clearest positive result is a recovery of a known transit signal behind stellar variability. The named TESS brightening has two published matches. Two other TESS observations deserve follow-up, with different reasons for caution.
+**First-release archive.** Read the [follow-up report](FOLLOWUP.md) first. Two TIC 271891181 flares have published matches. The signal called Kepler-1517 b is physically disputed. We retain the initial searches and their accounting below.
+
+## First-release measurements
+
+No independently established new phenomenon or planet emerged from this initial sample.
 
 ## The sample
 
@@ -59,6 +63,6 @@ In a separate retrospective benchmark, sorting by 6-hour CDPP found 124 known ec
 
 ## Next observations
 
-Prioritize difference imaging for TIC 271891181 and the Sector 97 triplet, then untouched Kepler quarters for KIC 5395645 and the three suspected blends. Freeze a pulse timing statistic and selection rule before adding sectors. Repeat the planetary search on quieter dwarfs and known multiplanet systems once archive access resumes. Obtain independent analyst review and a documented literature and citizen-science search before proposing novelty.
+The first release recommended the following checks, now [partly completed](FOLLOWUP.md). Prioritize difference imaging for TIC 271891181 and the Sector 97 triplet, then untouched Kepler quarters for KIC 5395645 and the three suspected blends. Freeze a pulse timing statistic and selection rule before adding sectors. Repeat the planetary search on quieter dwarfs and known multiplanet systems once archive access resumes. Obtain independent analyst review and a documented literature and citizen-science search before proposing novelty.
 
 [Methods](METHODOLOGY.md) · [Unresolved work](LIMITATIONS.md) · [Reproduction](REPRODUCIBILITY.md) · [Unsent drafts](research/drafts.md)

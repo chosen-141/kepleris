@@ -1,5 +1,7 @@
 # Limitations and unresolved work
 
+> **Follow-up** This table records the first release. See [new coverage and remaining limitations](FOLLOWUP.md) for the pixel tests, spectroscopy, cross-mission comparison and multi-system search.
+
 The reported observations come from public reductions. The original data and study population of the owner's earlier project were unavailable. The named cases are an independent reanalysis. The remaining field and control are a new selection. The numerical discovery targets were goals, never acceptance criteria.
 
 | Investigation | Completed | Missing, failed or inconclusive | Next test |

@@ -1,5 +1,7 @@
 # Kepler-1517 · A test with independent TESS data
 
+> **Follow-up** The [joint Kepler, TESS and velocity analysis](../full/README.md) found relevant papers by searching the alternate name KOI-3728. The physical classification is disputed.
+
 **TESS recovers the known transit. Its out-of-transit signal is inconclusive.** We measured a positive sine coefficient of **51 ± 28 parts per million (ppm)** at the Kepler orbital frequency. The TESS result is compatible with a +65 ppm modulation and with zero. A stable physical modulation, the source of any such modulation and the companion mass remain unresolved.
 
 ![TESS transit and sector-by-sector signed sine coefficients](comparison.svg)

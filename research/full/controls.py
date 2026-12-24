@@ -1,4 +1,4 @@
-"""Unmask only the highest catalogue S/N confirmed signal within the search range."""
+"""Unmask only the first or second highest catalogue S/N confirmed signal within the search range."""
 from search import *
 root=Path(sys.argv[1])
 second='--second' in sys.argv

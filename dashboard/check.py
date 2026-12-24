@@ -23,6 +23,12 @@ with ThreadingHTTPServer(("127.0.0.1", 0), handler) as server, sync_playwright()
         page.goto("http://127.0.0.1:%d/" % server.server_port)
         page.wait_for_selector("#eventPlot svg")
         page.wait_for_selector("#rows tr")
+        assert page.locator("#beatView circle").count()==17
+        assert "17 of 17" in page.inner_text("#beatResult")
+        page.select_option("#sourceView","SAP")
+        page.select_option("#waveView","1")
+        assert "16 of 17" in page.inner_text("#beatResult")
+        assert page.locator("#beatView circle").count()==17
         page.fill("#kic", page.locator("#rows td:nth-child(2)").first.inner_text())
         assert page.locator("#rows tr").count() >= 1
         page.fill("#kic", "")

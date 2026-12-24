@@ -1,5 +1,7 @@
 # Repeated brightenings in four Kepler apertures
 
+> **Follow-up** [Additional quarters and matched comparisons](oscillations/README.md) test the frequency sums discussed below.
+
 **The most persuasive evidence for several persistent oscillations is in KIC 5395645.** Large positive excursions occur at preferred phases in all four targets. Their changing amplitudes, broad profiles and recurrence motivate oscillation and binary models before interpreting them as flares or separate outbursts. No new source or physical class is established.
 
 The [measurements](bright.csv) reanalyze eight quarter light curves already counted in the [Kepler survey](catalog.md). We picked four targets after viewing that survey. Quarters are Q2 and Q11 except for KIC 9848000, which uses Q2 and Q12. Each target fell on different detector channels at the two epochs.

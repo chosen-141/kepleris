@@ -1,0 +1,13 @@
+{
+  "tce": 34032,
+  "binary_rows": 2874,
+  "pairs": 1989,
+  "periods": 651,
+  "matches": 511,
+  "targets": 482,
+  "ebs": 400,
+  "draws": 10000,
+  "mean": 43.3076,
+  "maximum": 78,
+  "at_least": 0
+}
