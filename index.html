@@ -27,11 +27,51 @@
       <div class="intro">
         <div class="overline"><span class="star">✧</span> Time-domain astronomy</div>
         <h1>Stellar signal <i>atlas</i></h1>
-        <p>Inspect changes in starlight across TESS observations and trace each signal back to the evidence.</p>
+        <p>Explore Kepler and TESS observations, compare predictions with measured starlight and inspect the evidence.</p>
       </div>
     </div>
   </div>
   <div class="band"><dl id="stats" class="wrap"></dl></div>
+  <section class="wrap split" id="follow">
+    <div>
+      <div class="overline">Follow-up &nbsp; / &nbsp; 750 more light curves</div>
+      <h2>One transit, two interpretations</h2>
+      <p>Kepler and TESS record the same 5.546085-day dip. The NASA archive lists Kepler-1517 b as a planet. Published research argues for a much heavier companion.</p>
+      <p class="fine">An extra oscillation helps explain why the signal at twice the orbital frequency changes. A model fitted to the early quarters predicts the late ones, and vice versa. Its predictions worsen when extended to TESS.</p>
+      <a data-path="research/full/README.md">Compare the evidence</a>
+      <p class="fine"><a data-path="research/pulse/README.md">Published flares</a> &nbsp; · &nbsp; <a data-path="research/rotation/README.md">Pulse timing</a> &nbsp; · &nbsp; <a data-path="research/oscillations/README.md">Stellar oscillations</a> &nbsp; · &nbsp; <a data-path="research/full/SURVEY.md">32 systems</a></p>
+    </div>
+    <div style="min-width:0;background:var(--panel);padding:18px;border-radius:10px;border:1px solid var(--line)">
+      <div class="row" style="gap:8px;flex-wrap:wrap">
+      <select id="sourceView" aria-label="Flux reduction"><option value="PDC">Corrected flux</option><option value="SAP">Aperture flux</option></select>
+      <select id="waveView" aria-label="Wave component"><option value="0">Cosine term</option><option value="1">Sine term</option></select></div>
+      <svg viewBox="0 0 540 295" id="beatView" style="width:100%;display:block" role="img" aria-label="Measured and predicted coefficients by quarter, in parts per million"></svg>
+      <small style="display:flex;gap:14px;flex-wrap:wrap"><span style="color:#fff">● Measured</span><span style="color:#ffb781">┄ Orbit only</span><span style="color:#73ded4">━ Orbit + oscillation</span></small>
+      <small id="beatResult" aria-live="polite" style="display:block;margin-top:12px"></small>
+    </div>
+  </section>
+<script>
+(()=>{
+const evidence={"PDC": [[36.9, 52.44, -95.72, -23.19, 10.84, 46.99, 54274.03, 43570.9], [-84.24, 108.3, -95.72, -23.19, -57.64, 88.47, 69681.89, 60486.36], [-157.13, 48.94, -95.72, -23.19, -155.16, 56.33, 70696.82, 66467.23], [-199.13, -50.04, -95.72, -23.19, -179.34, -45.47, 80320.8, 74374.51], [-96.5, -122.59, -95.72, -23.19, -102.05, -117.28, 91401.86, 85175.82], [-6.53, -93.99, -95.72, -23.19, -1.22, -85.13, 71040.32, 63902.72], [7.07, 20.78, -95.72, -23.19, 22.23, 15.81, 73866.63, 67365.46], [-57.31, 98.64, -95.72, -23.19, -56.11, 89.35, 69295.76, 60533.95], [-158.65, 54.04, -95.72, -23.19, -151.46, 59.43, 78253.97, 72631.57], [-202.6, -43.32, -90.1, 6.48, -188.18, -52.06, 79715.94, 72082.3], [-94.04, -104.82, -90.1, 6.48, -103.36, -124.13, 88877.44, 81809.58], [23.13, -72.53, -90.1, 6.48, -1.85, -89.54, 95242.18, 86181.85], [33.65, -9.37, -90.1, 6.48, 21.46, 15.0, 109031.23, 102166.64], [-66.47, 77.82, -90.1, 6.48, -62.29, 91.0, 66080.04, 63089.64], [-156.78, 47.26, -90.1, 6.48, -168.95, 52.85, 76233.17, 72200.01], [-192.02, -54.29, -90.1, 6.48, -186.37, -60.24, 84281.33, 76800.21], [-107.82, -101.24, -90.1, 6.48, -144.77, -112.84, 48146.55, 42799.19]], "SAP": [[30.22, 58.89, -103.66, -25.54, -30.02, 51.97, 52754.73, 42658.11], [-51.42, 62.09, -103.66, -25.54, -94.37, 70.85, 237194.89, 231881.28], [-162.79, 67.39, -103.66, -25.54, -168.5, 25.09, 145873.04, 140451.93], [-212.01, -63.75, -103.66, -25.54, -171.08, -63.03, 149283.8, 143186.01], [-96.84, -129.68, -103.66, -25.54, -96.73, -111.84, 118695.53, 112191.63], [4.19, -90.83, -103.66, -25.54, -15.94, -73.79, 132367.6, 124246.39], [3.92, 24.91, -103.66, -25.54, -4.67, 12.7, 119294.1, 112426.31], [-80.59, 119.72, -103.66, -25.54, -74.47, 70.4, 109385.2, 99102.87], [-151.69, 59.04, -103.66, -25.54, -154.04, 42.88, 113098.44, 107727.53], [-214.26, -45.95, -89.18, 4.79, -182.59, -75.88, 138855.42, 130909.48], [-90.81, -123.97, -89.18, 4.79, -76.47, -132.05, 192903.35, 183889.6], [-56.67, -79.77, -89.18, 4.79, 20.25, -68.63, 149240.76, 148856.42], [8.1, -2.86, -89.18, 4.79, 10.47, 46.77, 194416.0, 191262.8], [-95.46, 63.67, -89.18, 4.79, -102.9, 92.8, 138961.65, 138306.54], [-84.39, 74.63, -89.18, 4.79, -192.71, 10.71, 496393.16, 500542.84], [-201.31, -58.1, -89.18, 4.79, -157.21, -107.24, 98393.72, 93372.96], [-98.34, -109.62, -89.18, 4.79, -91.05, -137.33, 89454.92, 82544.69]]};
+const flux=document.getElementById('sourceView'),wave=document.getElementById('waveView');
+function redraw(){
+ const rows=evidence[flux.value],j=+wave.value;
+ const x=i=>54+28.5*i,y=v=>134-v*.39;
+ let html='<g font-family="Arial,sans-serif" font-size="14" fill="#b5c9d9"><text x="9" y="19">ppm</text>';
+ for(let v=-200;v<=200;v+=100)html+='<path d="M48 '+y(v)+' H527" stroke="#2a3948"/><text x="42" text-anchor="end" y="'+(y(v)+5)+'">'+v+'</text>';
+ html+='<path d="M'+x(8.5)+' 29 V242" stroke="#6a8399" stroke-dasharray="3 5"/>';
+ for(const i of [0,2,4,6,8,10,12,14,16])html+='<text text-anchor="middle" x="'+x(i)+'" y="262">'+(i+1)+'</text>';
+ for(const l of [2,4]){
+ const d=rows.map((r,i)=>(i===0||i===9?'M':'L')+x(i)+' '+y(r[j+l])).join(' ');
+ html+='<path d="'+d+'" stroke="'+(l===2?'#ffb781':'#73ded4')+'" stroke-width="2.6" stroke-dasharray="'+(l===2?'7 5':'none')+'" fill="none"/>';
+ }
+ rows.forEach((r,i)=>{html+='<circle cx="'+x(i)+'" cy="'+y(r[j])+'" r="4.6" fill="white"><title>Q'+(i+1)+' · measured '+r[j]+' ppm · predicted '+r[j+4]+' ppm</title></circle>'});
+ document.getElementById('beatView').innerHTML=html+'<text x="285" y="289" text-anchor="middle">Kepler quarter</text></g>';
+ document.getElementById('beatResult').textContent='Adding the oscillation reduced total prediction error in '+rows.filter(r=>r[7]<r[6]).length+' of 17 quarters for this flux series. The dashed divider separates the two training intervals.';
+}
+flux.onchange=wave.onchange=redraw;redraw();
+})();
+</script>
   <section class="wrap" id="explore">
     <div class="row"><h2>Signal explorer</h2><a href="data.json" download><span>Download </span>data ↓</a></div>
     <noscript>Enable JavaScript for the interactive plots, or download the JSON above.</noscript>
@@ -120,7 +160,7 @@
   </section>
   <section class="wrap resources">
     <div><h3>How to read a fold</h3><p>A dip near zero hours may repeat at the trial period. Look for a second eclipse and compare alternating events before inferring a planet.</p></div>
-    <div><h3>Scientific review</h3><p>Check which signals were rejected, what remains unresolved and why.</p><a data-path="FINDINGS.md">Findings</a> <a data-path="LIMITATIONS.md">Limitations</a></div>
+    <div><h3>Scientific review</h3><p>Check which signals were rejected, what remains unresolved and why.</p><a data-path="FOLLOWUP.md">Findings</a> <a data-path="LIMITATIONS.md">Limitations</a></div>
     <div><h3>Repeat the search</h3><p>Set up the Python environment, retrieve the archive products and run the pipeline.</p><a data-path="REPRODUCIBILITY.md">Instructions</a> <a data-path="candidates/catalogue.json">Catalogue</a></div>
   </section>
 </main>
