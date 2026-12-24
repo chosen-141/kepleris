@@ -1,0 +1,15 @@
+{
+  "solar_mass": 1.142,
+  "solar_radius": 1.67,
+  "a_over_R": 20.305585708736498,
+  "central_hours": 8.098530095179061,
+  "b": 0.8795863838741239,
+  "earth_radii": 0.9565217898753127,
+  "K_per_earth_ms": 0.21080061006870326,
+  "nominal_mass_scales_earth": [
+    11.83747712678216,
+    24.00862643780077
+  ],
+  "shared_kepler_cycles": 11,
+  "depth_corr": 0.6802246752796204
+}

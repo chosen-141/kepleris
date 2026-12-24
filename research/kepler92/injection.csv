@@ -1,0 +1,4 @@
+method,trials,injected_ppm,mean_response_ppm,threshold_ppm,recovered
+no_injection,1024,0,0,182.913849,9
+centered,1024,27.5737247,24.8175919,182.913849,25
+timing_drift,1024,27.5737247,-2.59111801,182.913849,9

@@ -1,0 +1,9 @@
+# Paired-sector search
+
+These internal rules were set after counting TIC overlaps, before examining the survey light curves. Retrieval can run ahead of the analysis. No public preregistration. Construct the screen using the first sector of each pair only (104 or 108) and save its outputs before opening the corresponding holdout photometry (105 or 109).
+
+* Search for narrow dips in 0.6-day running-median residuals with BLS. Keep all first-sector maxima. Flag an S/N ≥ 8, power contrast ≥ 5 and at least three distinct events. Check the predicted centre, period and width without refitting. Compare flux deficits and adjacent windows in aperture and corrected light. A replicated dip requires at least three covered events and ≥ 5 formal white-noise units on the holdout. This threshold is a screen, not a false-alarm calculation.
+* Search rapid modulation with Lomb–Scargle between 0.12 and 2.5 days. On the strongest period, compare the folded light curve with a smooth three-harmonic approximation. Rank high-frequency structure relative to point scatter. Inspect up to ten high-ranking systems with LS power ≥ 0.15. In the holdout, test both the full template and the finer residual structure at fixed phase. Use correlation ≥ 0.7 for the full shape and ≥ 0.5 for the residual as descriptive persistence flags.
+* Search for positive pulses with a 121-sample median, ≥ 8 robust scales in corrected light and ≥ 4 nearby samples above four scales in both reductions. Compare the number and magnitude of pulses in later sectors of the most active stars. A second pulse is evidence about activity in the aperture. It does not validate an individual event or a periodic flare train.
+
+Further pixel, catalogue, period-refinement or shape diagnostics are exploratory. Retain null results. Shared instrumental effects, variable neighbours and prior discoveries must be investigated before labelling signals.

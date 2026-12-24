@@ -1,0 +1,19 @@
+{
+  "snapshot": "2026-12-24",
+  "tic_unique": 18439,
+  "eligible_both_sectors": {"104-105": 185, "108-109": 93},
+  "search_order": "Sector pair, then increasing TIC",
+  "fully_processed_first_n": 63,
+  "search_failure": "After 63 completed files, 92 further retrievals in sequence returned HTTP 503. The batch was stopped and later entries remain pending.",
+  "holdout_photometry_examined": 0,
+  "download_status": {
+    "SPOC LC S104": "partial",
+    "SPOC LC S105": "HTTP 503 on spot checks",
+    "SPOC LC S108 S109": "not reached",
+    "SPOC pixel stamps S104 and TESSCut": "HTTP 503",
+    "MAST TIC cone": "complete for 129740457,129764950,117874958",
+    "VSX": "two records via VizieR cones, incomplete for other targets",
+    "direct Gaia and arXiv probes": "HTTP 503",
+    "citizen reports, SIMBAD, ExoFOP": "not evaluated"
+  }
+}

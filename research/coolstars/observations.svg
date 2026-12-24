@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1030 724" font-family="Arial,sans-serif" font-size="14" fill="#1e3853">
+<title>TESS sector 104 • Brightenings, overlapping apertures and a known planet</title>
+<rect width="100%" height="100%" fill="#f5f8fb"/>
+<text x="32" y="35" fill="#1e3853" font-size="23" text-anchor="start">TESS  /  Sector 104</text>
+<text x="32" y="61" fill="#1e3853" font-size="14" text-anchor="start">Brightness change from the pre-event median (%)</text>
+<path d="M752.0 55.0L775.0 55.0" stroke="#22669b" stroke-width="3"/>
+<text x="782" y="60" fill="#1e3853" font-size="14" text-anchor="start">Corrected</text>
+<path d="M884.0 55.0L907.0 55.0" stroke="#be501d" stroke-width="3"/>
+<text x="914" y="60" fill="#1e3853" font-size="14" text-anchor="start">Aperture</text>
+<text x="70" y="101" fill="#1e3853" font-size="17" text-anchor="start">TIC 129740457   ·   BTJD 4188.987356</text>
+<text x="61" y="314" fill="#1e3853" font-size="13" text-anchor="end">0</text>
+<path d="M70.0 310.0L490.0 310.0" stroke="#d5e0e6" stroke-width="1"/>
+<text x="61" y="269" fill="#1e3853" font-size="13" text-anchor="end">80</text>
+<path d="M70.0 265.0L490.0 265.0" stroke="#d5e0e6" stroke-width="1"/>
+<text x="61" y="224" fill="#1e3853" font-size="13" text-anchor="end">160</text>
+<path d="M70.0 220.0L490.0 220.0" stroke="#d5e0e6" stroke-width="1"/>
+<text x="61" y="179" fill="#1e3853" font-size="13" text-anchor="end">240</text>
+<path d="M70.0 175.0L490.0 175.0" stroke="#d5e0e6" stroke-width="1"/>
+<text x="61" y="134" fill="#1e3853" font-size="13" text-anchor="end">320</text>
+<path d="M70.0 130.0L490.0 130.0" stroke="#d5e0e6" stroke-width="1"/>
+<text x="70" y="337" fill="#1e3853" font-size="13" text-anchor="middle">-20</text>
+<path d="M70.0 130.0L70.0 320.0" stroke="#d5e0e6" stroke-width="1"/>
+<text x="140" y="337" fill="#1e3853" font-size="13" text-anchor="middle">0</text>
+<path d="M140.0 130.0L140.0 320.0" stroke="#d5e0e6" stroke-width="1"/>
+<text x="210" y="337" fill="#1e3853" font-size="13" text-anchor="middle">20</text>
+<path d="M210.0 130.0L210.0 320.0" stroke="#d5e0e6" stroke-width="1"/>
+<text x="280" y="337" fill="#1e3853" font-size="13" text-anchor="middle">40</text>
+<path d="M280.0 130.0L280.0 320.0" stroke="#d5e0e6" stroke-width="1"/>
+<text x="350" y="337" fill="#1e3853" font-size="13" text-anchor="middle">60</text>
+<path d="M350.0 130.0L350.0 320.0" stroke="#d5e0e6" stroke-width="1"/>
+<text x="420" y="337" fill="#1e3853" font-size="13" text-anchor="middle">80</text>
+<path d="M420.0 130.0L420.0 320.0" stroke="#d5e0e6" stroke-width="1"/>
+<text x="490" y="337" fill="#1e3853" font-size="13" text-anchor="middle">100</text>
+<path d="M490.0 130.0L490.0 320.0" stroke="#d5e0e6" stroke-width="1"/>
+<polyline points="70.0,310.4 77.0,310.2 84.0,309.7 91.0,310.1 98.0,310.3 105.0,309.5 112.0,307.2 119.0,289.9 126.0,263.0 133.0,155.9 140.0,139.8 147.0,156.4 154.0,185.6 161.0,213.0 168.0,233.6 175.0,249.5 182.0,261.0 189.0,266.3 196.0,271.0 203.0,277.2 210.0,281.3 217.0,284.5 224.0,287.4 231.0,288.8 238.0,289.5 245.0,291.3 252.0,291.0 259.0,292.8 266.0,295.0 273.0,295.0 280.0,296.9 287.0,298.4 294.0,299.9 301.0,300.5 308.0,300.7 315.0,302.0 322.0,302.6 329.0,302.4 336.0,302.7 343.0,302.7 350.0,303.9 357.0,303.9 364.0,304.2 371.0,303.8 378.0,304.4 385.0,304.8 392.0,304.9 399.0,306.0 406.0,305.3 413.0,305.4 420.0,305.3 427.0,305.1 434.0,305.3 441.0,305.6 448.0,306.3 455.0,306.4 462.0,306.3 469.0,306.5 476.0,306.2 483.0,306.1 490.0,306.6" fill="none" stroke="#22669b" stroke-width="2.25"/>
+<polyline points="70.0,310.1 77.0,310.1 84.0,309.6 91.0,310.3 98.0,310.1 105.0,309.4 112.0,307.3 119.0,290.3 126.0,264.2 133.0,160.1 140.0,144.4 147.0,160.6 154.0,189.0 161.0,215.6 168.0,235.6 175.0,250.9 182.0,262.3 189.0,267.5 196.0,272.1 203.0,278.1 210.0,282.7 217.0,285.5 224.0,287.8 231.0,289.4 238.0,290.3 245.0,291.6 252.0,291.6 259.0,293.3 266.0,295.4 273.0,295.5 280.0,297.3 287.0,298.6 294.0,300.1 301.0,300.7 308.0,301.0 315.0,302.1 322.0,302.7 329.0,302.5 336.0,302.9 343.0,302.7 350.0,303.9 357.0,304.2 364.0,304.2 371.0,304.1 378.0,304.6 385.0,304.9 392.0,305.5 399.0,306.0 406.0,305.5 413.0,305.7 420.0,305.8 427.0,305.1 434.0,305.4 441.0,305.7 448.0,306.3 455.0,306.5 462.0,306.4 469.0,306.5 476.0,306.6 483.0,306.4 490.0,306.7" fill="none" stroke="#be501d" stroke-width="2.25"/>
+<text x="280" y="359" fill="#1e3853" font-size="14" text-anchor="middle">Minutes from measured peak</text>
+<text x="570" y="101" fill="#1e3853" font-size="17" text-anchor="start">TIC 129764950   ·   BTJD 4185.957977</text>
+<text x="561" y="314" fill="#1e3853" font-size="13" text-anchor="end">0</text>
+<path d="M570.0 310.0L990.0 310.0" stroke="#d5e0e6" stroke-width="1"/>
+<text x="561" y="269" fill="#1e3853" font-size="13" text-anchor="end">40</text>
+<path d="M570.0 265.0L990.0 265.0" stroke="#d5e0e6" stroke-width="1"/>
+<text x="561" y="224" fill="#1e3853" font-size="13" text-anchor="end">80</text>
+<path d="M570.0 220.0L990.0 220.0" stroke="#d5e0e6" stroke-width="1"/>
+<text x="561" y="179" fill="#1e3853" font-size="13" text-anchor="end">120</text>
+<path d="M570.0 175.0L990.0 175.0" stroke="#d5e0e6" stroke-width="1"/>
+<text x="561" y="134" fill="#1e3853" font-size="13" text-anchor="end">160</text>
+<path d="M570.0 130.0L990.0 130.0" stroke="#d5e0e6" stroke-width="1"/>
+<text x="570" y="337" fill="#1e3853" font-size="13" text-anchor="middle">-20</text>
+<path d="M570.0 130.0L570.0 320.0" stroke="#d5e0e6" stroke-width="1"/>
+<text x="640" y="337" fill="#1e3853" font-size="13" text-anchor="middle">0</text>
+<path d="M640.0 130.0L640.0 320.0" stroke="#d5e0e6" stroke-width="1"/>
+<text x="710" y="337" fill="#1e3853" font-size="13" text-anchor="middle">20</text>
+<path d="M710.0 130.0L710.0 320.0" stroke="#d5e0e6" stroke-width="1"/>
+<text x="780" y="337" fill="#1e3853" font-size="13" text-anchor="middle">40</text>
+<path d="M780.0 130.0L780.0 320.0" stroke="#d5e0e6" stroke-width="1"/>
+<text x="850" y="337" fill="#1e3853" font-size="13" text-anchor="middle">60</text>
+<path d="M850.0 130.0L850.0 320.0" stroke="#d5e0e6" stroke-width="1"/>
+<text x="920" y="337" fill="#1e3853" font-size="13" text-anchor="middle">80</text>
+<path d="M920.0 130.0L920.0 320.0" stroke="#d5e0e6" stroke-width="1"/>
+<text x="990" y="337" fill="#1e3853" font-size="13" text-anchor="middle">100</text>
+<path d="M990.0 130.0L990.0 320.0" stroke="#d5e0e6" stroke-width="1"/>
+<polyline points="570.0,309.7 577.0,307.9 584.0,310.0 591.0,307.9 598.0,308.1 605.0,309.3 612.0,309.8 619.0,310.1 626.0,308.6 633.0,234.9 640.0,153.7 647.0,238.8 654.0,268.9 661.0,281.7 668.0,287.7 675.0,290.6 682.0,294.7 689.0,295.4 696.0,298.7 703.0,298.0 710.0,300.3 717.0,301.3 724.0,302.5 731.0,301.7 738.0,302.1 745.0,303.7 752.0,305.5 759.0,304.1 766.0,305.1 773.0,305.5 780.0,307.0 787.0,306.7 794.0,306.1 801.0,306.5 808.0,306.4 815.0,307.1 822.0,305.9 829.0,306.5 836.0,306.7 843.0,308.0 850.0,306.6 857.0,307.4 864.0,305.5 871.0,307.1 878.0,306.9 885.0,306.7 892.0,307.7 899.0,309.4 906.0,306.5 913.0,307.4 920.0,308.6 927.0,308.2 934.0,306.6 941.0,307.5 948.0,306.7 955.0,308.8 962.0,307.6 969.0,308.8 976.0,307.4 983.0,309.0 990.0,308.4" fill="none" stroke="#22669b" stroke-width="2.25"/>
+<polyline points="570.0,309.8 577.0,307.9 584.0,310.0 591.0,307.9 598.0,308.2 605.0,309.4 612.0,309.8 619.0,310.1 626.0,308.7 633.0,235.3 640.0,154.5 647.0,239.2 654.0,269.2 661.0,281.9 668.0,287.9 675.0,290.8 682.0,294.8 689.0,295.5 696.0,298.8 703.0,298.1 710.0,300.4 717.0,301.4 724.0,302.6 731.0,301.8 738.0,302.2 745.0,303.8 752.0,305.6 759.0,304.2 766.0,305.1 773.0,305.6 780.0,307.0 787.0,306.7 794.0,306.2 801.0,306.5 808.0,306.4 815.0,307.2 822.0,306.1 829.0,306.5 836.0,306.8 843.0,308.0 850.0,306.7 857.0,307.5 864.0,305.6 871.0,307.2 878.0,307.0 885.0,306.9 892.0,307.7 899.0,309.4 906.0,306.6 913.0,307.5 920.0,308.6 927.0,308.3 934.0,306.6 941.0,307.5 948.0,306.7 955.0,308.8 962.0,307.7 969.0,308.9 976.0,307.5 983.0,309.0 990.0,308.5" fill="none" stroke="#be501d" stroke-width="2.25"/>
+<text x="780" y="359" fill="#1e3853" font-size="14" text-anchor="middle">Minutes from measured peak</text>
+<path d="M30.0 393.0L1000.0 393.0" stroke="#d5e0e6" stroke-width="1"/>
+<text x="35" y="429" fill="#1e3853" font-size="20" text-anchor="start">Two overlapping apertures</text>
+<text x="35" y="456" fill="#1e3853" font-size="14" text-anchor="start">Excess light in TIC 117874958 divided by TIC 117874959</text>
+<path d="M164.0 478.0L164.0 620.0" stroke="#d5e0e6" stroke-width="1"/>
+<text x="164" y="642" fill="#1e3853" font-size="13" text-anchor="middle">0.0</text>
+<path d="M244.0 478.0L244.0 620.0" stroke="#d5e0e6" stroke-width="1"/>
+<text x="244" y="642" fill="#1e3853" font-size="13" text-anchor="middle">0.5</text>
+<path d="M324.0 478.0L324.0 620.0" stroke="#22669b" stroke-width="1"/>
+<text x="324" y="642" fill="#1e3853" font-size="13" text-anchor="middle">1.0</text>
+<path d="M404.0 478.0L404.0 620.0" stroke="#d5e0e6" stroke-width="1"/>
+<text x="404" y="642" fill="#1e3853" font-size="13" text-anchor="middle">1.5</text>
+<path d="M484.0 478.0L484.0 620.0" stroke="#d5e0e6" stroke-width="1"/>
+<text x="484" y="642" fill="#1e3853" font-size="13" text-anchor="middle">2.0</text>
+<text x="35" y="502" fill="#1e3853" font-size="14" text-anchor="start">4188.49005</text>
+<path d="M363.5 498.0L448.4 498.0" stroke="#be501d" stroke-width="3"/>
+<circle cx="401.6" cy="498.0" r="4" fill="#be501d"/>
+<text x="35" y="552" fill="#1e3853" font-size="14" text-anchor="start">4190.05544</text>
+<path d="M230.4 548.0L244.9 548.0" stroke="#be501d" stroke-width="3"/>
+<circle cx="238.4" cy="548.0" r="4" fill="#be501d"/>
+<text x="35" y="602" fill="#1e3853" font-size="14" text-anchor="start">4201.82438</text>
+<path d="M228.5 598.0L240.8 598.0" stroke="#be501d" stroke-width="3"/>
+<circle cx="234.1" cy="598.0" r="4" fill="#be501d"/>
+<text x="35" y="667" fill="#1e3853" font-size="14" text-anchor="start">Rows give BTJD. Bars span the middle 95% after adding</text>
+<text x="35" y="689" fill="#1e3853" font-size="14" text-anchor="start">paired control fluctuations. Blue marks equal excess.</text>
+<text x="545" y="429" fill="#1e3853" font-size="20" text-anchor="start">TOI-244 b  /  sensitivity to quality cuts</text>
+<text x="545" y="456" fill="#1e3853" font-size="14" text-anchor="start">Strongest corrected-light box period (days)</text>
+<text x="724" y="493" fill="#1e3853" font-size="13" text-anchor="middle">0.3 d</text>
+<rect x="680" y="504" width="98" height="29" fill="#be501d"/>
+<text x="729" y="524" fill="white" font-size="14" text-anchor="middle">8.99470</text>
+<text x="667" y="524" fill="#1e3853" font-size="13" text-anchor="end">0 samples</text>
+<rect x="680" y="536" width="98" height="29" fill="#22669b"/>
+<text x="729" y="556" fill="white" font-size="14" text-anchor="middle">7.39519</text>
+<text x="667" y="556" fill="#1e3853" font-size="13" text-anchor="end">30 samples</text>
+<rect x="680" y="568" width="98" height="29" fill="#22669b"/>
+<text x="729" y="588" fill="white" font-size="14" text-anchor="middle">7.39519</text>
+<text x="667" y="588" fill="#1e3853" font-size="13" text-anchor="end">60 samples</text>
+<rect x="680" y="600" width="98" height="29" fill="#22669b"/>
+<text x="729" y="620" fill="white" font-size="14" text-anchor="middle">7.39519</text>
+<text x="667" y="620" fill="#1e3853" font-size="13" text-anchor="end">120 samples</text>
+<text x="842" y="493" fill="#1e3853" font-size="13" text-anchor="middle">0.6 d</text>
+<rect x="798" y="504" width="98" height="29" fill="#be501d"/>
+<text x="847" y="524" fill="white" font-size="14" text-anchor="middle">8.99470</text>
+<rect x="798" y="536" width="98" height="29" fill="#22669b"/>
+<text x="847" y="556" fill="white" font-size="14" text-anchor="middle">7.39519</text>
+<rect x="798" y="568" width="98" height="29" fill="#22669b"/>
+<text x="847" y="588" fill="white" font-size="14" text-anchor="middle">7.39519</text>
+<rect x="798" y="600" width="98" height="29" fill="#22669b"/>
+<text x="847" y="620" fill="white" font-size="14" text-anchor="middle">7.39519</text>
+<text x="960" y="493" fill="#1e3853" font-size="13" text-anchor="middle">1.2 d</text>
+<rect x="916" y="504" width="98" height="29" fill="#be501d"/>
+<text x="965" y="524" fill="white" font-size="14" text-anchor="middle">8.99470</text>
+<rect x="916" y="536" width="98" height="29" fill="#22669b"/>
+<text x="965" y="556" fill="white" font-size="14" text-anchor="middle">7.39519</text>
+<rect x="916" y="568" width="98" height="29" fill="#22669b"/>
+<text x="965" y="588" fill="white" font-size="14" text-anchor="middle">7.39519</text>
+<rect x="916" y="600" width="98" height="29" fill="#22669b"/>
+<text x="965" y="620" fill="white" font-size="14" text-anchor="middle">7.39519</text>
+<text x="545" y="667" fill="#1e3853" font-size="14" text-anchor="start">Rows give the guard on each side of a flag. Columns give</text>
+<text x="545" y="689" fill="#1e3853" font-size="14" text-anchor="start">median windows. Blue matches the listed 7.397216 days.</text>
+</svg>
