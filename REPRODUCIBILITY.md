@@ -27,6 +27,7 @@ python -m kepleris.crossmatching.stellar .cache
 git diff -- results/archives.json
 python -m kepleris.validation.focus --cache .cache/focus
 python -m kepleris.validation.triplet .cache/focus
+python -m kepleris.validation.revisit .cache/focus
 python -m kepleris.validation.brightening .cache
 python -m kepleris.transits.survey .cache --workers 3
 python -m kepleris.transits.oscillators .cache --workers 3

@@ -69,3 +69,4 @@
 {"stage": "restore_check", "verified_files": 947}
 {"stage": "tests", "passed": 17}
 {"stage": "atlas", "browser_widths": [1440, 768, 390, 320], "offline_html_checked": true}
+{"stage":"masked_TCE_revisit","centres":32,"usable":19,"later":12,"tests_passed":18}

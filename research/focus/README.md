@@ -39,7 +39,24 @@ Six archival SPOC threshold-crossing events occur across four overlapping search
 | 2148.62805 | Two-event fit. The second local depth is negative, with little left-side coverage. |
 | 110.29660 | The Sector 8 flare overlaps a predicted transit. Later well-covered windows include negative depths. |
 
-Spot curvature, flares, data gaps and extrapolated ephemeris errors limit this diagnostic. It does not establish the origin of the pipeline triggers. A useful follow-up would mask positive pulses and compare transit fits under several rotation models with timing uncertainties propagated.
+Spot curvature, flares, data gaps and extrapolated ephemeris errors limit this diagnostic. It does not establish the origin of the pipeline triggers. We therefore repeated the comparison after masking positive pulses. Propagating the ephemeris uncertainty and fitting a full stellar rotation model remain open.
+
+### Sensitivity to the local baseline
+
+The [second pass](../../results/revisit.csv) finds 32 predicted centres inside observed sector bounds. We removed the interval from 0.04 day before to 0.12 day after each of the 27 selected pulses and the Sector 8 flare missed by the automated rule. We required at least half the nominal two-minute samples in the central duration and in each shoulder, 0.6–1.6 durations away. Nineteen windows survived, of which 12 are later than the last sector of their archival search. For each reduction we fit a local line and quadratic independently to the shoulders, clipping at four scaled MAD in three iterations. Depth is the median in-window deficit relative to the fitted baseline, in ppm.
+
+| Search end and event | Usable / later | Median PDCSAP, linear / quadratic | Median SAP, linear / quadratic |
+|---|---:|---:|---:|
+| S3 #1 | 10 / 10 | −1478 / −622 | −962 / 137 |
+| S9 #1 | 2 / 1 | 5494 / 719 | 5036 / 622 |
+| S9 #2 | 3 / 1 | 86 / 693 | 94 / 639 |
+| S13 #1 | 2 / 0 | 10409 / 3223 | 9551 / 2275 |
+| S96 #1 | 0 / 0 | unavailable | unavailable |
+| S96 #2 | 2 / 0 | 12288 / 3933 | 9153 / 1174 |
+
+No usable window retained even half the reported archival depth in all four estimates. This comparison is descriptive. For the 178.50-day trigger the long, 10.3-hour box makes a linear baseline especially sensitive to curvature from the roughly three-day rotation. A quadratic can also absorb genuine signal if the timing or duration is wrong. Only the 38.72-day trigger has more than one well-sampled later prediction. These checks weaken the case for a stable deep transit but do not exclude a planet.
+
+Reproduce with `python -m kepleris.validation.revisit .cache/focus` after generating the focus tables.
 
 ## TIC 144048277 · HD 212870
 

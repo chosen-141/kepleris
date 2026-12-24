@@ -31,3 +31,12 @@ def test_spectrum_shift_preserves_flat_null():
     assert result['peak'] == 3
     assert result['null_q95'] == 3
     assert result['exceeds'] == 4
+
+
+def test_injected_dip_on_curved_baseline():
+    from kepleris.validation.revisit import baseline_depth
+    u=np.linspace(-1.7,1.7,401)
+    core=np.abs(u)<.5
+    side=(np.abs(u)>.6)&(np.abs(u)<1.6)
+    y=(1+.001*u+.003*u**2)*(1-.002*core)
+    assert abs(baseline_depth(u,y,core,side,2)-2000)<.01
