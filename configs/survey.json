@@ -1,1 +1,0 @@
-{"seed":60217,"injections":1024,"trials_per_batch":32,"tess_grid":3500,"kepler_grid":9000,"review":{"min_snr":9,"min_contrast":5,"min_events":3,"max_depth_ppm":30000,"max_duty":0.12,"max_odd_even_sigma":3,"min_supported_fraction":0.65}}
