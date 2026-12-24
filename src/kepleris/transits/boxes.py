@@ -9,7 +9,12 @@ def phase(t,p,e):
 def search(t,y,nfreq=3000,lo=.65,hi=12,durations=(1,2,3,4.5),oversample=4):
     use=np.isfinite(y)
     t,y=t[use],y[use]
-    noise=max(mad(np.diff(y))/np.sqrt(2),1.e-6)
+    noise=mad(np.diff(y))/np.sqrt(2)
+    # A running median can exactly track a monotone stretch. Do not divide by zero.
+    if noise<=0:
+        noise=np.std(np.diff(y))/np.sqrt(2)
+    if not np.isfinite(noise) or noise<=0:
+        raise ValueError('No measurable flux scatter')
     y=np.minimum(y,np.median(y)+6*max(noise,mad(y)))
     grid=1/np.linspace(1/hi,1/lo,nfreq)
     result=BoxLeastSquares(t,y,dy=noise).power(grid,np.array(durations)/24,oversample=oversample,objective='snr')

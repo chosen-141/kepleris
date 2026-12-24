@@ -19,7 +19,8 @@ def extremes(t,y):
             means=np.convolve(sign*y,np.ones(n)/n,'valid')
             means[(t[n-1:]-t[:len(means)])>1.2*width]=np.nan
             i=np.nanargmax(means)
-            scores.append((means[i]/max(mad(means),.01),t[i+n//2],means[i],24*width))
+            scale=mad(means) or np.nanstd(means)
+            scores.append((means[i]/max(scale,.01),t[i+n//2],means[i],24*width))
         result.update({label+'_'+k:v for k,v in zip(['score','time','ppm','hours'],max(scores))})
     return result
 

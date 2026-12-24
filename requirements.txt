@@ -8,3 +8,4 @@ requests==2.34.2
 bottleneck==1.6.1
 PyWavelets==1.10.0
 pytest==9.2.0
+transitleastsquares==2.3.0

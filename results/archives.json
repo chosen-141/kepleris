@@ -1,0 +1,18 @@
+{
+  "catalog/dr3": {
+    "url": "https://users.flatironinstitute.org/~mbedell/gaia-kepler/kepler_dr3_1to1.fits",
+    "sha256": "67a653c72ef8b846d77c0831d80df6856071a580b16fb62ee5245279b2c911bf"
+  },
+  "catalog/koi.csv": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+*+from+cumulative&format=csv",
+    "sha256": "a85348f20082d24fb14d4a05a9a44c644b801998fad7cec36f8980eb1f0a69ab"
+  },
+  "data/toi.csv": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+*+from+toi&format=csv",
+    "sha256": "2c820c473f97d418ab938e7dd55a2e69dfb1ec2b42bad1ff1026933369c44b60"
+  },
+  "data/sector.sh": {
+    "url": "https://archive.stsci.edu/missions/tess/download_scripts/sector/tesscurl_sector_1_lc.sh",
+    "sha256": "58898c39cec4fb55363c976ee21a3aad595868a25fcec4f4782178f42fabaa83"
+  }
+}
