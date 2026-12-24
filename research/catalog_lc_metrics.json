@@ -1,0 +1,415 @@
+{
+  "manifest_matches": 987,
+  "downloaded": 910,
+  "analyzed": 907,
+  "stars": 462,
+  "cadences": 3207841,
+  "paired": 445,
+  "repeat": 317,
+  "strong": 264,
+  "sap_supported": 211,
+  "no_warning": 181,
+  "missing_pair_or_product": 55,
+  "failed": [
+    {
+      "kepid": 6230921,
+      "q": 11,
+      "status": "insufficient coverage or nonpositive median"
+    },
+    {
+      "kepid": 4285359,
+      "q": 2,
+      "status": "insufficient coverage or nonpositive median"
+    },
+    {
+      "kepid": 10664703,
+      "q": 11,
+      "status": "insufficient coverage or nonpositive median"
+    },
+    {
+      "kepid": 8264667,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 3327980,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 3327980,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 8710947,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 8710947,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 9047103,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 9047103,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 9836073,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 9836073,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 8352420,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 8352420,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 8244757,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 8244757,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 3231406,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 3231406,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 8177748,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 8177748,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 4074388,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 4074388,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 4851881,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 4851881,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 1432022,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 1432022,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 9652680,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 9652680,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 5895238,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 5895238,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 9655437,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 9655437,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 6718300,
+      "q": 5,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 6718300,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 3351945,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 3351945,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 8183805,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 8183805,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 6065223,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 6065223,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 6610433,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 6610433,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 6212177,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 6212177,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 2141387,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 2141387,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 11973943,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 11973943,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 5545566,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 5545566,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 9655155,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 9655155,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 7621793,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 7621793,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 4932417,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 4932417,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 8712760,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 8712760,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 10031634,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 10031634,
+      "q": 12,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 11910256,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 11910256,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 10790706,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 10790706,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 4740125,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 4740125,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 5525210,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 5525210,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 9596267,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 9596267,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 4448157,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 4448157,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 11032600,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 11032600,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 3966357,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 3966357,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 4929092,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 4929092,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 7986166,
+      "q": 2,
+      "status": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "kepid": 7986166,
+      "q": 11,
+      "status": "HTTP Error 503: Service Unavailable"
+    }
+  ]
+}
