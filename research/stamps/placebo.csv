@@ -1,0 +1,9 @@
+filter,method,n,mid,delta,eligible_shifts,as_large
+quality,raw,56,6,0.0119889,1520,283
+quality,band,56,6,0.0046034,1520,655
+quality,night,56,6,0.0047753,1520,814
+quality,weighted,56,6,0.0053170,1520,200
+all fitted,raw,63,8,0.0136023,1486,168
+all fitted,band,63,8,-0.0099533,1486,1327
+all fitted,night,63,8,-0.0033963,1486,1099
+all fitted,weighted,63,8,0.0038725,1486,340

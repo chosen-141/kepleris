@@ -1,0 +1,16 @@
+file,bytes,sha256,url_if_not_in_script
+6791gaia,2869145,0b44e368e64dfce877f04df7d904f4e49855ba12f35aa7446ebf02ca2870f856,
+6819gaia,3432610,9ac1b4f0e58707e10415a693aada367afd9a622391f87be21cf1e5e2ea84e1ea,
+6791vsx,36262,6070ddb49ebd914ede6237504b55f67d99c153f95d8267511b57a15242e07685,
+6819vsx,53471,701417a994badda05e27e1b2655231bacd860eb0e0526cddab91ca118896ee94,
+lit6791.pdf,2118210,fa4c3a264052afaf41c3dd38111d4dc04b7a40119b66278fa0b2b7ac54f9215b,
+iris.man,2873112,a5b54e13471d9e7b22e04706232403c34e9b443bf2c335b90a3cf4d54c05aede,
+cones,3395,1b77891134e20de72164634bbfe6e7113923c777f1b73e12ed3311943ae8b03b,
+psf,469440,5023aa18cc5df660414bb62b5aa848cccbbea552e46f91930e5b1ce01429f206,
+ps1,841,665fbbf28366e306379702ef5cc887072ffee7449029dcbf4714de9aaf526772,
+warp,21572,7c8acc8ca9efcc3af564d471223aba296a7258a40643444110e3b63b23b514e4,
+stellar,44979944,364db4d7c94767839c73eaef15692617f65163857a2c0f4291b5e7d328fdc51b,"https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepid,tm_designation,ra,dec,teff,logg,kepmag,st_delivname,dutycycle,dataspan,nconfp,nkoi,ntce,rrmscdpp01p5,rrmscdpp02p0,rrmscdpp02p5,rrmscdpp03p0,rrmscdpp03p5,rrmscdpp04p5,rrmscdpp05p0,rrmscdpp06p0,rrmscdpp07p5,rrmscdpp09p0,rrmscdpp10p5,rrmscdpp12p0,rrmscdpp12p5,rrmscdpp15p0+from+keplerstellar+where+st_delivname=%27q1_q17_dr25_stellar%27&format=csv"
+check1,479767,4af0751cd27fe4c04c4337a4204de0e69b1e82d0f0102b743749e83a677ce7c8,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/AJ/151/68&-out.max=5000
+tce.csv,40508086,a731be7251eec15bc7c18954d02886a63ce4c655419c6f25dbcbccfa2f253736,https://exoplanetarchive.ipac.caltech.edu/TAP/sync?format=csv&query=select+*+from+q1_q17_dr25_tce
+koi.csv,11843781,a85348f20082d24fb14d4a05a9a44c644b801998fad7cec36f8980eb1f0a69ab,https://exoplanetarchive.ipac.caltech.edu/TAP/sync?format=csv&query=select+*+from+cumulative
+toi.csv,432648,9c85d8dba985b63c8c64457ddebdd9f4e3a0d9ca13747500449ec3dc2f35849f,"https://exoplanetarchive.ipac.caltech.edu/TAP/sync?format=csv&query=select+toi,tid,ra,dec,pl_orbper+from+toi"
