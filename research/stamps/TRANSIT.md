@@ -1,0 +1,39 @@
+# One sky position, two periods and a misplaced planet alert
+
+**The dips attributed to KOI-4909.01 are best explained by an eclipsing binary in the direction of V31, also known as V627 Lyr.** The recurring deep eclipse has a period of **3.3064059 ± 0.0000039 days**. A second eclipse about a tenth as deep explains why the candidate record used half that period. The same patch of sky also shows a slower-changing wave with a different period near 3.23 days. Ground surveys had already recognized the binary. The contribution here is a quantitative reconciliation of the periods, the displaced Kepler alert and the dependence of the measured depth on detector orientation.
+
+The principal source is near **KIC 2437884**, TIC 122364417, Gaia DR3 2051293427302195584, RA 290.26026°, Dec +37.78584°. Its neighbor KIC 2437897 is about 6.5″ away. The [release-by-release audit](transit_lit/README.md) shows why the two were confused. The published DR25 Kepler offset on the neighbor lands within 0.072″ of the proposed Gaia position. A [fresh difference-image analysis](transit_pixel/README.md) using five quarters finds the primary within 0.28″. The two estimates use overlapping Kepler data. Neither excludes an unresolved source.
+
+## Searching underneath variability
+
+We ran box least squares on 240 [Kepler IRIS](iris_receipts.csv) series in NGC 6791. We removed a 49-sample median per continuous stretch and clipped scaled residuals at ±8. The search used data before BKJD 495, then tested the chosen period, epoch and duration on the later observations. Upstream IRIS processing and gross outlier bounds used the full series. Only the ephemeris search was separated in time. BKJD is BJD minus 2,454,833.
+
+The [480 searches](residuals.csv) tested 14,400 log-spaced periods from 2.2 to 55 days and 51 local trials per sign, **6,936,480 period evaluations** counting repeats. Durations ranged from 0.082 to 0.246 day. We required a mean event contrast above five standard errors and a positive sign in over 65% of windows in both intervals, with at least five later windows. There were **29 repeating dips and 19 repeating peaks**. Brightenings can also repeat due to actual variability. The inverted search cannot yield a calibrated false-positive rate.
+
+In a subsequent [alias check](transit_aliases.csv), 28 of 29 dips lay within 0.001 of a half-integer in units of the published period, or within 0.002 of an integer in units of the strongest Fourier period, up to 20. This is a triage rule. An eclipse can itself create the strongest Fourier peak. The 3.18695-day dip on KIC 2436988, for example, agrees in period and epoch with the stronger KIC 2437060 binary 12.5″ away. Only **KIC 2437884** escaped both comparisons. Its discovery-interval fit predicted dips in **269 of 286** later windows. Its published 3.23-day variation is appreciably faster.
+
+## What repeats
+
+![Primary and secondary eclipses, a scan of the fitted depth at trial phases, and out-of-eclipse periods](binary.svg)
+
+The top panels show binned means with pointwise standard errors. Their vertical scales differ. Dark curves indicate fitted shapes. The lower left scans 341 overlapping phase windows away from primary eclipse. The lower right shows the highest peak in each 94-day segment, sized by Lomb–Scargle power.
+
+- **Primary.** A robust trapezoid averaged over 13 subexposure points gives [epoch BKJD 132.40804 ± 0.00076](transit_fit.csv), 2.14 ± 0.08 hours between first and last contact and 1.28 ± 0.05 hours at half depth. Uncertainties delete blocks of 27 cycles. The fitted ephemeris uses all available years. [Early and late times](transit_clock.csv) agree with this line to within a minute on average. Individual blocks are less stable, including a −15.6 ± 4.3 minute estimate in a very shallow block. We found no compelling evidence for a third body.
+- **Secondary.** Holding the primary shape fixed, the phase-0.5 loss is **0.315 ± 0.062** versus **2.870 ± 0.180** at phase zero in 1,000 times the IRIS corrected-flux column. [Three baseline choices](transit_tests.csv) yield 0.297–0.315. A separate robust fit with a free timing shift returns **+5.3 ± 5.7 minutes** relative to half phase, compatible with zero. Both halves give a positive secondary. None of 100,000 sign flips of 12-cycle group sums matched the observed positive sum at exact half phase. The flips assume symmetric independent groups and ignore target selection. They supply a conditional diagnostic only. The strongest [phase scan](transit_scan.csv) response is at 0.5025. A separate raw image projection gives a secondary-to-primary ratio of 0.139 ± 0.028.
+- **Other variation.** After excluding ±0.095 day at both eclipses and removing nine-day linear trends, 53,251 samples give a [3.23164-day peak](modulation.csv) in a 0.24–0.39 cycles/day search. Its power is 0.088 versus 0.017 at the eclipse frequency. A 24-day piecewise sinusoid derived from IRIS and projected onto the pixels peaks within 0.52″ of the same Gaia position in Q1, Q3, Q4 and Q13. [Q2 disagrees](modulation_position.csv) by about 6.6″ and has the weakest template. A changing spot pattern is plausible. These data cannot assign a stellar spin period or establish a synchronized orbit. The template and the pixels share photons.
+
+[Per-event measurements](transit_events.csv) · [Binned curves](transit_profile.csv) · [Photometric model](dipfit.py) · [Timing tests](binary_check.py) · [Pixel regression](modulation.py)
+
+## The apparent change in depth follows Kepler's roll
+
+![Four observing orientations repeatedly give different primary depths in IRIS. Direct aperture losses are much more stable.](roll.svg)
+
+The orientation used in Q1 produces an average scaled loss of 4.35, versus 1.65 in the Q2 orientation. A change of **2.65-fold** looks dramatic. Yet across all four complete sequences of four quarters, the ordering of the [quarter means](seasonal.csv) is identical. The orientations represented by Q1, Q4, Q3 and Q2 always rank from deepest to shallowest. The fifth Q1 orientation in Q17 is deep again. In a separate 1.5-pixel-radius measurement the mean [raw losses](transit_pixel/raw_quarters.csv) span only 9.36–10.40 electrons per second across the five measured quarters. Error bars show standard errors across events.
+
+We assigned quarters using [mission gaps](../oscillations/quarters.csv) and held out one complete four-quarter sequence at a time. Predicting the means by roll orientation reduced squared error by **84.2%** versus predicting one mean from the other three sequences. Quarter medians gave 83.2%. For the secondary, orientation prediction made the errors larger. We fixed the first sequence and enumerated every permutation of the next three. Only **1 of 13,824** alignments produced as much dispersion among the four orientation means. The [test](season_tests.csv) is retrospective, assumes exchangeability within each sequence and shares a fitted shape across years. It is not a survey significance level.
+
+The result strongly favors orientation-dependent extraction or dilution. Do not use the IRIS amplitudes to estimate a physical radius or infer changing eclipse geometry. The different window definitions and flux scales also preclude dividing IRIS by raw pixel values to infer a precise dilution. A decisive check would resolve the field during both eclipses and adjacent bright phases, then measure radial velocities and the variation outside eclipse separately for each star.
+
+## Reproduction
+
+Run the [parent replay](RUN.md) through its boxes stage. From the repository root use `python research/stamps/replay.py boxes` to rerun the search and follow-up, reusing cached box results. See the [pixel workflow](transit_pixel/README.md) and [catalog audit](transit_lit/README.md) for their individual commands. The raw observations are public. The CSVs and figures above can be inspected offline.

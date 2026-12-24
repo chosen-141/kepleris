@@ -8,6 +8,8 @@ Three other Kepler signals favor stars identified in an earlier ground survey ov
 
 ![Five stellar fields with variable-light positions compared to Gaia and independently reduced IRIS phase curves](directions.svg)
 
+[Additional search in 240 variable stars and the identification of KOI-4909.01](TRANSIT.md)
+
 ## Question and prior evidence
 
 A Kepler pixel spans about 4 arcseconds. An eclipse that is easy to detect may come from a neighbor inside the same pixel. This matters for estimating radii, membership and the frequency of binaries in star clusters.

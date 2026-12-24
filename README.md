@@ -2,11 +2,21 @@
 
 [Explore the interactive atlas](https://chosen-141.github.io/kepleris/) · [Read the findings](FOLLOWUP.md) · [Open the continuation notebook](https://colab.research.google.com/github/chosen-141/kepleris/blob/main/notebooks/continue.ipynb)
 
+## Latest results
+
+[Read the ten main findings](DEEP_FIELD.md) · [Explore five crowded fields](https://chosen-141.github.io/kepleris/#cluster) · [Trace the eclipses of V31](research/stamps/TRANSIT.md)
+
+**Which star is eclipsing?** Five Kepler quarters place the lost light about 1.5″ northeast of the star associated with KIC 2569880. A separate test using Gaia supports a revised identification for V691 Lyr. The latest work also completes a [paired TESS survey](research/coolstars/extension/README.md) of 278 cool stars. The combined tally is **2,571 light-curve products**. No new planet or previously unknown phenomenon is confirmed.
+
+![Positions of the changing light compared with published Gaia counterparts](research/stamps/directions.svg)
+
+## Earlier investigations
+
 **What is crossing Kepler-1517?** Kepler and TESS show a repeatable transit every 5.546085 days. Its classification is disputed. A nearby oscillation helps predict how the signal changes across the Kepler mission, but fails to improve the later TESS predictions. We cannot determine the mass from these observations alone.
 
 [Main investigation](research/full/README.md) · [32-system search](research/full/SURVEY.md) · [Run the follow-up](research/full/RUN.md) · [First release](FINDINGS.md)
 
-KEPLERIS screened 200,038 Kepler catalogue entries and analysed 1,744 distinct light curves across both missions. The follow-up adds 750 curves. Known-object recoveries, new measurements and unverified signals are reported separately. No new planet or distinct new astronomical phenomenon has been confirmed.
+Through the previous release, KEPLERIS screened 200,038 Kepler catalogue entries and analysed 1,744 distinct light curves across both missions. The follow-up adds 750 curves. Known-object recoveries, new measurements and unverified signals are reported separately. No new planet or distinct new astronomical phenomenon has been confirmed.
 
 ![Orbit and nearby oscillation predictions across the Kepler quarters](research/full/beat.svg)
 

@@ -88,6 +88,14 @@ if __name__ == "__main__":
     if args.stage in ["imaging", "all"]:
         imaging()
     if args.stage in ["boxes", "all"]:
-        call("residuals.py")
+        for step in ("residuals", "dipfit", "binary_check", "modulation"):
+            call(step + ".py")
+        work = root / "transit_pixel"
+        work.mkdir(exist_ok=True)
+        for step in ("locate", "joint", "profile", "figure"):
+            call("transit_pixel/" + step + ".py", work)
+        call("transit_pixel/check.py")
+        call("seasons.py")
+        call("transit_lit/audit.py", root / "transit_lit", "--fetch")
     if args.stage in ["export", "all"]:
         publish()
