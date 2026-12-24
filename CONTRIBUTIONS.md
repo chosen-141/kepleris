@@ -1,0 +1,9 @@
+# Contributions and attribution
+
+The project owner set the mission, named the three TESS targets and the Sector 1 time of interest, authorized use of the existing repository, and approved independent sampling from online data. The prior investigation is owner-reported context.
+
+OpenAI Codex and parallel AI agents selected additional observations, implemented and ran the software, made the measurements, assessed the literature and catalogues, generated the figures and atlas, and drafted these interpretations, exercises and documents. A repository account or commit identity reflects publication access and does not certify human authorship.
+
+No human analysis, independent confirmation or student discovery is claimed for this release. Future investigators should record the date, data, decision rule, predictions made before inspection, measurements and revisions in the workbook. Name actual reviewers only after their participation and consent.
+
+NASA, the Kepler and TESS mission teams, STScI/MAST, the NASA Exoplanet Archive, ESA Gaia and DPAC, CDS, the catalogue authors and scientific software maintainers supplied the underlying observations and resources. See the linked papers and source records. No researcher or organization was contacted.

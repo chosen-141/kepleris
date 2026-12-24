@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite this software snapshot and the underlying mission products and catalogues. Computational analysis was AI-generated."
+title: "KEPLERIS archival photometry search"
+type: software
+authors:
+  - name: "KEPLERIS project"
+version: 0.1.0
+repository-code: "https://github.com/chosen-141/kepleris"
+url: "https://chosen-141.github.io/kepleris/"

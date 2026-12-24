@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 295" font-family="sans-serif" font-size="14" fill="#173457">
+<title>Sample C, corrected flux change in parts per million versus hour</title>
+<rect width="780" height="295" fill="#f5f8fa"/>
+<text x="24" y="29" font-weight="bold">C   /   Flux change (ppm)</text>
+<text x="756" y="29" text-anchor="end">TESS   ·   Sector 1</text>
+<path d="M76 49v188" stroke="#dce6ec"/>
+<text x="76" y="258" text-anchor="middle">0</text>
+<path d="M160 49v188" stroke="#dce6ec"/>
+<text x="160" y="258" text-anchor="middle">0.5</text>
+<path d="M244 49v188" stroke="#dce6ec"/>
+<text x="244" y="258" text-anchor="middle">1</text>
+<path d="M328 49v188" stroke="#dce6ec"/>
+<text x="328" y="258" text-anchor="middle">1.5</text>
+<path d="M412 49v188" stroke="#dce6ec"/>
+<text x="412" y="258" text-anchor="middle">2</text>
+<path d="M496 49v188" stroke="#dce6ec"/>
+<text x="496" y="258" text-anchor="middle">2.5</text>
+<path d="M580 49v188" stroke="#dce6ec"/>
+<text x="580" y="258" text-anchor="middle">3</text>
+<path d="M664 49v188" stroke="#dce6ec"/>
+<text x="664" y="258" text-anchor="middle">3.5</text>
+<path d="M748 49v188" stroke="#dce6ec"/>
+<text x="748" y="258" text-anchor="middle">4</text>
+<path d="M76 49h672" stroke="#ccd9e2"/>
+<text x="65" y="54" text-anchor="end">8000</text>
+<path d="M76 96h672" stroke="#ccd9e2"/>
+<text x="65" y="101" text-anchor="end">4000</text>
+<path d="M76 143h672" stroke="#8096a8"/>
+<text x="65" y="148" text-anchor="end">0</text>
+<path d="M76 190h672" stroke="#ccd9e2"/>
+<text x="65" y="195" text-anchor="end">-4000</text>
+<path d="M76 237h672" stroke="#ccd9e2"/>
+<text x="65" y="242" text-anchor="end">-8000</text>
+<path d="M81.0 167.1h.01M86.6 164.9h.01M92.2 157.5h.01M97.8 168.7h.01M103.4 163.6h.01M109.0 164.7h.01M114.6 162.5h.01M120.2 166.8h.01M125.8 167.1h.01M131.4 171.5h.01M137.0 164.2h.01M142.6 158.2h.01M148.2 162.6h.01M153.8 163.0h.01M159.4 149.7h.01M165.0 160.4h.01M170.6 154.5h.01M176.2 162.8h.01M181.8 158.5h.01M187.4 160.9h.01M193.0 152.1h.01M198.6 152.1h.01M204.2 141.4h.01M209.8 138.7h.01M215.4 149.0h.01M221.0 145.0h.01M226.6 133.5h.01M232.2 133.7h.01M237.8 132.5h.01M243.4 127.1h.01M249.0 123.8h.01M254.6 107.0h.01M260.2 112.7h.01M265.8 112.4h.01M271.3 116.5h.01M276.9 99.0h.01M282.5 96.3h.01M288.1 91.2h.01M293.7 81.6h.01M299.3 82.3h.01M304.9 88.2h.01M310.5 80.3h.01M316.1 78.6h.01M321.7 87.3h.01M327.3 82.9h.01M332.9 72.9h.01M338.5 73.2h.01M344.1 76.7h.01M349.7 69.0h.01M355.3 73.7h.01M360.9 72.5h.01M366.5 77.4h.01M372.1 82.2h.01M377.7 81.1h.01M383.3 81.4h.01M388.9 79.0h.01M394.5 91.6h.01M400.1 95.8h.01M405.7 92.3h.01M411.3 98.7h.01M416.9 99.8h.01M422.5 104.2h.01M428.1 115.4h.01M433.7 106.2h.01M439.3 117.3h.01M444.9 113.0h.01M450.5 120.9h.01M456.1 132.7h.01M461.7 113.9h.01M467.3 118.9h.01M472.9 136.5h.01M478.5 127.9h.01M484.1 119.1h.01M489.7 134.2h.01M495.3 132.3h.01M500.9 143.4h.01M506.5 150.5h.01M512.1 142.6h.01M517.7 152.1h.01M523.3 139.7h.01M528.9 138.8h.01M534.5 150.6h.01M540.1 137.2h.01M545.7 138.7h.01M551.3 137.2h.01M556.9 141.1h.01M562.5 141.5h.01M568.1 140.5h.01M573.7 147.2h.01M579.3 159.7h.01M584.9 166.3h.01M590.5 162.5h.01M596.1 157.8h.01M601.7 165.0h.01M607.3 168.3h.01M612.9 177.1h.01M618.5 166.3h.01M624.1 175.0h.01M629.7 158.2h.01M635.3 175.8h.01M640.9 163.7h.01M646.5 157.8h.01M652.1 174.9h.01M657.7 174.3h.01M663.3 166.3h.01M668.9 173.5h.01M674.5 170.7h.01M680.1 172.7h.01M685.7 178.3h.01M691.3 168.1h.01M696.9 173.6h.01M702.5 156.5h.01M708.1 159.8h.01M713.7 167.2h.01M719.3 169.3h.01M724.9 171.1h.01M730.5 158.5h.01M736.1 175.5h.01M741.7 170.3h.01M747.3 171.0h.01" stroke="#007674" stroke-width="6" stroke-linecap="round"/>
+<text x="412" y="283" text-anchor="middle">Elapsed hours</text>
+</svg>

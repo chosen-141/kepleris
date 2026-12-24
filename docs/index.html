@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>KEPLERIS · Stellar signal atlas</title>
+  <meta name="description" content="Explore TESS light curves, phase folds and box least squares searches. Inspect the evidence and limitations for each signal.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-16 -16 32 32'%3E%3Ccircle fill='%23ffb781' r='15'/%3E%3Ccircle cx='-5' cy='5' r='8' fill='%23090e17'/%3E%3C/svg%3E">
+  <meta name="theme-color" content="#090e17">
+  <link rel="stylesheet" href="style.css">
+  <script src="atlas.js" defer></script>
+  <script src="eclipse.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#explore">Skip to data</a>
+<header>
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Kepleris home"><svg width="39" height="39" viewBox="-21 -21 42 42" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle r="13"/><ellipse rx="22" ry="5.4" transform="rotate(-35)"/><circle cx="12" cy="-13" r="3.5" fill="#ffb47b" stroke="#090e17"/></svg>KEPLERIS</a>
+    <nav><a href="#explore">TESS</a><a href="#kepler">Kepler</a><a href="#event">Field note</a><a href="#methods">Methods</a></nav>
+    <a class="git" href="https://github.com/chosen-141/kepleris">GitHub</a>
+  </div>
+</header>
+<main>
+  <div class="sky">
+    <div class="wrap hero">
+      <canvas id="sun" width="1600" height="640" aria-hidden="true"></canvas>
+      <div class="intro">
+        <div class="overline"><span class="star">✧</span> Time-domain astronomy</div>
+        <h1>Stellar signal <i>atlas</i></h1>
+        <p>Inspect changes in starlight across TESS observations and trace each signal back to the evidence.</p>
+      </div>
+    </div>
+  </div>
+  <div class="band"><dl id="stats" class="wrap"></dl></div>
+  <section class="wrap" id="explore">
+    <div class="row"><h2>Signal explorer</h2><a href="data.json" download><span>Download </span>data ↓</a></div>
+    <noscript>Enable JavaScript for the interactive plots, or download the JSON above.</noscript>
+    <p id="error" role="status">Reading the survey…</p>
+    <div id="browser" hidden>
+      <aside>
+        <div class="filters">
+          <input type="search" id="query" aria-label="Find target by TIC number" placeholder="Search TIC">
+          <label for="sort">Sort by</label>
+          <select id="sort">
+            <option value="snr">Transit S/N</option>
+            <option value="score">Anomaly score</option>
+            <option value="period">Longest period</option>
+            <option value="id">TIC number</option>
+          </select>
+        </div>
+        <div id="targets" role="group" aria-label="Survey targets"></div>
+        <div id="count" aria-live="polite"></div>
+      </aside>
+      <article id="detail">
+        <div class="row"><h3 id="target"></h3><a id="evidence">Evidence</a></div>
+        <div id="status"></div>
+        <div id="tabs" role="group" aria-label="Plot">
+          <button data-plot="light">Light curve</button>
+          <button data-plot="fold">Phase fold</button>
+          <button data-plot="power">Periodogram</button>
+        </div>
+        <div class="chart" id="chart"></div>
+        <div class="row tools"><span>Drag to zoom · Tap for values</span><button id="reset">Reset</button><button id="save">Save SVG ↓</button></div>
+        <dl id="values"></dl>
+        <p id="notes"></p>
+        <small id="caption"></small>
+      </article>
+    </div>
+    <p class="fine">The explorer shows selected survey signals. The anomaly score orders unusual light curves on a 0–100 scale. It does not measure discovery probability. <a data-path="candidates/catalogue.csv">Full catalogue</a></p>
+  </section>
+  <section class="wrap split" id="event">
+    <div>
+      <div class="overline">Field note &nbsp; / &nbsp; TESS sector 1</div>
+      <h2>A burst of light<br>in TIC 231090784</h2>
+      <p id="peak">Inspect the two-minute samples around BTJD 1341.90.</p>
+      <p class="fine">Günther et al. (2020) catalogued this flare. Which stellar component produced it remains uncertain. The report also examines TIC 144048277 and TIC 369715879.</p>
+      <a data-path="research/focus/README.md">Read the case studies</a>
+    </div>
+    <div>
+      <div class="chart" id="eventPlot"></div>
+      <small>Quality flag 0 · Corrected flux relative to the sector median · <a href="focus.json" download>Samples ↓</a></small>
+    </div>
+  </section>
+  <section class="wrap split" id="kepler">
+    <div>
+      <div class="overline">Catalogue search &nbsp; / &nbsp; Kepler DR25</div>
+      <h2>Noise outliers</h2>
+      <p id="rankSummary">Which stars have unusual noise profiles across timescales?</p>
+      <p class="fine">The score averages three percentile ranks. The ratio compares noise across 14 timescales with 48 similar stars. A value above 1 means more noise than peers.</p>
+      <p class="fine">A match links the star to the Kirk et al. (2016) eclipsing binary catalogue. A missing match cannot establish novelty.</p>
+      <a data-path="research/catalog.md">Analysis</a> &nbsp; <a data-path="research/catalog_rank.csv">All rankings</a>
+    </div>
+    <div id="ranks" hidden>
+      <div class="filters">
+        <input id="kic" type="search" placeholder="Search KIC" aria-label="Search Kepler ranks by KIC">
+        <select id="match" aria-label="Filter on Kirk binary catalogue match">
+          <option value="all">All records</option>
+          <option value="1">Kirk match</option>
+          <option value="0">No Kirk match</option>
+        </select>
+      </div>
+      <div id="tableWrap" tabindex="0" role="region" aria-label="Ranked Kepler data">
+        <table aria-label="Kepler DR25 noise outliers">
+          <thead><tr><th>Rank</th><th>KIC</th><th>Score</th><th>Ratio</th><th>Kirk</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <small id="matches" aria-live="polite"></small>
+    </div>
+  </section>
+  <section class="wrap split" id="methods">
+    <div>
+      <div class="overline">Methods &nbsp; / &nbsp; Sensitivity</div>
+      <h2>Recovery tests</h2>
+      <p>How often does the strongest box least squares (BLS) peak land within 1% of an injected orbital period?</p>
+      <p class="fine">These tests use artificial transits. Recovery depends on the sample, cadence, noise and search grid.</p>
+      <a data-path="METHODOLOGY.md">Study the methods</a>
+    </div>
+    <div id="bench"></div>
+  </section>
+  <section class="wrap resources">
+    <div><h3>How to read a fold</h3><p>A dip near zero hours may repeat at the trial period. Look for a second eclipse and compare alternating events before inferring a planet.</p></div>
+    <div><h3>Scientific review</h3><p>Check which signals were rejected, what remains unresolved and why.</p><a data-path="FINDINGS.md">Findings</a> <a data-path="LIMITATIONS.md">Limitations</a></div>
+    <div><h3>Repeat the search</h3><p>Set up the Python environment, retrieve the archive products and run the pipeline.</p><a data-path="REPRODUCIBILITY.md">Instructions</a> <a data-path="candidates/catalogue.json">Catalogue</a></div>
+  </section>
+</main>
+<footer><div class="wrap row"><span>KEPLERIS &nbsp; / &nbsp; Research snapshot</span><a href="#top">Back to top ↑</a></div></footer>
+</body>
+</html>
