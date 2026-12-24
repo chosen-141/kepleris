@@ -192,9 +192,9 @@ class Plot {
 function survey({summary,benchmarks,targets}) {
   metrics($("#stats"),[
     ["Kepler stars screened",format(summary.screened)],
-    ["TESS targets",format(summary.stars)],
-    ["Light curves",format(summary.curves)],
-    ["Injections",format(summary.injections)],
+    ["Initial TESS targets",format(summary.stars)],
+    ["Initial curves",format(summary.curves)],
+    ["Initial injections",format(summary.injections)],
     ["New confirmations",format(summary.confirmed)]
   ]);
   for (const {method,trials,recovered} of benchmarks) {
@@ -301,3 +301,60 @@ read("rank.json").then(({eligible,rows}) => {
   $("#match").onchange=filter;
   filter();
 }).catch(() => { $("#rankSummary").textContent = "Open the rankings file for the Kepler results."; });
+
+read("centers.json").then(rows => {
+  const menu = $("#blendName"), plot = $("#blendPlot"), canvas = $("#clusterChart");
+  const notes = {
+    "6791-42":"Both eclipse depths point northeast of KIC 2569880. Ground images show faint light nearby. No second star has been securely identified.",
+    "6791-02":"The Kepler signal falls closer to the fainter star. Earlier coordinates favor the brighter one. The pair is only 0.7 arcsecond apart.",
+    "6791-06":"Gaia independently records the same cycle on the neighboring source. The position agrees with observations published in 2007.",
+    "6791-29":"The 7.07-hour signal follows a star four magnitudes fainter than the proposed red giant. An earlier ground survey located it there too.",
+    "6791-39":"The signal falls on the fainter star seen in Hubble images. The stronger of its two maxima changes over time. The cause remains uncertain."
+  };
+  for (const r of rows) menu.add(new Option(r.name,r.id));
+  menu.value = "6791-42";
+  const text = (x,y,t,c="#9fbbcc",a="middle",size=14) =>
+    `<text x="${x}" y="${y}" fill="${c}" text-anchor="${a}" font-size="${size}">${t}</text>`;
+  const line = (x,y,u,v,c="#24364a") => `<path stroke="${c}" d="M${x} ${y}L${u} ${v}"/>`;
+  const point = (x,y,fill,r=5) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${fill}" stroke="#0b1925" stroke-width="1.25"/>`;
+  function render() {
+    const r=rows.find(v=>v.id===menu.value), isMap=plot.value==="map";
+    let out="";
+    if (isMap) {
+      const X=v=>151-48*v, Y=v=>132-48*v;
+      for (let i=-2;i<=2;i++) {
+        out+=line(X(i),12,X(i),252)+line(31,Y(i),271,Y(i));
+        out+=text(X(i),269,i)+text(15,Y(i)+5,i);
+      }
+      out+=text(151,290,"East (arcsec)");
+      out+='<path d="M144 125l14 14m-14 0l14 -14" fill="none" stroke="#ffb781" stroke-width="3"/>';
+      if (r.alt) out+=`<circle cx="${X(r.alt[0])}" cy="${Y(r.alt[1])}" r="13" stroke="#9dd6fc" stroke-width="2" fill="none"/>`;
+      out+=text(301,35,"×   Published star","#ffb781","start",16);
+      if(r.alt) out+=text(301,60,"○   Alternative star","#9dd6fc","start",16);
+      out+=text(301,101,"QUARTER     OFFSET","#99afc8","start",13);
+      const colors=["#6ae5c6","#f8d778","#c6b1ff","#93cafa","#f495b9"];
+      r.q.forEach((q,i)=>{
+        out+=point(X(r.dx[i]),Y(r.dy[i]),colors[i],5.5)+point(307,124+i*29,colors[i]);
+        out+=text(323,129+i*29,"Q"+q,"#eff6fa","start",16)+text(474,129+i*29,Math.hypot(r.dx[i],r.dy[i]).toFixed(2)+"″","#eff6fa","end",16);
+      });
+    } else {
+      const low=Math.min(...r.fold),high=Math.max(...r.fold);
+      const X=t=>64+t*426,Y=v=>235-(v-low)/(high-low)*186;
+      for(let i=0;i<5;i++) {
+        const v=low+(high-low)*i/4;
+        out+=line(64,Y(v),490,Y(v))+text(53,Y(v)+5,v.toFixed(1),"#9fbbcc","end")+text(X(i/4),258,i/4);
+      }
+      const coords = r.fold.map((v,i)=>[X((i+.5)/80),Y(v)]);
+      out+=text(64,23,"Median IRIS flux  ×  1,000","#cee3ed","start",15);
+      out+=`<polyline stroke="#80e4c8" stroke-width="1.8" fill="none" points="${coords.map(p=>p.join(",")).join(" ")}"/>`;
+      coords.forEach(([x,y])=>{out+=point(x,y,"#80e4c8",3)});
+      out+=text(275,287,"Cycle from BKJD 850");
+    }
+    canvas.innerHTML=out;
+    canvas.setAttribute("aria-label",r.name+" "+plot.selectedOptions[0].text+". "+notes[r.id]);
+    $("#blendInfo").textContent="KIC "+r.kic+"  /  "+r.period.toFixed(7)+" d";
+    $("#finding").textContent=notes[r.id];
+  }
+  menu.onchange=plot.onchange=render;
+  render();
+}).catch(()=>{$("#finding").textContent="Position data unavailable. See the linked source table."});

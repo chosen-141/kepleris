@@ -1,0 +1,18 @@
+{
+  "prior_light_curves": 1744,
+  "prior_ids": 565,
+  "paired_curves": 556,
+  "paired_samples": 8144216,
+  "paired_overlap_63_star_study": 126,
+  "extra_curves": 8,
+  "extra_samples": 121045,
+  "extra_overlap_63_star_study": 0,
+  "extra_overlap_prior": 0,
+  "paired_overlap_prior": 0,
+  "ids": 279,
+  "prior_id_overlap": [],
+  "combined_curves": 2308,
+  "combined_ids": 844,
+  "additional_pixel_files": 4,
+  "additional_pixel_overlap_63_star_study": 0
+}

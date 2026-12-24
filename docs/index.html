@@ -16,7 +16,7 @@
 <header>
   <div class="wrap">
     <a class="brand" href="./" aria-label="Kepleris home"><svg width="39" height="39" viewBox="-21 -21 42 42" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle r="13"/><ellipse rx="22" ry="5.4" transform="rotate(-35)"/><circle cx="12" cy="-13" r="3.5" fill="#ffb47b" stroke="#090e17"/></svg>KEPLERIS</a>
-    <nav><a href="#explore">TESS</a><a href="#kepler">Kepler</a><a href="#event">Field note</a><a href="#methods">Methods</a></nav>
+    <nav><a href="#cluster">Cluster</a><a href="#explore">TESS</a><a href="#kepler">Kepler</a><a href="#event">Field note</a><a href="#methods">Methods</a></nav>
     <a class="git" href="https://github.com/chosen-141/kepleris">GitHub</a>
   </div>
 </header>
@@ -32,13 +32,32 @@
     </div>
   </div>
   <div class="band"><dl id="stats" class="wrap"></dl></div>
+  <section class="wrap split" id="cluster">
+    <div>
+      <div class="overline">NGC 6791 &nbsp; / &nbsp; Source identification</div>
+      <h2>Which star is dimming?</h2>
+      <p>In a crowded field, Kepler records several stars in one pixel. The part of the image that changes during an eclipse can point to a different star.</p>
+      <p id="finding" aria-live="polite"></p>
+      <p class="fine">Each dot locates a signal in one quarter. North is up and east is left. The cross marks the published Gaia source.</p>
+      <p class="fine"><a data-path="research/stamps/README.md">Check the positions</a> &nbsp; · &nbsp; <a data-path="research/stamps/candidates.csv">Source table</a></p>
+      <p class="fine"><a data-path="research/kepler92/README.md">Kepler-92 test</a> &nbsp; · &nbsp; <a data-path="research/coolstars/README.md">Cool-star flares</a></p>
+    </div>
+    <div class="cluster-card">
+      <div class="row cluster-tools">
+        <select id="blendName" aria-label="Variable star"></select>
+        <select id="blendPlot" aria-label="Cluster measurement"><option value="map">Sky position</option><option value="curve">Folded light</option></select>
+      </div>
+      <svg id="clusterChart" viewBox="0 0 510 292" role="img" aria-label="Sky position and phase of the selected signal"></svg>
+      <div class="cluster-data"><span id="blendInfo"></span><a href="centers.json" download>Data ↓</a></div>
+    </div>
+  </section>
   <section class="wrap split" id="follow">
     <div>
       <div class="overline">Follow-up &nbsp; / &nbsp; 750 more light curves</div>
       <h2>One transit, two interpretations</h2>
       <p>Kepler and TESS record the same 5.546085-day dip. The NASA archive lists Kepler-1517 b as a planet. Published research argues for a much heavier companion.</p>
       <p class="fine">An extra oscillation helps explain why the signal at twice the orbital frequency changes. A model fitted to the early quarters predicts the late ones, and vice versa. Its predictions worsen when extended to TESS.</p>
-      <a data-path="research/full/README.md">Compare the evidence</a>
+      <a data-path="research/companion/README.md">Test the stellar frequencies</a> &nbsp; · &nbsp; <a data-path="research/full/README.md">Original analysis</a>
       <p class="fine"><a data-path="research/pulse/README.md">Published flares</a> &nbsp; · &nbsp; <a data-path="research/rotation/README.md">Pulse timing</a> &nbsp; · &nbsp; <a data-path="research/oscillations/README.md">Stellar oscillations</a> &nbsp; · &nbsp; <a data-path="research/full/SURVEY.md">32 systems</a></p>
     </div>
     <div style="min-width:0;background:var(--panel);padding:18px;border-radius:10px;border:1px solid var(--line)">
@@ -160,7 +179,7 @@ flux.onchange=wave.onchange=redraw;redraw();
   </section>
   <section class="wrap resources">
     <div><h3>How to read a fold</h3><p>A dip near zero hours may repeat at the trial period. Look for a second eclipse and compare alternating events before inferring a planet.</p></div>
-    <div><h3>Scientific review</h3><p>Check which signals were rejected, what remains unresolved and why.</p><a data-path="FOLLOWUP.md">Findings</a> <a data-path="LIMITATIONS.md">Limitations</a></div>
+    <div><h3>Scientific review</h3><p>Check which signals were rejected, what remains unresolved and why.</p><a data-path="DEEP_FIELD.md">Findings</a> <a data-path="LIMITATIONS.md">Limitations</a></div>
     <div><h3>Repeat the search</h3><p>Set up the Python environment, retrieve the archive products and run the pipeline.</p><a data-path="REPRODUCIBILITY.md">Instructions</a> <a data-path="candidates/catalogue.json">Catalogue</a></div>
   </section>
 </main>
