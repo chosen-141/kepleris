@@ -1,0 +1,15 @@
+{
+  "published_outer_days": 75.732,
+  "predicted_synodic": 161.3435214991908,
+  "draws": 10000,
+  "fixed": {
+    "peak": 393.5747305828938,
+    "equal_or_greater": 4757,
+    "null99": 716.0244542080873
+  },
+  "quartic": {
+    "peak": 357.3609541351118,
+    "equal_or_greater": 42,
+    "null99": 336.8916052776693
+  }
+}

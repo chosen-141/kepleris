@@ -1,0 +1,5 @@
+file,url,sha256
+koi.csv,https://exoplanetarchive.ipac.caltech.edu/TAP/sync?format=csv&query=select+*+from+cumulative,a85348f20082d24fb14d4a05a9a44c644b801998fad7cec36f8980eb1f0a69ab
+tce.csv,https://exoplanetarchive.ipac.caltech.edu/TAP/sync?format=csv&query=select+*+from+q1_q17_dr25_tce,a731be7251eec15bc7c18954d02886a63ce4c655419c6f25dbcbccfa2f253736
+manifest.gz,https://stpubdata.s3.amazonaws.com/kepler/public/manifest.txt.gz,27f638853bfe248e0ae1c8b133a907cad318d89e75a137d59d85ef1020c8e3de
+stellar,"https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepid,tm_designation,ra,dec,teff,logg,kepmag,st_delivname,dutycycle,dataspan,nconfp,nkoi,ntce,rrmscdpp01p5,rrmscdpp02p0,rrmscdpp02p5,rrmscdpp03p0,rrmscdpp03p5,rrmscdpp04p5,rrmscdpp05p0,rrmscdpp06p0,rrmscdpp07p5,rrmscdpp09p0,rrmscdpp10p5,rrmscdpp12p0,rrmscdpp12p5,rrmscdpp15p0+from+keplerstellar+where+st_delivname=%27q1_q17_dr25_stellar%27&format=csv",364db4d7c94767839c73eaef15692617f65163857a2c0f4291b5e7d328fdc51b

@@ -1,0 +1,14 @@
+{
+  "start": 31,
+  "end": 45,
+  "periods": 2801,
+  "sample_days": 0.02043365,
+  "lookup_days": 0.00255420625,
+  "minimum_n": 22,
+  "ephemerides": 1670819,
+  "above": 124,
+  "below": 176,
+  "reference": 380.41600834516083,
+  "max": 615.299812559175,
+  "min": -520.2926115295471
+}
