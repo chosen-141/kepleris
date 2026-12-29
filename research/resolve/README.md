@@ -51,6 +51,12 @@ The 19 ultraviolet measurements are retained. None falls within the fixed minimu
 - **Inject false neighbors.** At 2,334 usable reference-star and exposure combinations we measured the original cutout, one with a fixed neighbor at 2% of the primary, and one with the neighbor dimming by up to 1% of the primary. They share the same background. Of [44 stars](controls.csv) with adequate coverage, none of the constant injections reached the observed 1.056 percentage point amplitude. The largest reached 0.875. The median recovered varying amplitude was 0.968. The tests reuse empirical profiles and omit additional shot noise. They cannot model every systematic.
 - **Use a separate wide-field survey.** In the public ZTF r series 727201200026944 we retained 1,171 of 1,214 measurements across 657 nights using zero catalog flags and a ±0.15 mag cut. After removing annual block means, the [fixed window](ztf.csv) gives 6.0 ± 2.2 millimagnitudes of dimming with night-grouped errors. The full template gives 6.9 ± 3.0 millimagnitudes, but [463 of 4,000 common shifts](ztf_scan.csv) correlate at least as well. The source is unresolved in these data. Only weak supporting evidence follows. [Binned values](ztf_fold.csv)
 
+### Can the earlier images predict later ones?
+
+A retrospective [time split](historical.csv) gives r = 0.916 over 40 griz frames from five nights before Kepler and 0.907 on 24 frames from two later nights. Keeping Kepler’s shape and phase fixed, we estimated one slope and intercept per filter from the earlier images only. Both later filters (g and r) had adequate training coverage. Compared to predicting their earlier per-filter means, squared error fell by 75.5% on those 24 frames. It fell by 56.4% for the mirror-aperture extraction and increased by 8.4% on the bright star. This is a test of amplitude transfer across CFHT epochs. The Kepler waveform was derived from its entire mission.
+
+Leaving one night out in turn reduces squared error by 91.4% for the profile ratios over 54 predictions on six nights. Training required four points and a template range of at least 0.1 for the filter. These requirements exclude sparse combinations, including all ultraviolet measurements. [Aggregate scores](forecast.csv) · [Matched predictions and errors](predictions.csv) · [Unsent review draft](DRAFT.md)
+
 ## What remains open
 
 The observations support assigning the published eclipses to the Hubble-resolved neighbor. They cannot distinguish a single close pair at that location from a more complex unresolved blend. Earlier Sloan and Pan-STARRS timing limitations stand. A third-party reduction of the Hubble and MegaPrime frames would test calibration choices. New subarcsecond red imaging through both minima and adjacent maxima could measure the true depths. Refresh the ephemeris before scheduling. The Hubble positional precision does not confer the same precision on the Kepler clock.
@@ -66,7 +72,10 @@ cd research/resolve
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MPLBACKEND=Agg
 export RESOLVE=cache
 python replay.py
+python temporal.py
 python -m pytest -q test_resolve.py
 ```
 
 This analysis uses [MAST Hubble](https://archive.stsci.edu/missions-and-data/hst) ACS imaging from programs [13297](https://www.stsci.edu/hst-program-info/program/?program=13297) and [17077](https://www.stsci.edu/hst-program-info/program/?program=17077), [CFHT](https://www.cfht.hawaii.edu/) MegaPrime/MegaCam products served by the [Canadian Astronomy Data Centre](https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/), [Gaia DR3](https://www.cosmos.esa.int/web/gaia/dr3), [Kepler IRIS](https://archive.stsci.edu/hlsp/iris) and the [ZTF public archive](https://irsa.ipac.caltech.edu/Missions/ztf.html) at IPAC. The team thanks the surveys and data centers for their public observations. No direct contact has been made.
+
+For the optional illustrated manuscript, install ReportLab and DejaVu fonts on Linux and run `python manuscript.py` after replay. Set `PAPER` to choose a PDF output path. To rebuild the interactive data, run `python atlas.py`.

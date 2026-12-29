@@ -305,7 +305,7 @@ read("rank.json").then(({eligible,rows}) => {
 read("centers.json").then(rows => {
   const menu = $("#blendName"), plot = $("#blendPlot"), canvas = $("#clusterChart");
   const notes = {
-    "6791-42":"Both eclipse depths point northeast of KIC 2569880. Ground images show faint light nearby. No second star has been securely identified.",
+    "6791-42":"Both eclipses point northeast of the bright star near KIC 2569880. Hubble resolves a star at that position, and CFHT measures the predicted fading. See the eclipse comparison above.",
     "6791-02":"The Kepler signal falls closer to the fainter star. Earlier coordinates favor the brighter one. The pair is only 0.7 arcsecond apart.",
     "6791-06":"Gaia independently records the same cycle on the neighboring source. The position agrees with observations published in 2007.",
     "6791-29":"The 7.07-hour signal follows a star four magnitudes fainter than the proposed red giant. An earlier ground survey located it there too.",
@@ -358,3 +358,61 @@ read("centers.json").then(rows => {
   menu.onchange=plot.onchange=render;
   render();
 }).catch(()=>{$("#finding").textContent="Position data unavailable. See the linked source table."});
+
+read("resolved.json").then(d=>{
+  const c=$("#hubble"), g=c.getContext("2d"), w=c.width;
+  function display(i){
+    const raw=atob(d.images[i]), n=Math.sqrt(raw.length), scale=n*(i===2?.05:1/32), px=w/scale;
+    const buf=document.createElement("canvas");
+    buf.width=n; buf.height=n;
+    const t=buf.getContext("2d"), a=t.createImageData(n,n);
+    for(let k=0;k<raw.length;k++)a.data.set([...d.palette[raw.charCodeAt(k)],255],4*k);
+    t.putImageData(a,0,0);
+    g.imageSmoothingEnabled=false;
+    g.drawImage(buf,0,0,w,w);
+    g.strokeStyle="#65ffdc";g.lineWidth=4;g.beginPath();
+    g.arc(w/2-px*d.pred[0],w/2-px*d.pred[1],px*.32,0,2*Math.PI);g.stroke();
+    g.strokeStyle="#fff";g.fillStyle="#fff";g.lineWidth=3;g.beginPath();
+    if(i===2){
+      g.moveTo(344,360);g.lineTo(376,360);g.moveTo(360,344);g.lineTo(360,376);
+    }
+    g.moveTo(32,675);g.lineTo(32+px,675);g.stroke();
+    g.font="26px monospace";g.fillText('1″',32,654);g.fillText("N ↑",610,51);g.fillText("← E",610,88);
+    g.font="bold 25px monospace";g.fillText(["ACS  /  2013","ACS  /  2022","CFHT  /  griz"][i],w-242,673);
+    $("#stampNote").textContent=i===2
+      ?"Light lost at the predicted times peaks 0.95″ east and 1.10″ north of the bright star (+). The ring marks Kepler’s prediction."
+      :"Hubble F814W. The faint star lies "+d.offset[i].to_kepler.toFixed(3)+"″ from the center of the ring, Kepler’s prediction. The image was taken outside eclipse.";
+  }
+  function chart(i){
+    const filter="griz"[i], m=d.curves[filter], svg=$("#lossView");
+    const top=Math.ceil(2*Math.max(m.baseline,...m.points.map(x=>x[1]))+.2)/2;
+    const X=v=>64+484*v,Y=v=>245-v*192/top;
+    const el=(tag,attrs,txt,par=svg)=>{
+      const obj=document.createElementNS("http://www.w3.org/2000/svg",tag);
+      Object.entries(attrs).forEach(([key,x])=>obj.setAttribute(key,x));
+      if(txt!=null)obj.textContent=txt;
+      par.appendChild(obj);return obj;
+    };
+    svg.replaceChildren();
+    const label=(x,y,txt,anchor="middle")=>el("text",{x,y,"text-anchor":anchor,fill:"#c4d4e2","font-size":16},txt);
+    for(let j=0;j<=4;j++){
+      el("path",{d:"M64 "+Y(top*j/4)+"h484",stroke:"#324153"});
+      label(55,Y(top*j/4)+5,(top*j/4).toFixed(2),"end");label(X(j/4),268,j/4);
+    }
+    label(64,28,"Faint star’s light  /  bright star’s light (%)","start");
+    label(305,294,"Fraction of a 12.32-hour orbit");
+    el("polyline",{points:d.loss.map((v,j)=>[X(d.orbital_phase[j]),Y(m.baseline-m.depth*v)].join(",")).join(" "),fill:"none",stroke:"#86e2d2","stroke-width":2.6});
+    m.points.forEach(([p,v,id,bk])=>{
+      const a=el("circle",{cx:X(p),cy:Y(v),r:5.3,fill:"#ffb781",stroke:"#0b1018","stroke-width":1});
+      el("title",{},id+" · BKJD "+bk+" · "+v.toFixed(3)+"%",a);
+    });
+    $("#lossNote").textContent=m.points.length+" orange points show CFHT "+filter+" measurements. The green line uses the timing and shape measured by Kepler, with brightness and amplitude fitted here. The fitted peak loss is "+Math.round(m.depth/m.baseline*100)+"% of the faint star’s light.";
+  }
+  for(const [id,paint] of [["views",display],["filters",chart]]){
+    const buttons=document.querySelectorAll("#"+id+" button");
+    buttons.forEach((b,i)=>b.onclick=()=>{
+      buttons.forEach(a=>a.setAttribute("aria-pressed",String(a===b)));paint(i);
+    });
+    paint(1);
+  }
+}).catch(()=>{$("#stampNote").textContent="The telescope data could not be loaded. Open the linked research report for the measurements."});
