@@ -1,0 +1,16 @@
+file,url,sha256
+ztf,https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+292.0281903+49.3873846+0.001&FORMAT=csv,failed
+model,https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=select+%2A+from+gaiadr3.vari_eclipsing_binary+where+source_id%3D2129761101110003200,6e5ef0b990f9bd2fd416224a5192ed10cf7c17e2f079a2e1d2541ec7eae10659
+vsx,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=292.028190301511+%2B49.387384619429305&-c.rs=25&-out.max=100,efbfb67979ffd5384161ed7f3205529df466daea87e324bca57f7df3a223b968
+gref,https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+%2A+FROM+gaiadr3.gaia_source+WHERE+source_id%3D2129761101110003200,3d19d9db1ea1e34ee7f11518373713484a0a355111b8bc1f1ccfdc17dbc9be7b
+ebr,https://keplerebs.villanova.edu/data/download_data.php?kic=11455484&extension=raw,failed
+gecl,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F358%2Fveb&-c=292.0281903+%2B49.3873846&-c.rs=15&-out.max=100&-out.all=,failed
+twomass,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F246%2Fout&-c=292.0281903+%2B49.3873846&-c.rs=15&-out.max=100&-out.all=,failed
+kic,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=V%2F133%2Fkic&-c=292.0281903+%2B49.3873846&-c.rs=15&-out.max=100&-out.all=,failed
+tic,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=IV%2F39%2Ftic82&-c=292.0281903+%2B49.3873846&-c.rs=15&-out.max=100&-out.all=,failed
+pan,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F349%2Fps1&-c=292.0281903+%2B49.3873846&-c.rs=15&-out.max=100&-out.all=,failed
+ztfr,https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+292.028190+49.387385+0.0006&FORMAT=csv&BANDNAME=r,failed
+ztfg,https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+292.028190+49.387385+0.0006&FORMAT=csv&BANDNAME=g,failed
+ref0,https://api.openalex.org/works?search=%22KIC+11455484%22&per-page=30&select=doi%2Ctitle%2Cpublication_year,failed
+ref1,https://api.openalex.org/works?search=%22KOI-3673%22&per-page=30&select=doi%2Ctitle%2Cpublication_year,2afeb25aad3bfc196a8e81a801bb90177db8889126c8d3db9b12d2abb4488a57
+ref2,https://api.openalex.org/works?search=%222129761101110003200%22&per-page=30&select=doi%2Ctitle%2Cpublication_year,failed

@@ -1,0 +1,23 @@
+{
+  "previous": 2571,
+  "products": 3694,
+  "additional": 1123,
+  "labels": 1161,
+  "by_prefix": {
+    "KIC": 803,
+    "TIC": 348,
+    "Gaia": 8,
+    "ZTF": 2
+  },
+  "additional_by_part": {
+    "echo Gaia": 7,
+    "echo Kepler": 12,
+    "echo ZTF": 1,
+    "eclipse host": 1,
+    "planet followup": 10,
+    "planet products0": 750,
+    "planet products1": 282,
+    "rapid": 59,
+    "third clock": 1
+  }
+}
