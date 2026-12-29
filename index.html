@@ -16,7 +16,7 @@
 <header>
   <div class="wrap">
     <a class="brand" href="./" aria-label="Kepleris home"><svg width="39" height="39" viewBox="-21 -21 42 42" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle r="13"/><ellipse rx="22" ry="5.4" transform="rotate(-35)"/><circle cx="12" cy="-13" r="3.5" fill="#ffb47b" stroke="#090e17"/></svg>KEPLERIS</a>
-    <nav><a href="#cluster">Cluster</a><a href="#explore">TESS</a><a href="#kepler">Kepler</a><a href="#event">Field note</a><a href="#methods">Methods</a></nav>
+    <nav><a href="#resolved">Eclipses</a><a href="#explore">TESS</a><a href="#kepler">Kepler</a><a href="#event">Field note</a><a href="#methods">Methods</a></nav>
     <a class="git" href="https://github.com/chosen-141/kepleris">GitHub</a>
   </div>
 </header>
@@ -27,11 +27,35 @@
       <div class="intro">
         <div class="overline"><span class="star">✧</span> Time-domain astronomy</div>
         <h1>Stellar signal <i>atlas</i></h1>
-        <p>Explore Kepler and TESS observations, compare predictions with measured starlight and inspect the evidence.</p>
+        <p>Find an eclipsing star in Hubble images, trace its fading light and explore Kepler and TESS observations.</p>
       </div>
     </div>
   </div>
   <div class="band"><dl id="stats" class="wrap"></dl></div>
+  <section class="wrap" id="resolved">
+    <div class="overline">Hubble &nbsp; / &nbsp; Kepler &nbsp; / &nbsp; Canada–France–Hawaii Telescope</div>
+    <h2>The eclipse next door</h2>
+    <p>Kepler predicted that a star 1.5″ northeast of the bright star near KIC 2569880 would dim twice every 12.32 hours. Hubble resolves a faint star there. A third telescope caught that star fading on schedule.</p>
+    <div class="evidence">
+      <div>
+        <div class="choices" id="views" role="group" aria-label="Select sky image">
+          <button type="button" aria-pressed="false">2013</button><button type="button" aria-pressed="true">2022</button><button type="button" aria-pressed="false">Eclipse map</button>
+        </div>
+        <canvas id="hubble" width="720" height="720" role="img" aria-label="The Kepler prediction surrounds a faint spot northeast of a much brighter star."></canvas>
+        <p id="stampNote" aria-live="polite">Loading telescope measurements…</p>
+      </div>
+      <div>
+        <div class="choices" id="filters" role="group" aria-label="Select CFHT filter">
+          <span>Filter</span><button type="button" aria-pressed="false">g</button><button type="button" aria-pressed="true">r</button><button type="button" aria-pressed="false">i</button><button type="button" aria-pressed="false">z</button>
+        </div>
+        <svg id="lossView" role="img" viewBox="0 0 570 304" aria-label="Faint-to-bright flux ratios during one orbit. Points show ground measurements and the line shows the Kepler waveform."></svg>
+        <p id="lossNote" aria-live="polite"></p>
+        <p>Only four of the seven nights sampled a minimum. The evidence strongly favors this host for a known binary. A separate team could check the identification with new, sharp eclipse images.</p>
+        <a data-path="research/resolve/README.md">See the tests and uncertainties ↗</a> <a href="resolved.json" download>Download plotted data</a>
+      </div>
+    </div>
+    <div class="discover"><a data-path="research/newplanets/README.md">Kepler-192 · A 33-day signal</a><a data-path="research/qpp/README.md">TIC 206556679 · Three fading peaks</a><a data-path="research/ebtiming/README.md">Eclipse timing and Gaia orbits</a><a href="#cluster">Explore the cluster ↓</a></div>
+  </section>
   <section class="wrap split" id="cluster">
     <div>
       <div class="overline">NGC 6791 &nbsp; / &nbsp; Source identification</div>
@@ -179,7 +203,7 @@ flux.onchange=wave.onchange=redraw;redraw();
   </section>
   <section class="wrap resources">
     <div><h3>How to read a fold</h3><p>A dip near zero hours may repeat at the trial period. Look for a second eclipse and compare alternating events before inferring a planet.</p></div>
-    <div><h3>Scientific review</h3><p>Check which signals were rejected, what remains unresolved and why.</p><a data-path="DEEP_FIELD.md">Findings</a> <a data-path="LIMITATIONS.md">Limitations</a></div>
+    <div><h3>Scientific review</h3><p>Check which signals were rejected, what remains unresolved and why.</p><a data-path="FRONTIERS.md">Findings</a> <a data-path="LIMITATIONS.md">Limitations</a></div>
     <div><h3>Repeat the search</h3><p>Set up the Python environment, retrieve the archive products and run the pipeline.</p><a data-path="REPRODUCIBILITY.md">Instructions</a> <a data-path="candidates/catalogue.json">Catalogue</a></div>
   </section>
 </main>
