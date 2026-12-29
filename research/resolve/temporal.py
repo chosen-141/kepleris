@@ -4,7 +4,7 @@ from pathlib import Path
 def main():
     a=pd.read_csv('curves.csv')
     rows=[];pp=[]
-    for label,s in [('griz',a[a.b!='u']),('gr',a[a.b.isin(['g','r'])]),('all',a)]:
+    for label,s in [('griz',a[a.b!='u']),('gr',a[a.b.isin(['g','r'])])]:
         for v in ['contrast','ap','light']:
             for which in ['all','preKepler','sinceKepler']:
                 d=s if which=='all' else s[(s.bk<131) if which=='preKepler' else (s.bk>=131)]

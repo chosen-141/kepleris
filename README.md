@@ -1,8 +1,18 @@
 # KEPLERIS
 
-[Explore the interactive atlas](https://chosen-141.github.io/kepleris/) · [Read the findings](FOLLOWUP.md) · [Open the continuation notebook](https://colab.research.google.com/github/chosen-141/kepleris/blob/main/notebooks/continue.ipynb)
+[Explore the interactive atlas](https://chosen-141.github.io/kepleris/) · [Read the findings](FRONTIERS.md) · [Open the continuation notebook](https://colab.research.google.com/github/chosen-141/kepleris/blob/main/notebooks/continue.ipynb)
 
 ## Latest results
+
+**Hubble resolves the faint eclipse source predicted from Kepler.** A star 1.5″ northeast of the bright counterpart near KIC 2569880 fades on the expected schedule in independent CFHT observations. In another system, Kepler eclipse times agree with Gaia’s 500-day orbit and predict a testable change in velocity.
+
+[Ten main findings](FRONTIERS.md) · [Interactive images](https://chosen-141.github.io/kepleris/#resolved) · [Reproduce the checks](FRONTIER_RUN.md) · [New notebook](notebooks/inspect_frontiers.ipynb)
+
+![Hubble and CFHT observations of the displaced binary](research/resolve/evidence.svg)
+
+The new studies add 1,123 light-curve products and 11,522 artificial signal placements. The wider comparison identifies three Gaia periods to recheck. The 33.34-day signal in Kepler-192 remains unverified. The [contribution record](CONTRIBUTIONS.md) separates AI analysis from independent student work.
+
+## Previous crowded-field results
 
 [Read the ten main findings](DEEP_FIELD.md) · [Explore five crowded fields](https://chosen-141.github.io/kepleris/#cluster) · [Trace the eclipses of V31](research/stamps/TRANSIT.md)
 

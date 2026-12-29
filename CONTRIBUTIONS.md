@@ -11,3 +11,7 @@ NASA, the Kepler and TESS mission teams, STScI/MAST, the NASA Exoplanet Archive,
 The follow-up computation, source checks and text were also produced by AI after the owner requested further computational research. Public sources include the CAFE velocities published by Lillo-Box and colleagues, LAMOST, the AAVSO International Variable Star Index and flare times published by Tu and colleagues. The new exercise is uncompleted.
 
 The crowded-field extension, period and alias tests, flare calibrations, TESS continuation and companion models were produced by AI at the owner's direction. The extension also uses public data from the IRIS team, Sloan Digital Sky Survey, Pan-STARRS, Hubble Source Catalog, CALSPEC, HEASARC and the Spanish Virtual Observatory. Their source records and publications are linked in the analysis. No claim of first discovery or independent human review is made.
+
+## Cross-survey extension
+
+The project owner directed a deeper search using public observations. AI agents acquired the data, developed and ran the analysis, tested predictions, identified the proposed counterparts, generated the figures and notebooks, and wrote the manuscript draft and reports. The owner has not been credited with those computations or findings. No independent human verification, peer review or submission is represented. The earlier workbook remains available for independent practice. Public archive observations and the cited prior findings belong to their respective data providers and authors.

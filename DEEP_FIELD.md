@@ -1,5 +1,7 @@
 # Which star actually changed?
 
+> **Subsequent result.** [Hubble and CFHT observations](research/resolve/README.md) now strongly favor the faint source near KIC 2569880. The original account below records the evidence available before those observations were analyzed.
+
 **The leading unresolved result is a displaced eclipse near KIC 2569880.** Light disappears about 1.5 arcseconds northeast of the star associated with a known binary. We measured the displacement in five Kepler quarters. Sloan and Pan-STARRS images show excess light nearby, but their timing does not establish that this light eclipses. This is a specific source to test with sharper images.
 
 The strongest resolved result concerns **V691 Lyr**. A different star from the one associated with the signal in a 2023 study varies at the predicted frequency and phase in independent Gaia observations. Two additional proposed corrections also agree with earlier ground observations. Another investigation connects a rejected Kepler planet alert to an eclipsing binary and explains a striking change in its apparent depth.

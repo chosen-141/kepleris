@@ -1,5 +1,7 @@
 # Locating eclipses in the NGC 6791 field
 
+> **Subsequent result.** [Hubble and CFHT observations](../resolve/README.md) now strongly favor the faint source near KIC 2569880. The original account below records the evidence available before those observations were analyzed.
+
 **The best unresolved case is the 0.51323-day binary attributed to KIC 2569880.** In five observing quarters, light disappears about 1.5 arcseconds northeast of the associated Gaia star. Images from two ground surveys contain faint light near that position. A blended eclipsing source is a credible explanation. We have yet to resolve that source in eclipse.
 
 Three other Kepler signals favor stars identified in an earlier ground survey over the Gaia counterparts listed in a subsequent Kepler study. A fourth has conflicting evidence. These results concern **which star varies**. The variability was already published.
