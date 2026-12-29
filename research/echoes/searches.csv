@@ -1,0 +1,14 @@
+file,query,count,title,doi
+lit1,"""KIC 3245661""",0,,
+lit3,"""KOI-6271"" Kepler",0,,
+lit4,"""KOI-3745"" eclipses",0,,
+prior0,"""5308419"" Kepler",0,,
+prior1,"""KOI-3887"" binary",0,,
+prior2,"""5308387"" Kepler",0,,
+prior3,"""5866104"" Kepler",0,,
+prior4,"""5866099"" Kepler",0,,
+prior5,"""2075040507634500096""",0,,
+prior6,"""2102116462505150336""",0,,
+prior7,"""5467102"" Kepler",1,KEPLER ECLIPSING BINARY STARS. VIII. IDENTIFICATION OF FALSE POSITIVE ECLIPSING BINARIES AND RE-EXTRACTION OF NEW LIGHT CURVES,https://doi.org/10.3847/0004-6256/151/4/101
+prior8,"""KOI-2724"" eclipsing",0,,
+prior9,"""2076743238839505792""",0,,
