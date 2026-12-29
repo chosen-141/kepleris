@@ -1,0 +1,17 @@
+target_pixel_files/0091/009146018/kplr009146018-2009166043257_lpd-targ.fits.gz
+target_pixel_files/0091/009146018/kplr009146018-2009259160929_lpd-targ.fits.gz
+target_pixel_files/0091/009146018/kplr009146018-2009350155506_lpd-targ.fits.gz
+target_pixel_files/0091/009146018/kplr009146018-2010078095331_lpd-targ.fits.gz
+target_pixel_files/0091/009146018/kplr009146018-2010174085026_lpd-targ.fits.gz
+target_pixel_files/0091/009146018/kplr009146018-2010265121752_lpd-targ.fits.gz
+target_pixel_files/0091/009146018/kplr009146018-2010355172524_lpd-targ.fits.gz
+target_pixel_files/0091/009146018/kplr009146018-2011073133259_lpd-targ.fits.gz
+target_pixel_files/0091/009146018/kplr009146018-2011177032512_lpd-targ.fits.gz
+target_pixel_files/0091/009146018/kplr009146018-2011271113734_lpd-targ.fits.gz
+target_pixel_files/0091/009146018/kplr009146018-2012004120508_lpd-targ.fits.gz
+target_pixel_files/0091/009146018/kplr009146018-2012088054726_lpd-targ.fits.gz
+target_pixel_files/0091/009146018/kplr009146018-2012179063303_lpd-targ.fits.gz
+target_pixel_files/0091/009146018/kplr009146018-2012277125453_lpd-targ.fits.gz
+target_pixel_files/0091/009146018/kplr009146018-2013011073258_lpd-targ.fits.gz
+target_pixel_files/0091/009146018/kplr009146018-2013098041711_lpd-targ.fits.gz
+target_pixel_files/0091/009146018/kplr009146018-2013131215648_lpd-targ.fits.gz

@@ -1,0 +1,16 @@
+signal,catalog,rows,within_120s,within_0p2pct,within_0p2pct_and_1deg
+A,KOI,9564,4,9,1
+B,KOI,9564,4,7,0
+C,KOI,9564,4,9,1
+A,TCE,34032,4,16,1
+B,TCE,34032,4,20,0
+C,TCE,34032,4,16,1
+A,Kirk,2876,0,1,0
+B,Kirk,2876,0,2,0
+C,Kirk,2876,0,1,0
+A,NASA PS,6488,3,3,0
+B,NASA PS,6488,3,1,0
+C,NASA PS,6488,3,3,0
+A,TOI,8183,0,2,0
+B,TOI,8183,0,1,0
+C,TOI,8183,0,2,0

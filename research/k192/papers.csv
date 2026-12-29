@@ -1,0 +1,19 @@
+file,query,hits,title,doi
+lit0,"""Kepler-192"" ""37.78""",0,,
+lit1,"""Kepler-192 e""",0,,
+lit12,"""Kepler-192"" ""transit timing""",3,The K2-138 System: A Near-resonant Chain of Five Sub-Neptune Planets Discovered by Citizen Scientists,https://doi.org/10.3847/1538-3881/aa9be0
+lit12,"""Kepler-192"" ""transit timing""",3,Orbital Window Architecture and Predicted Planetary Slots in Two-Planet Systems Part 7,https://doi.org/10.5281/zenodo.25640303
+lit12,"""Kepler-192"" ""transit timing""",3,"Amplifying Resonant Repulsion with Inflated Young Planets, Overlooked Inner Planets, and Nonzero Initial Δ",https://doi.org/10.3847/1538-4357/adb281
+lit2,"""9146018"" Kepler planets",0,,
+lit3,"""KOI-584"" planet transit",3,An independent planet search in the Kepler dataset: I. One hundred new candidates and revisedKeplerobjects of interest,https://doi.org/10.1051/0004-6361/201219877
+lit3,"""KOI-584"" planet transit",3,NEAR 3:2 AND 2:1 MEAN MOTION RESONANCE FORMATION IN THE SYSTEMS OBSERVED BY KEPLER,https://doi.org/10.1088/0004-637x/795/1/85
+lit3,"""KOI-584"" planet transit",3,ROBO-AO KEPLER PLANETARY CANDIDATE SURVEY. II. ADAPTIVE OPTICS IMAGING OF 969 KEPLER EXOPLANET CANDIDATE HOST STARS,https://doi.org/10.3847/0004-6256/152/1/18
+lit4,"""K00584"" Kepler planet candidate",0,,
+lit5,"""Kepler-192"" transit search",5,Gaia Data Release 4: New transiting planet candidates and Gaia's view of known exoplanets,https://doi.org/10.1051/0004-6361/202662746
+lit5,"""Kepler-192"" transit search",5,Near Mean-motion Resonances in the System Observed by Kepler: Affected by Mass Accretion and Type I Migration,https://doi.org/10.3847/1538-3881/aa9216
+lit5,"""Kepler-192"" transit search",5,The K2-138 System: A Near-resonant Chain of Five Sub-Neptune Planets Discovered by Citizen Scientists,https://doi.org/10.3847/1538-3881/aa9be0
+lit5,"""Kepler-192"" transit search",5,Orbital Window Architecture and Predicted Planetary Slots in Two-Planet Systems Part 7,https://doi.org/10.5281/zenodo.25640303
+lit5,"""Kepler-192"" transit search",5,The Hidden Architecture of Planetary Systems,https://doi.org/10.5281/zenodo.24255064
+lit6,"""Kepler-192"" ""37.77""",0,,
+lit7,"""Kepler-192"" ""37.8""",0,,
+lit8,"""Kepler-192"" ""33.34""",0,,
