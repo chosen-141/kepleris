@@ -1,0 +1,13 @@
+tic,sector,ra_tic,dec_tic,btjd,peak_fraction,signal,interpretation
+206556679,104,19.3411669855,-57.0889148547,4184.09773616,2.58630897139,Three broad crests,Probable rotational modulation of a long flare-like complex. Priority unknown.
+67649023,105,18.6527595493,-34.5808238908,4222.1043658,1.07805492736,Short burst,Flagged in previous two-minute screen. Source and priority unresolved.
+206556679,105,19.3411669855,-57.0889148547,4222.4411149,1.86422661816,Short burst,Flagged in previous two-minute screen. Source and priority unresolved.
+160329609,109,91.2172863645,-34.559936689,4328.7626308,0.14242954251,Short burst,Flagged in previous two-minute screen. Source and priority unresolved.
+246897668,109,73.1017280038,-16.8227575704,4341.0682493,0.0787361549758,Short burst,Flagged in previous two-minute screen. Source and priority unresolved.
+112603237,109,112.213213591,-30.2646736316,4327.3146031,0.216347156785,Short burst,Flagged in previous two-minute screen. Source and priority unresolved.
+231017428,105,27.1090778985,-56.9781828334,4210.839497,0.0901242317849,Short burst,Flagged in previous two-minute screen. Source and priority unresolved.
+112603237,108,112.213213591,-30.2646736316,4303.1509711,0.321518699672,Short burst,Flagged in previous two-minute screen. Source and priority unresolved.
+160329609,109,91.2172863645,-34.559936689,4330.3911832,0.0890342132839,Short burst,Flagged in previous two-minute screen. Source and priority unresolved.
+106493402,109,109.914332974,-26.7447758181,4344.0976475,0.112151204266,Short burst,Flagged in previous two-minute screen. Source and priority unresolved.
+117880865,108,70.7055847993,-14.8741563977,4296.5455504,0.181501047707,Short burst,Missed by previous two-minute screen. Source and priority unresolved.
+160329609,109,91.2172863645,-34.559936689,4339.1677473,0.0492412262538,Short burst,Missed by previous two-minute screen. Source and priority unresolved.

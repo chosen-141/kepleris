@@ -1,0 +1,8 @@
+key,sha256,url
+vva,8afbc34ab826bd4350d5583a6c8a93c98105164db20a9f63911f1e86129ac1b2,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=19.341167+-57.0889149&-c.rs=53&-out=Source%2CRA_ICRS%2CDE_ICRS%2CpmRA%2CpmDE%2CPlx%2Ce_Plx%2CGmag%2CBP-RP%2CRUWE&-out.max=40
+vvb,29fdbbf3c7ffff3402337b7c4400bcbdc5bfcc7b0abea308bbeab799c30624d3,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=18.65276+-34.580824&-c.rs=53&-out=Source%2CRA_ICRS%2CDE_ICRS%2CpmRA%2CpmDE%2CPlx%2Ce_Plx%2CGmag%2CBP-RP%2CRUWE&-out.max=40
+paper1,1fb13656c5f4a81b661a31e77cefdfe1bb85dac48ae5430ec7fac69828dc6743,https://api.openalex.org/works?search=TESS+white+light+quasi+periodic+pulsations+20+second+cadence+flare+M+dwarf&per_page=8
+vsx206556679,6ba97806cad5ced8a143e20e718c2b9d086b66e7dd34dae2d4aef9480e0ebd4f,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx%2CI%2F358%2Fvclassre&-c=19.3411670+-57.0889149&-c.rs=45&-out.max=100
+vsx117880865,a658000bed4fc5308f4f37c9c94606c735888b09bfed95b71200f58dee3a4da0,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx%2CI%2F358%2Fvclassre&-c=70.7055848+-14.8741564&-c.rs=45&-out.max=100
+vsx160329609,656627604bb338510d23d557aadde1edfe918fca1220d899d56e696e9343120a,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx%2CI%2F358%2Fvclassre&-c=91.2172864+-34.5599367&-c.rs=45&-out.max=100
+vsx246897668,c2fe369cf5e4dcbf4a39a364799121ad5965340a55aca72ce29610f768060c5f,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx%2CI%2F358%2Fvclassre&-c=73.1017280+-16.8227576&-c.rs=45&-out.max=100

@@ -1,0 +1,122 @@
+[
+  {
+    "tic": 206556679,
+    "sector": 104,
+    "ra_tic": 19.3411669855213,
+    "dec_tic": -57.0889148547104,
+    "btjd": 4184.09773616,
+    "peak_fraction": 2.58630897139,
+    "signal": "Three broad crests",
+    "interpretation": "Probable rotational modulation of a long flare-like complex. Priority unknown."
+  },
+  {
+    "tic": 67649023,
+    "sector": 105,
+    "ra_tic": 18.6527595492578,
+    "dec_tic": -34.5808238907831,
+    "btjd": 4222.1043658,
+    "peak_fraction": 1.07805492736,
+    "signal": "Short burst",
+    "interpretation": "Flagged in previous two-minute screen. Source and priority unresolved."
+  },
+  {
+    "tic": 206556679,
+    "sector": 105,
+    "ra_tic": 19.3411669855213,
+    "dec_tic": -57.0889148547104,
+    "btjd": 4222.4411149,
+    "peak_fraction": 1.86422661816,
+    "signal": "Short burst",
+    "interpretation": "Flagged in previous two-minute screen. Source and priority unresolved."
+  },
+  {
+    "tic": 160329609,
+    "sector": 109,
+    "ra_tic": 91.217286364481,
+    "dec_tic": -34.5599366889781,
+    "btjd": 4328.7626308,
+    "peak_fraction": 0.14242954251,
+    "signal": "Short burst",
+    "interpretation": "Flagged in previous two-minute screen. Source and priority unresolved."
+  },
+  {
+    "tic": 246897668,
+    "sector": 109,
+    "ra_tic": 73.1017280038414,
+    "dec_tic": -16.8227575703655,
+    "btjd": 4341.0682493,
+    "peak_fraction": 0.0787361549758,
+    "signal": "Short burst",
+    "interpretation": "Flagged in previous two-minute screen. Source and priority unresolved."
+  },
+  {
+    "tic": 112603237,
+    "sector": 109,
+    "ra_tic": 112.21321359142,
+    "dec_tic": -30.2646736316306,
+    "btjd": 4327.3146031,
+    "peak_fraction": 0.216347156785,
+    "signal": "Short burst",
+    "interpretation": "Flagged in previous two-minute screen. Source and priority unresolved."
+  },
+  {
+    "tic": 231017428,
+    "sector": 105,
+    "ra_tic": 27.109077898505,
+    "dec_tic": -56.978182833424,
+    "btjd": 4210.839497,
+    "peak_fraction": 0.0901242317849,
+    "signal": "Short burst",
+    "interpretation": "Flagged in previous two-minute screen. Source and priority unresolved."
+  },
+  {
+    "tic": 112603237,
+    "sector": 108,
+    "ra_tic": 112.21321359142,
+    "dec_tic": -30.2646736316306,
+    "btjd": 4303.1509711,
+    "peak_fraction": 0.321518699672,
+    "signal": "Short burst",
+    "interpretation": "Flagged in previous two-minute screen. Source and priority unresolved."
+  },
+  {
+    "tic": 160329609,
+    "sector": 109,
+    "ra_tic": 91.217286364481,
+    "dec_tic": -34.5599366889781,
+    "btjd": 4330.3911832,
+    "peak_fraction": 0.0890342132839,
+    "signal": "Short burst",
+    "interpretation": "Flagged in previous two-minute screen. Source and priority unresolved."
+  },
+  {
+    "tic": 106493402,
+    "sector": 109,
+    "ra_tic": 109.914332973673,
+    "dec_tic": -26.7447758181288,
+    "btjd": 4344.0976475,
+    "peak_fraction": 0.112151204266,
+    "signal": "Short burst",
+    "interpretation": "Flagged in previous two-minute screen. Source and priority unresolved."
+  },
+  {
+    "tic": 117880865,
+    "sector": 108,
+    "ra_tic": 70.7055847993119,
+    "dec_tic": -14.8741563977348,
+    "btjd": 4296.5455504,
+    "peak_fraction": 0.181501047707,
+    "signal": "Short burst",
+    "interpretation": "Missed by previous two-minute screen. Source and priority unresolved."
+  },
+  {
+    "tic": 160329609,
+    "sector": 109,
+    "ra_tic": 91.217286364481,
+    "dec_tic": -34.5599366889781,
+    "btjd": 4339.1677473,
+    "peak_fraction": 0.0492412262538,
+    "signal": "Short burst",
+    "interpretation": "Missed by previous two-minute screen. Source and priority unresolved."
+  }
+]
