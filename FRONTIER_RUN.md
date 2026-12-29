@@ -15,6 +15,7 @@ done
 (cd research/ebtiming && python check.py)
 (cd research/resolve && python temporal.py)
 python research/frontier_tally.py
+python research/frontier_cases.py
 ```
 
 This release passed 44 pytest cases with a dependency deprecation warning, plus the individual table checks. The first screen and the later extensions have different eligibility and recovery rules. Large counts of correlated template evaluations do not measure the number of statistically independent hypotheses.

@@ -6,6 +6,8 @@ This is a computational research report for independent review. The observations
 
 [Interactive atlas](https://chosen-141.github.io/kepleris/#resolved) · [Repository](https://github.com/chosen-141/kepleris) · [Earlier results](DEEP_FIELD.md) · [Study workbook](research/workbook.md) · [Continuation notebook](notebooks/continue.ipynb)
 
+[Follow-up list in CSV](research/frontier_cases.csv) · [JSON](research/frontier_cases.json). Each record gives a sky position and a link to the underlying tests. Epochs can denote a catalog reference date, a visit, a transit prediction or a flare peak. Periods are trial or catalog values. Different rows can refer to the same object.
+
 ## Ten results, ranked by follow-up value
 
 1. **Where the 12.32-hour binary eclipses.** Kepler difference images led to a position 1.5″ northeast of Gaia DR3 2051294629893394176. Hubble measurements in 2013 and 2022 place a star within 0.057″ of the prediction. In 64 CFHT optical images, the color-adjusted flux ratio correlates at 0.910 with a waveform fixed by Kepler. The estimated peak loss is about 47% of the fainter star’s light. Four nights dominate. Including 19 ultraviolet points drops the correlation to 0.263. The [source study](research/resolve/README.md) and [unsent review request](research/resolve/DRAFT.md) explain why this supports reassignment of a published binary.
