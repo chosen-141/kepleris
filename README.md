@@ -60,3 +60,7 @@ Open http://127.0.0.1:3000/. See [reproduction and continuation](REPRODUCIBILITY
 Start with the [student workbook](research/workbook.md) before looking at event tables. It includes three blinded samples and a held-back prediction exercise. Save your predictions, then open the [separate explanations](research/answers.md).
 
 The initial computational work and writing were AI-generated. Please credit the original observations, software and catalogue authors when reusing results.
+
+## Magellanic Cloud and Kepler investigations
+
+[Three changing clocks, a single dimming and 17 detector-linked timing discrepancies](CLOUDS.md)
