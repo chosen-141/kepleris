@@ -19,6 +19,8 @@ Across the two Magellanic Clouds, a model using early eclipse shapes found 223 o
 
 At RA 80.620542°, Dec −68.081917°, the measured gap is 0.64771, 0.60488, 0.53390, 0.47869, 0.44834, 0.38645 and 0.33287 cycles across seven windows. The earliest and latest are centred on HJD 2452580 and 2458410. The difference of **17.18 hours** is insensitive to a common phase shift. The model uses 1,262 earlier I-band points. In 85 later I observations the predicted fractional-flux RMS error was 0.0235, versus 0.0569 for two lines and 0.0335 for two independent cubics. Excluding the primary eclipse leaves 64 points, five with predicted losses over 6%. A second filter, V, supplies 125 further checks.
 
+The late advantage survives dropping every individual observation or occupied 60-day block in turn. Outside the primary in V, a cubic timing control slightly outperforms the eccentric Gaussian fit. [Robustness results](research/accelerations/leverage.csv).
+
 The fitted rotation period changes from 59.0 to 51.7 years when the later I observations are included. Do not treat either value as a precisely measured period. Near HJD 2463200 the two fits predict gaps differing by about 3.4 hours. A new season timing both eclipses can test the divergence. Read the [dossier, controls and assumptions](research/accelerations/SPARSE.md).
 
 ### 2. Early light curves can help prioritize later observations
@@ -44,6 +46,10 @@ Among 28,386 systems with adequate early and late coverage, 2,960 were refitted 
 ![Four trial cycles and independent filter measurements](research/accelerations/turns.svg)
 
 **OGLE-LMC-ECL-07352** has an orbital period of 1.33014 days. Eight accepted I windows span 21.06 years. The best trial cycle is 15.075 years, or 15.15 with the alternative profile. Deleting any one accepted timing window yields 14.975–15.250 years. The V error is 0.0022 cycle versus 0.0321 for a straight line. Near HJD 2461700 the model predicts a gap of 0.462 cycle, about 14.7 hours. Other examples are LMC-17433 at 17.10 years and LMC-20608 at 18.30 years. The 100-year grid boundary limits some other cases. [All trials and predictions](research/accelerations/rotations.csv) · [Methods](research/accelerations/METHODS.md).
+
+**Archival prediction test.** We found 27 positional and period matches to older OGLE-II binaries. At an approximate common epoch, 20 signed phase predictions agreed within 0.01 cycle. Using the absolute offset from 0.5, which is unchanged if the first and second labels are exchanged, 26 of 27 agreed that closely. This second comparison followed inspection of the signed differences. Mean absolute error was 0.00391 versus 0.01737 holding the earliest fitted I window fixed. Neither 07352 nor 14013 was in this comparison. [Crosswalk](research/accelerations/legacy.csv) · [Date sensitivity](research/accelerations/backwards.csv).
+
+![Checking timing fits with published OGLE-II phases](research/accelerations/backwards.svg)
 
 ### 4. Eclipse durations provide a separate geometric check
 

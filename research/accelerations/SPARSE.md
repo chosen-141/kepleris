@@ -37,3 +37,9 @@ In [orbit14013.csv](orbit14013.csv), omit = −2 denotes the earlier I fit and �
 ### Additional curvature control
 
 After seeing the linear comparison, we fitted [independent quadratic and cubic trends](flex.py) to both eclipse centers using the same early I flux, constant widths, survey offsets and robust loss. The [later I errors](flex.csv) were 0.0532 and 0.0335 for Gaussian eclipses, or 0.0549 and 0.0409 for cubic exponential profiles. The strongest of these flexible comparisons reached 0.0280 RMS outside the primary with Gaussian eclipses and 0.0264 with cubic exponential profiles. Holding widths constant even in the eccentric model still gives 0.0187 there. This test supports more investigation of precession, subject to the same post-selection and sparse-coverage limitations.
+
+### Can one visit drive the advantage?
+
+We recomputed prediction errors after dropping single observations or entire 15-day and 60-day blocks. For the 64 late points outside the primary, all 64 individual deletions, 33 occupied 15-day deletions and 11 occupied 60-day deletions still favor the earlier eccentric model over both cubic timing controls. Against cubic timing with cubic exponential profiles, the smallest 60-day deletion advantage in RMS is about 0.00795. Resampling whole 60-day blocks gives a 2.5th–97.5th percentile advantage of 0.00218–0.01858, holding the trained models fixed.
+
+**A negative control on interpretation.** In V outside the primary, the cubic timing and cubic profile achieve slightly smaller RMS than the eccentric Gaussian model, 0.00852 versus 0.00876. The difference is fragile to block resampling. V supports the existence of the pattern but does not select the orbital explanation. The [full deletion and resampling checks](leverage.csv) use [leverage.py](leverage.py). They do not cover model or target selection.

@@ -64,6 +64,11 @@ def run():
     o=get("outside14013").query("group=='late'").set_index("model")
     assert o.loc["eccentric","rms"]<get("flex").query("group=='late' and outside==1").rms.min()
     assert len(get("sparse_times").query("name=='OGLE-LMC-ECL-14013' and k==2 and good"))==7
+    q=get('legacy').query('same and trial1050==trial1050')
+    assert len(q)==27 and sum(abs(q.gap_old-q.trial1050)<=.01)==20
+    assert sum(abs(abs(q.gap_old-.5)-abs(q.trial1050-.5))<=.01)==26
+    a=get('leverage').query("group=='late' and cut==0.14 and alternative=='poly3_k3'")
+    assert a.groups.tolist()==[64,33,11] and (a.groups==a.wins).all()
     print('Verified screen, two historical tests, reversals, width, forecast, rankings, TESS controls and release formats.')
-    print('Of',len(new),'additional profiles,',len(q),'had later measurements and',int(h.hits),'of the top',int(h.top_n),'passed.')
+    print('Of',len(new),'additional profiles,',int(h.valid),'had later measurements and',int(h.hits),'of the top',int(h.top_n),'passed.')
 if __name__=='__main__':run()

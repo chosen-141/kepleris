@@ -71,6 +71,9 @@ python sparse.py
 python validate_sparse.py
 python orbit14013.py
 python flex.py
+python leverage.py
+python legacy.py
+python backwards.py
 python comparison.py
 python students.py
 python verify.py
