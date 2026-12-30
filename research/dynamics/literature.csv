@@ -1,0 +1,13 @@
+file,url,bytes,sha256
+tce.csv,https://exoplanetarchive.ipac.caltech.edu/TAP/sync?format=csv&query=select+*+from+q1_q17_dr25_tce,40508086,a731be7251eec15bc7c18954d02886a63ce4c655419c6f25dbcbccfa2f253736
+toi,https://exoplanetarchive.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&format=csv&query=select+toi%2Ctid%2Cra%2Cdec%2Cpl_orbper%2Ctfopwg_disp+from+toi,474032,46138e2ddcdee7e504e300278fac3dc3fb989f6402e7431f62dc6406ade19f14
+gaiadr3,https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cra%2Cdec%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cbp_rp%2Cruwe%2Cparallax%2Cphot_variable_flag+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C282.0004201%2C48.5422560%2C0.017%29%29,0,
+sectors,https://mast.stsci.edu/tesscut/api/v0.1/sector?ra=282.0004201&dec=48.5422560,0,
+mast,https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync?request=doQuery&lang=ADQL&format=csv&query=SELECT+TOP+300+obs_id%2Caccess_url%2Cobs_collection%2Ctarget_name%2Ct_min%2Ct_max+FROM+ivoa.obscore+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cs_ra%2Cs_dec%29%2CCIRCLE%28%27ICRS%27%2C282.0004201%2C48.5422560%2C0.001%29%29+AND+dataproduct_type%3D%27timeseries%27,0,
+star,https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+%2A+from+ps+where+hostname%3D%27TOI-4588%27&format=csv,0,
+simbad,https://simbad.cds.unistra.fr/simbad/sim-tap/sync?request=doQuery&lang=ADQL&format=csv&query=SELECT+main_id%2Cotype%2Cra%2Cdec+FROM+basic+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C282.0004201%2C48.5422560%2C0.01%29%29,0,
+lit0,https://api.openalex.org/works?search=%22TOI-4588%22&per-page=35&select=doi%2Ctitle%2Cpublication_year%2Cids%2Copen_access,0,
+lit1,https://api.openalex.org/works?search=%22KOI-972.02%22&per-page=35&select=doi%2Ctitle%2Cpublication_year%2Cids%2Copen_access,0,
+lit2,https://api.openalex.org/works?search=%22KOI-972%22&per-page=35&select=doi%2Ctitle%2Cpublication_year%2Cids%2Copen_access,0,
+lit3,https://api.openalex.org/works?search=%22TIC+48031665%22&per-page=35&select=doi%2Ctitle%2Cpublication_year%2Cids%2Copen_access,0,
+lit4,https://api.openalex.org/works?search=%22Kepler-1050%22+AND+%22transit%22&per-page=35&select=doi%2Ctitle%2Cpublication_year%2Cids%2Copen_access,0,

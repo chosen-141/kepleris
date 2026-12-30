@@ -1,0 +1,7 @@
+file,url,bytes,sha256
+manifest.gz,https://stpubdata.s3.amazonaws.com/kepler/public/manifest.txt.gz,23084442,27f638853bfe248e0ae1c8b133a907cad318d89e75a137d59d85ef1020c8e3de
+deck,https://arxiv.org/pdf/1411.0004,3089048,af18c8121fd649d14fcf12588e52e9b175a0678abda9d83f6bb68d4f6e660eb1
+h17,https://arxiv.org/pdf/1611.03516,11022922,b1b2b6549121a1992d5a1bceaee81dc7664ab26cac606adbbc92e2b7bcbaf75d
+TESS,https://arxiv.org/pdf/2207.08917,4568905,b54bd9880b2e6f46176c799cc8000847a8b0291bd732337d5ffc4531e6d3167b
+Ofir25,https://arxiv.org/pdf/2410.11401,659779,3ca31f8077990843e2231fa6016dce9bd94c5e916763f05237024def1fbc726a
+972,https://iopscience.iop.org/article/10.3847/PSJ/abdb2e/pdf,764187,3b3d00e61ef995964af189d082e5378fa53640a37e9d5144f670de12b3562cc9

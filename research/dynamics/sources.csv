@@ -1,0 +1,12 @@
+file,url,bytes,sha256
+koi.csv,https://exoplanetarchive.ipac.caltech.edu/TAP/sync?format=csv&query=select+*+from+cumulative,11843781,a85348f20082d24fb14d4a05a9a44c644b801998fad7cec36f8980eb1f0a69ab
+times,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F225%2F9%2Ftable3&-out.max=unlimited,28045594,178f7ae24dd437d607272212a75f668b2af6a08af618aafda1e46bfb56752c8d
+summary,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F225%2F9%2Ftable4&-out.max=unlimited,180876,713b696fa43d28b5609d15a06a01ba606ffc4e649973f182041577ad09834b21
+ps,https://exoplanetarchive.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&format=csv&query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_tranmid%2Cpl_rade%2Cdiscoverymethod%2Cdisc_year%2Cst_rad%2Cst_mass%2Ctic_id%2Cgaia_dr3_id+from+pscomppars,1088067,9ed5c84fb7b70aac7c513be3f9f893922b0844095a8cb057b68110c663018a4e
+rowe2,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F217%2F16%2Ftable2&-out.max=unlimited,105080722,7e9ce18979a953ac938f7f64aabc33dcea14e08bb3b47748feb07c538418c1c8
+h17m,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F154%2F5%2Ftable1&-out.max=unlimited,19894,26952b814393772b339b6f1f0634f3ff3f5aeb8ea1ef829ec68f76f7701ab6e7
+h17z,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F154%2F5%2Ftable2&-out.max=unlimited,9121,30ab8ec984e005896907162f8bb266cecb12786ff71e7a08c9bacb71a77fd616
+mcrot,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F211%2F24%2Ftable1&-out.max=unlimited,3201795,c8ffdcf5a060142ff0ea511d790b37be0c4e0df06fdd21a815cc4347933012fa
+ofir1,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F234%2F9%2Ftable1&-out.max=unlimited,81658,3c79679fcd85a687f62d205fca7ca00c7c0fb469a108e01ef41f54eea2cf6585
+htt,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F225%2F9%2Ftable2&-out.max=unlimited,367427,781cc63dcb68621f8c9f5fb895febf355f303220db950ae2dd784887bf6e8e23
+masses,https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_tranmid%2Cpl_bmasse%2Cpl_bmasseerr1%2Cpl_bmasseerr2%2Cpl_bmasselim%2Cpl_bmassprov%2Cpl_rade%2Cst_mass%2Cpl_refname%2Cttv_flag%2Cdefault_flag+from+ps+where+hostname+like+%27Kepler-%25%27&format=csv,6968246,d61bb88aa7f00b95a6436b1a689a5dabebff45127d08addf26377b6e79a66835

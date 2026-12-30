@@ -1,0 +1,5 @@
+file,kic,tic,url,sha256
+12406749.sect,12406749,TIC 417655835,https://mast.stsci.edu/tesscut/api/v0.1/sector?ra=290.8541401&dec=51.2227435,19e9b51c1369c139c08fe44d880dec92b9ae0b8520173090578adae633b77df7
+5113822.sect,5113822,TIC 184090767,https://mast.stsci.edu/tesscut/api/v0.1/sector?ra=295.5594278&dec=40.236249,5d8132064d6752187da4a06808824c137535b4d01c048993993928932efff3ec
+5113822.gaia,5113822,TIC 184090767,https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cra%2Cdec%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cbp_rp%2Cruwe%2Cparallax%2Cphot_variable_flag+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C295.5594278%2C40.236249%2C0.021%29%29,89455a1f593e3371e91c51d6f833cd2d43996037cd341af27151080e1a9dcf68
+5005121.sect,5005121,TIC 122294261,https://mast.stsci.edu/tesscut/api/v0.1/sector?ra=289.9793241&dec=40.1427848,d752f33c0a4799ece90e22ac7d4a67ce52af700f13c30e4f07176ebfaf754995

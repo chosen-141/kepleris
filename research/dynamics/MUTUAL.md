@@ -1,0 +1,5 @@
+# Mutual timing follow-up
+
+The first flux timing fits have already been inspected. Individually, no periodogram maximum was exceptional under quarter sign flips. The 5:3 period of KOI-972 produced two weak sinusoids whose phases appear nearly opposite when referred to a common clock. This suggested the following *post-selection* test.
+
+Use derivatives of the flux model with respect to the center of each transit. Project out fitted shape and clock parameters. Whiten the two Fourier coordinates by the symmetric inverse square root of their information matrix. Give each transit train equal weight and measure half the squared norm of the difference. Compare against resampling the signs of all flux residuals in a quarter together. Also scan the same statistic across common trial frequencies, taking the maximum for each control. Test slope, shape, mask, aperture, individual quarter, annual sampling and pulsation treatments. Use Kepler-1050 as a contrast because its weak fits appeared aligned. This is a test of timing coherence and does not account for every choice or target in the larger investigation.

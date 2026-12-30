@@ -1,0 +1,3 @@
+kic,name,tic,gaia_dr3,ra_deg,dec_deg,quarter,status,search_bkjd,search_width_hours,search_score,M32_center_bkjd,M32_hours,M32_depth_ppm,M32_fixed_se_ppm,M32_local_score,M32_box_vs_jump,next_test
+6521045,Kepler-100,159654016,2101733244046205568,291.38599,41.990269,4,unresolved isolated dip,389.3235,14.712228,8.158361,389.3235,14.712228,305.5161267,62.90655496,4.856666001,7.862761646,"Check Q4 short-cadence data, difference pixels and detector behavior."
+8874090,Kepler-834,158392088,2106246984096567552,287.05453,45.18037,2,disfavored,171.4803,14.712228,9.186615,171.3489408,9.5629482,1642.703945,633.2526901,2.594073378,-1.492242175,Inspect the Q2 pointing disturbance and high amplitude surrounding variations.

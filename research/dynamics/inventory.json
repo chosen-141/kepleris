@@ -1,0 +1,24 @@
+{
+  "hol": {
+    "raw": 295187,
+    "clean": 214059,
+    "clean_labels": 2599,
+    "multi_rows": 87286,
+    "multi_KOI": 1067,
+    "valid_KOI": 1030,
+    "valid_rows": 87027,
+    "max_t_linear_res_min": 0.001124189693655353,
+    "med_t_linear_res_min": 0.0007272907805599971
+  },
+  "rowe": {
+    "raw": 1945900,
+    "clean": 1943448,
+    "clean_labels": 5751,
+    "multi_rows": 277773,
+    "multi_KOI": 1607,
+    "valid_KOI": 1574,
+    "valid_rows": 276313,
+    "max_t_linear_res_min": 0.00013642124486068496,
+    "med_t_linear_res_min": 7.244239895953797e-05
+  }
+}

@@ -1,0 +1,4 @@
+kepid,tce_plnt_num,tce_period,tce_depth,tce_duration,tce_num_transits,tce_max_mult_ev,tce_dicco_mra,tce_dicco_mra_err,tce_dicco_mdec,tce_dicco_mdec_err,tce_dicco_msky,tce_dicco_msky_err
+11013201,1,13.119,361.4,4.503,103,182.4,-3.4142,0.964,3.9387,1.26,5.2125,1.52
+11013201,2,7.8219,31.87,4.715,166,20.88,-2.6017,1.23,2.8403,1.73,3.8517,1.7
+11013201,3,0.677303,4.463,6.989,1866,11.12,2.2669,1.37,-23.483,1.02,23.592,1.03

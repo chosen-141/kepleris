@@ -1,0 +1,45 @@
+{
+  "scope": "Kepler Q0\u2013Q17 single events. Local model scores omit selection effects. No validated planet or established novelty.",
+  "events": [
+    {
+      "kic": 6521045,
+      "name": "Kepler-100",
+      "tic": 159654016,
+      "gaia_dr3": "2101733244046205568",
+      "ra_deg": 291.38599,
+      "dec_deg": 41.990269,
+      "quarter": 4,
+      "status": "unresolved isolated dip",
+      "search_bkjd": 389.3235,
+      "search_width_hours": 14.712228,
+      "search_score": 8.158361,
+      "M32_center_bkjd": 389.3235,
+      "M32_hours": 14.712228,
+      "M32_depth_ppm": 305.5161267,
+      "M32_fixed_se_ppm": 62.90655496,
+      "M32_local_score": 4.856666001,
+      "M32_box_vs_jump": 7.862761646,
+      "next_test": "Check Q4 short-cadence data, difference pixels and detector behavior."
+    },
+    {
+      "kic": 8874090,
+      "name": "Kepler-834",
+      "tic": 158392088,
+      "gaia_dr3": "2106246984096567552",
+      "ra_deg": 287.05453,
+      "dec_deg": 45.18037,
+      "quarter": 2,
+      "status": "disfavored",
+      "search_bkjd": 171.4803,
+      "search_width_hours": 14.712228,
+      "search_score": 9.186615,
+      "M32_center_bkjd": 171.3489408,
+      "M32_hours": 9.5629482,
+      "M32_depth_ppm": 1642.703945,
+      "M32_fixed_se_ppm": 633.2526901,
+      "M32_local_score": 2.594073378,
+      "M32_box_vs_jump": -1.492242175,
+      "next_test": "Inspect the Q2 pointing disturbance and high amplitude surrounding variations."
+    }
+  ]
+}

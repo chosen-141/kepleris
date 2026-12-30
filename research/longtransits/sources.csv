@@ -1,0 +1,9 @@
+file,url,sha256
+koi.csv,https://exoplanetarchive.ipac.caltech.edu/TAP/sync?format=csv&query=select+*+from+cumulative,a85348f20082d24fb14d4a05a9a44c644b801998fad7cec36f8980eb1f0a69ab
+tce.csv,https://exoplanetarchive.ipac.caltech.edu/TAP/sync?format=csv&query=select+*+from+q1_q17_dr25_tce,a731be7251eec15bc7c18954d02886a63ce4c655419c6f25dbcbccfa2f253736
+manifest.gz,https://stpubdata.s3.amazonaws.com/kepler/public/manifest.txt.gz,27f638853bfe248e0ae1c8b133a907cad318d89e75a137d59d85ef1020c8e3de
+stellar,"https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepid,tm_designation,ra,dec,teff,logg,kepmag,st_delivname,dutycycle,dataspan,nconfp,nkoi,ntce,rrmscdpp01p5,rrmscdpp02p0,rrmscdpp02p5,rrmscdpp03p0,rrmscdpp03p5,rrmscdpp04p5,rrmscdpp05p0,rrmscdpp06p0,rrmscdpp07p5,rrmscdpp09p0,rrmscdpp10p5,rrmscdpp12p0,rrmscdpp12p5,rrmscdpp15p0+from+keplerstellar+where+st_delivname=%27q1_q17_dr25_stellar%27&format=csv",364db4d7c94767839c73eaef15692617f65163857a2c0f4291b5e7d328fdc51b
+times,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F225%2F9%2Ftable3&-out.max=unlimited,178f7ae24dd437d607272212a75f668b2af6a08af618aafda1e46bfb56752c8d
+ps,https://exoplanetarchive.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&format=csv&query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_tranmid%2Cpl_rade%2Cdiscoverymethod%2Cdisc_year%2Cst_rad%2Cst_mass%2Ctic_id%2Cgaia_dr3_id+from+pscomppars,9ed5c84fb7b70aac7c513be3f9f893922b0844095a8cb057b68110c663018a4e
+variables,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F151%2F68&-out.max=5000,713e95948ecfb3b8cb7163b3a89a7013ba5415a10998aafed81d8cba3efbf90f
+toi,https://exoplanetarchive.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&format=csv&query=select+toi%2Ctid%2Cra%2Cdec%2Cpl_orbper%2Ctfopwg_disp+from+toi,46138e2ddcdee7e504e300278fac3dc3fb989f6402e7431f62dc6406ade19f14
