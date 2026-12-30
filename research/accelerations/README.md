@@ -63,3 +63,17 @@ Read [the method and limitations](METHODS.md) and [the transfer design](TRANSFER
 - [Individual evidence](evidence.csv) and [JSON](evidence.json) cover 85 entries. The separate [rotation table](rotations.csv) and [JSON](rotations.json) include four extrapolations per fit. The 100 [priorities](priorities.csv) and [JSON](priorities.json) are recommendations based on older light curves.
 - The [atlas tables](atlas/) include screen, fit, changing, bridge, width, rank and test. Numbers at the end of each filename identify consecutive parts of a table. Screen, fit and changing retain the first, second and third stages of the search.
 - The [offline verifier](verify.py) needs only the released tables, NumPy and pandas. The [Kepler-192](../confirm192/REPRODUCE.md), [Kepler-100](../k100/METHODS.md) and [KOI-972](../orbits/METHODS.md) studies have their own verification and reproduction commands.
+
+After transfer.py, run the following optional additional tests for the sparse sample. They generated the [14013 study](SPARSE.md) and its figures. Run verify.py after these tests when rebuilding from scratch.
+
+```sh
+python sparse.py
+python validate_sparse.py
+python orbit14013.py
+python flex.py
+python comparison.py
+python students.py
+python verify.py
+```
+
+The [student exercise](WORKBOOK.md) and [separate key](KEY.md) use real archived examples. The [notebook](../../notebooks/check_clocks.ipynb) recomputes the main comparisons and can be used to test other thresholds. Draft communications are in [DRAFTS.md](DRAFTS.md). None have been sent.

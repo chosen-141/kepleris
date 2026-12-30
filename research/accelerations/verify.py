@@ -60,6 +60,10 @@ def run():
     assert np.isclose((d.sep.iloc[0]-d.sep.iloc[4])*1.369465*24,4.169,atol=.002)
     s=get('sources')
     assert len(s)==124 and s.sha256.str.fullmatch('[a-f0-9]{64}').all()
+    s=get("sparse_prior").dropna(subset=["old_gap"]);assert len(s)==36 and sum(abs(s.phase-s.old_gap)>=.02)==31
+    o=get("outside14013").query("group=='late'").set_index("model")
+    assert o.loc["eccentric","rms"]<get("flex").query("group=='late' and outside==1").rms.min()
+    assert len(get("sparse_times").query("name=='OGLE-LMC-ECL-14013' and k==2 and good"))==7
     print('Verified screen, two historical tests, reversals, width, forecast, rankings, TESS controls and release formats.')
     print('Of',len(new),'additional profiles,',len(q),'had later measurements and',int(h.hits),'of the top',int(h.top_n),'passed.')
 if __name__=='__main__':run()
