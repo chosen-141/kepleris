@@ -1,7 +1,7 @@
 # A 17-hour shift between eclipses in the Large Magellanic Cloud
 
 **KEPLERIS · research note and verification register**  
-[Explore 68 timing models](https://chosen-141.github.io/kepleris/#cycles) · [Measurement index](research/accelerations/evidence.csv) · [Follow-up list](research/accelerations/priorities.csv) · [Run the analysis](research/accelerations/README.md) · [Independent lab](notebooks/check_clocks.ipynb)
+[Explore the 17-hour shift](https://chosen-141.github.io/kepleris/#rapid) · [68 other systems](https://chosen-141.github.io/kepleris/#cycles) · [Measurement index](research/accelerations/evidence.csv) · [Follow-up list](research/accelerations/priorities.csv) · [Run the analysis](research/accelerations/README.md) · [Independent lab](notebooks/check_clocks.ipynb)
 
 ## What changed
 

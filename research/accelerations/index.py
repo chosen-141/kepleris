@@ -4,6 +4,12 @@ def make():
     rows=[]
     def add(name,ra,dec,status,P,time,band,table,fact,alt,test,extra=''):
         rows.append(dict(target=name,ra_deg=ra,dec_deg=dec,interpretation=status,period_d=P,epoch_or_window=time,data=band,evidence=table,measurement=fact,alternatives=alt,follow_up=test,also=extra))
+    sparse=pd.read_csv('sparse_prior.csv').set_index('name')
+    checks=pd.read_csv('sparse_stress.csv')
+    for target in ['OGLE-LMC-ECL-14013','OGLE-LMC-ECL-01916','OGLE-LMC-ECL-19727']:
+        r=sparse.loc[target];d=checks[(checks.name==target)&(checks.k==2)].set_index('block')
+        gap=d.loc['gap','sep']
+        add(target,r.ra,r.dec,'changing eclipse spacing',r.P,'HJD-2450000 centers %.1f to %.1f'%(r.old_center,d.loc['gap','t']),'OGLE-III and IV, I','SPARSE.md','Broad III, early IV and intermediate IV gaps %.4f, %.4f, %.4f cycles'%(r.old_gap,r.phase,gap),'Apsidal motion, profile evolution or blending','Time both eclipse centers with simultaneous comparison stars',r.old)
     cross=pd.read_csv('cross.csv').set_index('name')
     for r in pd.read_csv('rotations.csv').itertuples():
         add(r.name,r.ra,r.dec,r.classification,r.P,'HJD-2450000 centers %.1f–%.1f'%(r.start_center,r.end_center),r.survey,'rotations.csv','%.3f yr trial, phase at HJD 2461700 %.4f'%(r.U,r.phase11700),r.alternate,r.test,r.old)

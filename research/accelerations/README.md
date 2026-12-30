@@ -60,7 +60,7 @@ The caches split.csv, two.csv, changing.csv, bridge.csv, front.csv, width.csv an
 
 Read [the method and limitations](METHODS.md) and [the transfer design](TRANSFER.md). Each part of a table family has the same header. Concatenate all rows and join by name. These are derived records, with no raw survey light curves included. Times for Kepler include explicit BKJD or BJD labels in the evidence index. BKJD = BJD − 2454833. Catalogue angles are in degrees.
 
-- [Individual evidence](evidence.csv) and [JSON](evidence.json) cover 85 entries. The separate [rotation table](rotations.csv) and [JSON](rotations.json) include four extrapolations per fit. The 100 [priorities](priorities.csv) and [JSON](priorities.json) are recommendations based on older light curves.
+- [Individual evidence](evidence.csv) and [JSON](evidence.json) cover 88 entries. The separate [rotation table](rotations.csv) and [JSON](rotations.json) include four extrapolations per fit. The 100 [priorities](priorities.csv) and [JSON](priorities.json) are recommendations based on older light curves.
 - The [atlas tables](atlas/) include screen, fit, changing, bridge, width, rank and test. Numbers at the end of each filename identify consecutive parts of a table. Screen, fit and changing retain the first, second and third stages of the search.
 - The [offline verifier](verify.py) needs only the released tables, NumPy and pandas. The [Kepler-192](../confirm192/REPRODUCE.md), [Kepler-100](../k100/METHODS.md) and [KOI-972](../orbits/METHODS.md) studies have their own verification and reproduction commands.
 

@@ -1,5 +1,47 @@
 [
  {
+  "target":"OGLE-LMC-ECL-14013",
+  "ra_deg":80.620542,
+  "dec_deg":-68.081917,
+  "interpretation":"changing eclipse spacing",
+  "period_d":2.2730841,
+  "epoch_or_window":"HJD-2450000 centers 3588.5 to 8214.0",
+  "data":"OGLE-III and IV, I",
+  "evidence":"SPARSE.md",
+  "measurement":"Broad III, early IV and intermediate IV gaps 0.6010, 0.4612, 0.3368 cycles",
+  "alternatives":"Apsidal motion, profile evolution or blending",
+  "follow_up":"Time both eclipse centers with simultaneous comparison stars",
+  "also":"OGLE-LMC-ECL-14013"
+ },
+ {
+  "target":"OGLE-LMC-ECL-01916",
+  "ra_deg":73.10575,
+  "dec_deg":-66.884,
+  "interpretation":"changing eclipse spacing",
+  "period_d":1.6915627,
+  "epoch_or_window":"HJD-2450000 centers 3587.3 to 8225.8",
+  "data":"OGLE-III and IV, I",
+  "evidence":"SPARSE.md",
+  "measurement":"Broad III, early IV and intermediate IV gaps 0.5781, 0.4811, 0.4111 cycles",
+  "alternatives":"Apsidal motion, profile evolution or blending",
+  "follow_up":"Time both eclipse centers with simultaneous comparison stars",
+  "also":"OGLE-LMC-ECL-01916"
+ },
+ {
+  "target":"OGLE-LMC-ECL-19727",
+  "ra_deg":83.737583,
+  "dec_deg":-69.261556,
+  "interpretation":"changing eclipse spacing",
+  "period_d":2.6667312,
+  "epoch_or_window":"HJD-2450000 centers 3413.7 to 8208.2",
+  "data":"OGLE-III and IV, I",
+  "evidence":"SPARSE.md",
+  "measurement":"Broad III, early IV and intermediate IV gaps 0.4365, 0.5241, 0.5841 cycles",
+  "alternatives":"Apsidal motion, profile evolution or blending",
+  "follow_up":"Time both eclipse centers with simultaneous comparison stars",
+  "also":"OGLE-LMC-ECL-19727"
+ },
+ {
   "target":"OGLE-LMC-ECL-07352",
   "ra_deg":76.5482083,
   "dec_deg":-70.5038333,
