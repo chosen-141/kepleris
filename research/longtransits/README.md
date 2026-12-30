@@ -1,5 +1,7 @@
 # A single dip in Kepler-100 and a test of long-period aliases
 
+**Correction.** The [later pixel study](../k100/README.md) strongly favors a detector origin for the Kepler-100 dip. The transit interpretation is withdrawn. This report preserves the earlier search history.
+
 **Kepler-100 faded for about 15 hours in quarter 4.** The dip remains visible in both aperture and corrected light, and stands out in comparisons with nearby stars. Correlated noise reduces its score substantially. A temporary rectangular loss of detector sensitivity can pass the same tests. The origin remains open. This study establishes neither a new planet nor priority for the event.
 
 A second result concerns two recently published single-transit candidates. Neighboring Kepler light curves help identify when the spacecraft could have missed a repeat. They support retaining a 515.903-day possibility for Kepler-1811.02 and expose the sensitivity of the 342.136-day interpretation of Kepler-1897.02 to measurements near the edge of a gap.

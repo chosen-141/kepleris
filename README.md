@@ -1,8 +1,18 @@
 # KEPLERIS
 
-[Explore the interactive atlas](https://chosen-141.github.io/kepleris/) · [Read the findings](FRONTIERS.md) · [Open the continuation notebook](https://colab.research.google.com/github/chosen-141/kepleris/blob/main/notebooks/continue.ipynb)
+[Explore the interactive atlas](https://chosen-141.github.io/kepleris/) · [Read the findings](ACCELERATIONS.md) · [Open the continuation notebook](https://colab.research.google.com/github/chosen-141/kepleris/blob/main/notebooks/continue.ipynb)
 
 ## Latest results
+
+**A 17-hour change between eclipses.** Seven intervals trace a striking shift in OGLE-LMC-ECL-14013. We compare a rotating eccentric orbit with independent timing curves and test the predictions on later data. A ranking method recovered 223 of 344 large shifts in the highest tenth of an additional sample.
+
+[Ten findings](ACCELERATIONS.md) · [Interactive predictions](https://chosen-141.github.io/kepleris/#cycles) · [100 observing priorities](research/accelerations/priorities.csv) · [Reproduce](research/accelerations/README.md) · [Student lab](research/accelerations/WORKBOOK.md) · [Notebook](notebooks/check_clocks.ipynb)
+
+![Eclipse separation and later observations for LMC 14013](research/accelerations/rapid.svg)
+
+**Correction.** The [Kepler-100 dip](research/k100/README.md) is likely a detector artifact. [KOI-972.02](research/orbits/README.md) has moderate independent support. [Kepler-192](research/confirm192/README.md) remains inconclusive. There is no confirmed new planet. Published studies may already cover individual OGLE timings.
+
+## Earlier results
 
 **Hubble resolves the faint eclipse source predicted from Kepler.** A star 1.5″ northeast of the bright counterpart near KIC 2569880 fades on the expected schedule in independent CFHT observations. In another system, Kepler eclipse times agree with Gaia’s 500-day orbit and predict a testable change in velocity.
 

@@ -1,5 +1,7 @@
 # Three rapidly changing eclipse clocks in the Magellanic Clouds
 
+**Update.** The [new timing study](ACCELERATIONS.md) adds OGLE-II, TESS and a broader population test. [Pixel evidence](research/k100/README.md) supersedes the Kepler-100 interpretation in item 7.
+
 **Research note and follow-up register · KEPLERIS**  
 The strongest measurements are large changes in the phase of three catalogued binaries. The evidence is photometric. Whether the orbit changes, the pattern of light changes or both is open. Priority has not been established.
 
