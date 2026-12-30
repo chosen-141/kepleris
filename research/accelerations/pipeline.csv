@@ -1,0 +1,12 @@
+cloud,status,n
+LMC,small,7584
+SMC,small,3590
+LMC,old_fail,3406
+SMC,old_fail,954
+LMC,early_fail,311
+SMC,measured,286
+LMC,measured,246
+SMC,early_fail,173
+LMC,late_fail,46
+SMC,late_fail,34
+SMC,thin,3
