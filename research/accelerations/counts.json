@@ -1,0 +1,14 @@
+{
+  "NC": 65232,
+  "photometry": 130260729,
+  "screened_early": 62613,
+  "screened_both": 28386,
+  "old_eligible": 16630,
+  "old_rows": 9330871,
+  "other_IV": 64,
+  "OGLE_distinct_IV": 62677,
+  "Kepler_distinct": 51,
+  "space_products": 1023,
+  "total_targets": 62728,
+  "minimum_series": 80330
+}
