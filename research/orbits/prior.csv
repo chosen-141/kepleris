@@ -1,0 +1,6 @@
+file,url,bytes,sha256
+manifest.gz,https://stpubdata.s3.amazonaws.com/kepler/public/manifest.txt.gz,23084442,27f638853bfe248e0ae1c8b133a907cad318d89e75a137d59d85ef1020c8e3de
+972,https://iopscience.iop.org/article/10.3847/PSJ/abdb2e/pdf,764187,3b3d00e61ef995964af189d082e5378fa53640a37e9d5144f670de12b3562cc9
+koi.csv,https://exoplanetarchive.ipac.caltech.edu/TAP/sync?format=csv&query=select+*+from+cumulative,11843781,a85348f20082d24fb14d4a05a9a44c644b801998fad7cec36f8980eb1f0a69ab
+tce.csv,https://exoplanetarchive.ipac.caltech.edu/TAP/sync?format=csv&query=select+*+from+q1_q17_dr25_tce,40508086,a731be7251eec15bc7c18954d02886a63ce4c655419c6f25dbcbccfa2f253736
+toi,https://exoplanetarchive.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&format=csv&query=select+toi%2Ctid%2Cra%2Cdec%2Cpl_orbper%2Ctfopwg_disp+from+toi,474032,46138e2ddcdee7e504e300278fac3dc3fb989f6402e7431f62dc6406ade19f14

@@ -1,0 +1,43 @@
+{
+  "fits_analyzed": {
+    "LC": 60,
+    "LC_pixels": 21,
+    "PRF": 1,
+    "SC": 44,
+    "SC_pixels": 1,
+    "TESS": 28
+  },
+  "previous_lc_file": "kplr005005121-2009166043257_llc.fits",
+  "incremental_LC": 59,
+  "bytes_analyzed": 799083713,
+  "rows_per_product_type": {
+    "LC": 246474,
+    "LC_pixels": 82883,
+    "PRF": 0,
+    "SC": 1842510,
+    "SC_pixels": 42480,
+    "TESS": 194679
+  },
+  "KIC6521045": {
+    "interpretation": "Strongly favor instrumental loss in the central column. Physical cause unresolved.",
+    "SC_mid_bkjd": 389.32174399999997,
+    "SC_duration_halfdepth_h": 14.1209759999997,
+    "SC_aperture_loss_ppm": 310.459423,
+    "LC_total_ppm": 312.34195,
+    "LC_wing_measured_ppm": 27.90016,
+    "LC_wing_expected_ppm": 124.9974086959145,
+    "LC_mismatch_ppm": -97.09725,
+    "control_events": 316,
+    "comparably_negative_stellar_injections": 3,
+    "injection_trials": 3732,
+    "step_wing_fraction": 0.11429592763310731,
+    "conditional_stellar_ppm": -27.27982685799259
+  },
+  "earliest_full_gap_SAP_days": {
+    "4067925": 559.20757646,
+    "5005121": 515.78477719
+  },
+  "KIC4067925_gap_predicted_likelihood_ratio": 0.08181412442884121,
+  "tess_sampled_cadences": 193615,
+  "tess_test_centers": 12023
+}

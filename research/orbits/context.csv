@@ -1,0 +1,5 @@
+file,url,bytes,sha256
+tic.pdf,https://arxiv.org/pdf/2604.18281,974713,51e674c75d6fcd9f3e12b93c692c986b2e69a56979626864df60bf24b6cde4eb
+lafarga,https://api.openalex.org/works/https://doi.org/10.1093/mnras/stag512,36045,ec32eb00b86ef59d77a6dceb6f620a25d8f6208448129fd5767768511bdb55fe
+searchADS,https://api.crossref.org/works?query.author=Lafarga&query.bibliographic=TOI-4588&rows=5,189767,1b206af9b78109b9f641cdb666231ad195be29e99ee3f1248ca1ae0c2608bc6a
+searchTOI,https://api.openalex.org/works?search=%22TOI-4588+b%22&select=doi%2Ctitle%2Cids,1060,36da5ce711146780b064eff9d4c58b33243891d33ab98ac33041073bc3bf931a

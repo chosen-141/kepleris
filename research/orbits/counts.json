@@ -1,0 +1,32 @@
+{
+  "prior_LC": {
+    "files": 18,
+    "bytes": 7516800,
+    "cadences": 69778,
+    "retained": 54578
+  },
+  "new_LC": {
+    "files": 14,
+    "bytes": 5958720,
+    "cadences": 55393,
+    "retained": 48326
+  },
+  "new_SC": {
+    "files": 13,
+    "bytes": 55932480,
+    "cadences": 555360,
+    "retained": 510153
+  },
+  "new_TESS": {
+    "files": 15,
+    "bytes": 29125440,
+    "cadences": 286768,
+    "retained": 257277
+  },
+  "new_TPF": {
+    "files": 18,
+    "bytes": 181029116,
+    "cadences": 69778,
+    "retained": 54590
+  }
+}

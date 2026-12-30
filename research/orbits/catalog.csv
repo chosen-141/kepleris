@@ -1,0 +1,4 @@
+kepid,kepoi_name,koi_disposition,koi_pdisposition,koi_score,koi_period,koi_time0bk,koi_duration,koi_depth,koi_prad,koi_srad,koi_smass,koi_ldm_coeff1,koi_ldm_coeff2,koi_comment,koi_disp_prov,koi_fpflag_nt,koi_fpflag_ss,koi_fpflag_co,koi_fpflag_ec
+10482160,K01170.01,CONFIRMED,CANDIDATE,0.965,7.34373964,137.29874,1.1784,574.4,1.84,0.762,0.865,0.3556,0.2865,NO_COMMENT,q1_q17_dr25_sup_koi,0,0,0,0
+11013201,K00972.01,CONFIRMED,CANDIDATE,0.632,13.118962443,261.539434,4.3045,372.2,8.25,4.24,2.018,0.3715,0.2369,CENT_SATURATED,q1_q17_dr25_sup_koi,0,0,0,0
+11013201,K00972.02,CANDIDATE,CANDIDATE,0.0,7.82187328,123.49907,3.8417,42.2,2.78,4.24,2.018,0.3715,0.2369,LPP_ALT---CENT_SATURATED,q1_q17_dr25_sup_koi,0,0,0,0

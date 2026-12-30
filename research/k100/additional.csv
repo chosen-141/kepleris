@@ -1,0 +1,13 @@
+file,url,sha256
+kplr004067925-2009259160929_llc.fits,https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0040/004067925/kplr004067925-2009259160929_llc.fits,3bcc699d7bd40271665651808df516a996313107b9844681d711489c752c5666
+kplr004067925-2012179063303_llc.fits,https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0040/004067925/kplr004067925-2012179063303_llc.fits,2ddcc159270e81156e623fc07f20e0501809749590da8efdf9b67af0e71884d9
+kplr005005121-2012004120508_llc.fits,https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0050/005005121/kplr005005121-2012004120508_llc.fits,9c2165058d6ca48506b006d8b6d1127a023faab890081c4d570eee63176df5f2
+kplr005005121-2013131215648_llc.fits,https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0050/005005121/kplr005005121-2013131215648_llc.fits,d86efc70fadcdcbac76bc592a5b8d4439cefc5020f50b350819e2b057c90ca5c
+kplr005005121-2010265121752_llc.fits,https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0050/005005121/kplr005005121-2010265121752_llc.fits,3be2d84eb022980160e3c921bde0b0692e63f751c7dd0182f13f0f676670a80c
+kplr005113822-2010174085026_llc.fits,https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0051/005113822/kplr005113822-2010174085026_llc.fits,a4dca8536d5869930531abd6e40890d849d3f56d31facdd90ede649eb01b1f59
+kplr005113822-2013011073258_llc.fits,https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0051/005113822/kplr005113822-2013011073258_llc.fits,b5aaa4a0b91942fa4b6e5010a278c3cb8f7e58644e567b7dd7226f28a8067d1e
+kplr008874090-2009259160929_lpd-targ.fits.gz,https://stpubdata.s3.amazonaws.com/kepler/public/target_pixel_files/0088/008874090/kplr008874090-2009259160929_lpd-targ.fits.gz,21a71c07fee26efd0b6af382e0a536cfd8c601410b60c550e485955cd65d4710
+kplr006442340-2010078095331_lpd-targ.fits.gz,https://stpubdata.s3.amazonaws.com/kepler/public/target_pixel_files/0064/006442340/kplr006442340-2010078095331_lpd-targ.fits.gz,015e38595d19156f19f41df9a8ea063d79d925f5a3396d3ee8e4dc65c10483f9
+kplr004067925-2009259160929_lpd-targ.fits.gz,https://stpubdata.s3.amazonaws.com/kepler/public/target_pixel_files/0040/004067925/kplr004067925-2009259160929_lpd-targ.fits.gz,682a2150255e9812c35e581057b0f9c4b424922fc209c999200c368af6bb9242
+5005121s82.fits,https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=289.9793241&dec=40.1427848&sector=82&x=11&y=11&units=px,137790f969c104f403a04f86b504957b2663b266efff41703c06b50a249aed6d
+4067925s81.fits,https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=294.2901043&dec=39.126871&sector=81&x=11&y=11&units=px,46f5ea94edda6282ab88bc8dcb397150cde58fbd754c9525a64666ed483f8a59

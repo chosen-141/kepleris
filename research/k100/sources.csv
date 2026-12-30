@@ -1,0 +1,14 @@
+file,url,sha256
+short.fits,https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0065/006521045/kplr006521045-2010049094358_slc.fits,665c21d7407b8856774015b5a1244be5cd756bb08a66ed904536545c7b6399a5
+pixels.fits.gz,https://stpubdata.s3.amazonaws.com/kepler/public/target_pixel_files/0065/006521045/kplr006521045-2010078095331_lpd-targ.fits.gz,fb729641e5681e792999cc2e702a9b05b8e440ede91144d93255d77ea32bab51
+spix.fits.gz,https://stpubdata.s3.amazonaws.com/kepler/public/target_pixel_files/0065/006521045/kplr006521045-2010049094358_spd-targ.fits.gz,1042144828fdc22ceda705295454456d62b58eea3870968d8a11a518b1f8eb04
+month1.fits,https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0065/006521045/kplr006521045-2010019161129_slc.fits,68dcd3c0298e1df6c60ad404686581bb0591c785823cfa321222e7016533f724
+month3.fits,https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0065/006521045/kplr006521045-2010078100744_slc.fits,4d8126359533339e8afa98941583a4676961a94b4999be029e5e04a327453f19
+exofop,https://exofop.ipac.caltech.edu/tess/target.php?id=159654016&json,25772cdddee2eeae20aec5bb7f996d7aff0eb5a8abea2e4845ac84b0f9eacabc
+gaia,https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cra%2Cdec%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cbp_rp%2Cruwe%2Cparallax%2Cphot_variable_flag+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C291.3861294%2C41.9901394%2C0.021%29%29,44b6ca06807bb1380d2014d00db150aca3a96d30db948653c5097c4271ab13ea
+simbad,https://simbad.cds.unistra.fr/simbad/sim-tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+main_id%2Cotype%2Cra%2Cdec+FROM+basic+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C291.3861294%2C41.9901394%2C0.021%29%29,failed
+vsx,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=291.3861294+%2B41.9901394&-c.rs=100&-out.max=50,d120fcf1305a42f35634abc343551bb0533dae894d01974b169e36afbbacdbb5
+oa0,https://api.openalex.org/works?search=%22Kepler-100%22+%22single+transit%22&per-page=20&select=doi%2Ctitle%2Cpublication_year,7ffea991dab4abfc7876f84cf93e15e6b529eaa71adaae7bede301c139fac593
+oa1,https://api.openalex.org/works?search=%226521045%22+transit&per-page=20&select=doi%2Ctitle%2Cpublication_year,36dea8f4094c4e1a5af9b9a5679dd700fc2dfe88c88a6be9d0bf4e1aad2933f0
+oa2,https://api.openalex.org/works?search=%22Kepler-100%22+planets+radial+velocity&per-page=20&select=doi%2Ctitle%2Cpublication_year,752f77cd4078a3d02efd8d3a4fa0314551c565797948b7b2dac26fc76e101553
+sectors,https://mast.stsci.edu/tesscut/api/v0.1/sector?ra=291.3861294&dec=41.9901394,c8b45ed6f7f94ce60874967c88f621dec817777d6c3ae69c05787b399dc310ad
