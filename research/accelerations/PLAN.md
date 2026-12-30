@@ -1,0 +1,7 @@
+# Tests for three fast clocks
+
+This is an analysis log, not a public preregistration. The targets were identified in the previous release. TESS sector coverage, metadata and basic image statistics were inspected before this note. The more precise period model and the out-of-sample sector predictions will use OGLE data only.
+
+* Refit OGLE I, and fit the two halves of the orbit separately. Check the sign and magnitude from profiles in flux and magnitudes, early and late, and from independent period estimates. Compare a free linear phase law against the quadratic solution. Distinguish a shift of both minima from apsidal changes, changing profiles, amplitude modulation and other alternatives.
+* Use WCS to center a spatial filter on the input position. Estimate spacecraft trends from pixels outside the source and remove the same trends from predicted TESS flux. Compare the signed projection of the fixed OGLE flux waveform against phase offsets. Evaluate data after the final OGLE observation separately. Reject claims of replication when the timing, spatial or robustness checks fail. No fitting of a new period on TESS for the primary test. Test offsets and apertures as robustness checks. Analyze weak or negative results as well as strong ones.
+* Search independent catalogs for prior names and test the specific physical implications of any robust derivatives. No claims of priority, membership, merger dates or bound companions on this basis.

@@ -1,0 +1,8 @@
+{
+  "simulations": 1000000,
+  "seed": 4251,
+  "maximum_Kepler_residual": 4.440892098500626e-16,
+  "max_floor_over_true_mass": 0.31852553619009255,
+  "max_step_ratio": 0.42858034357764396,
+  "max_interval_speed_over_c": 0.0011316537410795639
+}
