@@ -1,0 +1,11 @@
+file,query,hits,doi,title,publication_year
+paper1,"""KOI-584"" ""33.34""",0,,,
+paper3,"""KOI 584"" additional transits",3,https://doi.org/10.3847/0004-6256/152/1/18,ROBO-AO KEPLER PLANETARY CANDIDATE SURVEY. II. ADAPTIVE OPTICS IMAGING OF 969 KEPLER EXOPLANET CANDIDATE HOST STARS,2016.0
+paper3,"""KOI 584"" additional transits",3,https://doi.org/10.1051/0004-6361/201219877,An independent planet search in the Kepler dataset: I. One hundred new candidates and revisedKeplerobjects of interest,2013.0
+paper3,"""KOI 584"" additional transits",3,https://doi.org/10.1088/0004-637x/795/1/85,NEAR 3:2 AND 2:1 MEAN MOTION RESONANCE FORMATION IN THE SYSTEMS OBSERVED BY KEPLER,2014.0
+paper4,"""K00584"" planets",2,https://doi.org/10.1038/s41467-025-66552-8,Integration of multiple metabolic pathways supports high rates of carbon precipitation in living microbialites,2025.0
+paper4,"""K00584"" planets",2,https://doi.org/10.3389/fmicb.2018.02161,"Addressing Global Ruminant Agricultural Challenges Through Understanding the Rumen Microbiome: Past, Present, and Future",2018.0
+paper11,"""Kepler-192"" ""planet candidates""",3,https://doi.org/10.1051/0004-6361/202662746,Gaia Data Release 4: New transiting planet candidates and Gaia's view of known exoplanets,2026.0
+paper11,"""Kepler-192"" ""planet candidates""",3,https://doi.org/10.3847/1538-3881/aa9216,Near Mean-motion Resonances in the System Observed by Kepler: Affected by Mass Accretion and Type I Migration,2017.0
+paper11,"""Kepler-192"" ""planet candidates""",3,https://doi.org/10.3847/1538-3881/aa9be0,The K2-138 System: A Near-resonant Chain of Five Sub-Neptune Planets Discovered by Citizen Scientists,2018.0
+paper12,"""Kepler-192"" ""Kepler-192 e""",0,,,

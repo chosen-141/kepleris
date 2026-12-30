@@ -1,0 +1,2 @@
+source_id,kepid,parallax,parallax_error,phot_g_mean_mag,bp_rp,ruwe,non_single_star,r_med_geo,r_lo_geo,r_hi_geo,r_med_photogeo,teff_gspphot,logg_gspphot,distance_gspphot,ag_gspphot,teff,logg,mass,radius,radius_err1,radius_err2
+2130243378695971072,9145984,0.34340364039689414,0.021326637,15.354691,0.9218521,1.03369,0,2740.1821,2584.2415,2888.0076,2709.9968,5697.957,4.0171,1925.1849,0.2225,5932,4.527,0.903,0.858,0.237,-0.095

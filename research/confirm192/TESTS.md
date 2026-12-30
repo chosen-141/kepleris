@@ -1,0 +1,9 @@
+# Fixed follow-up tests
+
+Set after inspecting downloaded product metadata, a sector 14 median image (crowding), and the earlier analysis. The previous use of Kepler and TESS sector 82 is documented in the original reports. The new TESS exposures test timing predictions. Results apply to the selected system. They cannot by themselves determine occurrence rates.
+
+- Keep the three periods, epochs and durations in ../newplanets/fits192.csv labeled profile. B is the primary follow-up target. Compare with b,c,d from ../k192/known.csv. Mask other known transits to 1.05 durations and require quality zero. Keep a fixed test in every new dataset. Separately show an uncertainty allowance based on the old period estimates, without substituting a preferred shift.
+- Use all 13 TESS sectors where available. For the four with SPOC photometry prefer SPOC corrected flux, and for the rest use a central FFI aperture with background and pointing controls. Compare pixel and aperture extractions on overlapping data. Use local independent sidebands (0.75 to 1.75 durations where possible) to fit a line and measure loss with an exposure-integrated template. Evaluate off-phase shifts, noise, actual independent event coverage and control-planet recovery before interpreting non-detections.
+- Use all 12 short-cadence files for a more precise overlap check. Mark time intervals omitted from the Kepler long-cadence analysis. Kepler short and long cadence commonly share photons.
+- Use 17 quarters of Kepler pixels. Fit spatial templates based on the public instrument calibration at both known locations with blank-window controls, using the deeper planets on the bright star as calibrators. Compare all available pixels and original apertures. An image fit cannot distinguish a shallow transit from noise selected on summed flux.
+- Additional diagnostics, alternative models or proposed events beyond these tests are exploratory. Publish the negative results.

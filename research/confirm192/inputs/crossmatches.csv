@@ -1,0 +1,7 @@
+file,url,sha256
+koi.csv,https://exoplanetarchive.ipac.caltech.edu/TAP/sync?format=csv&query=select+*+from+cumulative,a85348f20082d24fb14d4a05a9a44c644b801998fad7cec36f8980eb1f0a69ab
+tce.csv,https://exoplanetarchive.ipac.caltech.edu/TAP/sync?format=csv&query=select+*+from+q1_q17_dr25_tce,a731be7251eec15bc7c18954d02886a63ce4c655419c6f25dbcbccfa2f253736
+ps,https://exoplanetarchive.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&format=csv&query=select+pl_name%2Chostname%2Cra%2Cdec%2Cpl_orbper%2Cpl_tranmid%2Cpl_rade%2Cdiscoverymethod%2Cdisc_year%2Cst_rad%2Cst_mass%2Ctic_id%2Cgaia_dr3_id+from+pscomppars,9ed5c84fb7b70aac7c513be3f9f893922b0844095a8cb057b68110c663018a4e
+variables,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F151%2F68&-out.max=5000,713e95948ecfb3b8cb7163b3a89a7013ba5415a10998aafed81d8cba3efbf90f
+toi,https://exoplanetarchive.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&format=csv&query=select+toi%2Ctid%2Cra%2Cdec%2Cpl_orbper%2Ctfopwg_disp+from+toi,46138e2ddcdee7e504e300278fac3dc3fb989f6402e7431f62dc6406ade19f14
+kepler_dr3_1to1.fits,https://users.flatironinstitute.org/~mbedell/gaia-kepler/kepler_dr3_1to1.fits,67a653c72ef8b846d77c0831d80df6856071a580b16fb62ee5245279b2c911bf
