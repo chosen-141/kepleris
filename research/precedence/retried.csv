@@ -1,0 +1,10 @@
+field,service,token,url,status,bytes,sha256,items,summary
+SMC-03437,oa1,OGLE-SMC-ECL-3437,https://api.openalex.org/works?search=%22OGLE-SMC-ECL-3437%22&per_page=10&select=title%2Cdoi%2Cpublication_year,429,253,f3d2b5075bc4cae2c3ac74b7241b201531aeb86c98cd491043af92e6e08a6812,0,
+SMC-03437,oa2,SMC-ECL-3437,https://api.openalex.org/works?search=%22SMC-ECL-3437%22&per_page=10&select=title%2Cdoi%2Cpublication_year,429,253,4e5e704a5e4afeb22a9163b77f037c0dbf09186b8b5e47cea970aad52195c2a1,0,
+SMC-03437,oa4,SMC719.26.616,https://api.openalex.org/works?search=%22SMC719.26.616%22&per_page=10&select=title%2Cdoi%2Cpublication_year,429,253,da102027542cf0dd8be8f9bb4d179ab434bb781cd9fa2afd0fc824e225ce79d4,0,
+SMC-03437,oa5,00563008-7202558,https://api.openalex.org/works?search=%2200563008-7202558%22&per_page=10&select=title%2Cdoi%2Cpublication_year,429,253,f3d2b5075bc4cae2c3ac74b7241b201531aeb86c98cd491043af92e6e08a6812,0,
+SMC-03437,oa6,0.6990317,https://api.openalex.org/works?search=%220.6990317%22&per_page=10&select=title%2Cdoi%2Cpublication_year,200,1069,cddbe7d5939278bbdc3e9c381cd046b332de9b54ac53181d85e045f53cdda2a3,0,
+LMC-20642,oa1,OGLE-LMC-ECL-20642,https://api.openalex.org/works?search=%22OGLE-LMC-ECL-20642%22&per_page=10&select=title%2Cdoi%2Cpublication_year,429,253,4e5e704a5e4afeb22a9163b77f037c0dbf09186b8b5e47cea970aad52195c2a1,0,
+LMC-20642,oa2,LMC176.5.42365,https://api.openalex.org/works?search=%22LMC176.5.42365%22&per_page=10&select=title%2Cdoi%2Cpublication_year,200,1088,90289bc4afc90db3c3b5d2ecb572b29d665299bdac3f07021e9ce7fbad5fadae,0,
+LMC-20642,oa5,1.3441924,https://api.openalex.org/works?search=%221.3441924%22&per_page=10&select=title%2Cdoi%2Cpublication_year,200,1068,aa3fd410c9a31982a6f953f516d479b33b7e0a6a5301701b2226f517b0254778,0,
+LMC-20642,oa6,81.9126.80,https://api.openalex.org/works?search=%2281.9126.80%22&per_page=10&select=title%2Cdoi%2Cpublication_year,200,1072,afbd06ab332efe046d2b6cf24a4e44f00cd14472e7c09414ef4e8d257e0f0454,0,

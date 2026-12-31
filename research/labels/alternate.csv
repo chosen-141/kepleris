@@ -1,0 +1,6 @@
+source,url,status,bytes,sha256,matching_rows,text
+v1,https://content.cld.iop.org/journals/1538-3881/167/1/18/revision1/ajad10aat4_mrt.txt,200,19138,46ff6493c8e20db8a408251eb0aa93d6f3b644aeb1e6ec4a7c588b7cf152e6d0,2,ECL-314826 2453.8304 0.0043 -5690 -0.23039  0.00978 OGLE     56  | ECL-314826 3184.9741 0.0025 -4775 -0.17498 -0.00585 OGLE    125
+supp,https://iopscience.iop.org/1538-3881/167/1/18/suppdata/ajad10aat4_mrt.txt,200,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,
+cds,https://cdsarc.cds.unistra.fr/ftp/J/AJ/167/18/table4.dat,404,0,,,
+viz,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/AJ/167/18/table4&-out.max=400,TooManyRedirects,0,,,
+cdsalt,https://cdsarc.cds.unistra.fr/ftp/J/AJ/167/18/table4.dat.gz,404,0,,,
