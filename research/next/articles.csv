@@ -1,0 +1,7 @@
+key,url,status,bytes,hash
+articles0,https://export.arxiv.org/api/query?search_query=all%3ATESS+AND+ti%3Aquadruple&max_results=80,200,55062,dbc2d5cb6902743a7b195b80a777b6a780832c0d4f1078dad6f748ba67b16887
+articles1,https://export.arxiv.org/api/query?search_query=ti%3Adoubly+AND+ti%3Aeclipsing&max_results=80,200,49667,3567c423ca0853fa486395f7fd34920bfdfb91848a33c97253110eae664ab497
+articles2,https://export.arxiv.org/api/query?search_query=all%3Abulge+AND+ti%3Atriple+AND+all%3AOGLE&max_results=80,200,7837,5a2b40c66eab57ec7b059502742efc92d99004ae9c514e046ba6a7ca904e7658
+articles3,https://export.arxiv.org/api/query?search_query=ti%3Aapsidal+AND+all%3Abulge&max_results=80,200,722,3919c65eabf261aaf8f243759e618c73258eca6795e15cd44c937534f3326ad9
+articles4,https://export.arxiv.org/api/query?search_query=all%3AOGLE+AND+ti%3Aquadruple&max_results=80,200,6308,11a1cddb16651238706c2ac1cc4fe342b9a2f10c5707f90823d08de049903be7
+articles5,https://export.arxiv.org/api/query?search_query=ti%3Aeclipsing+AND+ti%3Acatalog+AND+all%3AKostov&max_results=80,200,13256,c2913886dc3c39c83131bda4eddc1ea46c7f04442a959e739ba5a4952dec70c7

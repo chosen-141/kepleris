@@ -1,0 +1,46 @@
+{
+  "ids": 1093094,
+  "periodic_ids": 674369,
+  "series": 2009651,
+  "periodic_series": 725200,
+  "accepted": 337140593,
+  "bulge_downloads": 127,
+  "bulge_rows": 810944,
+  "quality": [
+    128,
+    125
+  ],
+  "smcquality": [
+    26,
+    22
+  ],
+  "bquality": [
+    17,
+    17
+  ],
+  "diskquality": [
+    142,
+    133
+  ],
+  "gquality": [
+    106,
+    96
+  ],
+  "cutouts": 419,
+  "retained": 393,
+  "tess_ids": 46,
+  "gd_comparisons": 51,
+  "gd_unique": 51,
+  "gd_followup": 16,
+  "gd_good": 13,
+  "correct": 256,
+  "BLG_gap_hours": 4.221607009656241,
+  "SMC_contrasts": 48,
+  "resampled_grids": 180000,
+  "converged": 38,
+  "stress_fits": 121,
+  "stress_failures": 0,
+  "exoplanet_files": 115,
+  "planet_hosts": 5,
+  "transit_cadences": 737273
+}

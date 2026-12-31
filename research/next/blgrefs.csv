@@ -1,0 +1,13 @@
+key,url,bytes,hash,count116892
+cr0,https://api.crossref.org/works?query.bibliographic=apsidal+motion+binary+OGLE+galactic+bulge&rows=70&select=DOI%2Ctitle%2Cpublished,11000,44e34de1c51950441f0e006636dc0dcfbe97f6cdfb7da4d61baee6ae8efef988,0
+arx0,https://export.arxiv.org/api/query?search_query=all%3Aapsidal+AND+all%3Amotion+AND+all%3Abinary&max_results=45,110947,b24c47deebfccf5b13384febdffee1bd9d4078e415f9f5ae00cd79e6bd2eb85d,0
+cr1,https://api.crossref.org/works?query.bibliographic=eclipsing+binaries+OGLE-BLG-ECL-116892&rows=70&select=DOI%2Ctitle%2Cpublished,11650,e7210dabaa4a2410db50d5ee36666ff6ce1d6ad40c63706950460aa50485da81,0
+arx1,https://export.arxiv.org/api/query?search_query=all%3Aeclipsing+AND+all%3Abinaries+AND+all%3AOGLE-BLG-ECL-116892&max_results=45,792,1103ad2b70903efe832d8415705e51bd935b8a99bb2429827dcd282f7d6dbbe2,2
+arx2,https://export.arxiv.org/api/query?search_query=all%3Aapsidal+AND+all%3Amotion+AND+all%3AOGLE&max_results=45,36375,690e432917ddcb128279d24afc2148704830b825fbc3243d8e1e152919b3caf5,0
+116892-V3,https://www.astrouw.edu.pl/ogle/ogle4/OCVS/blg/ecl/phot_ogle3/V/OGLE-BLG-ECL-116892.dat,81,baba3448f4336ebbb333acf37cf6cf806d4afd3579aeaa720237aff3e2886ac4,0
+116892-V4,https://www.astrouw.edu.pl/ogle/ogle4/OCVS/blg/ecl/phot_ogle4/V/OGLE-BLG-ECL-116892.dat,5940,5019f46745ae5f3a8ee5ce9a900d619cc9c5d8ff14b39cef37fee8577488bde2,0
+197919-V3,https://www.astrouw.edu.pl/ogle/ogle4/OCVS/blg/ecl/phot_ogle3/V/OGLE-BLG-ECL-197919.dat,162,8291d0baf8d76b9ef89a0529e2923fefa1cbf3e91caa07ab6ed8d1a352a2b23c,0
+197919-V4,https://www.astrouw.edu.pl/ogle/ogle4/OCVS/blg/ecl/phot_ogle4/V/OGLE-BLG-ECL-197919.dat,1863,91a298a07ed8c83462adec1d45d2d59a78f2a83b5589ba60a064b498a0f9c356,0
+074538-V3,https://www.astrouw.edu.pl/ogle/ogle4/OCVS/blg/ecl/phot_ogle3/V/OGLE-BLG-ECL-074538.dat,108,0403294eb482680658f02150b97696817dbbfa1fd86010259cbec9f6f17e1bb2,0
+074538-V4,https://www.astrouw.edu.pl/ogle/ogle4/OCVS/blg/ecl/phot_ogle4/V/OGLE-BLG-ECL-074538.dat,4293,1147a86c4343311c30754a0c38e0a991d5647e31a3a018a8b152555a41698413,0
+139689-V3,https://www.astrouw.edu.pl/ogle/ogle4/OCVS/blg/ecl/phot_ogle3/V/OGLE-BLG-ECL-139689.dat,243,00e93cd00a26d0955ccb87d3dc25eb4297550e447e25bb2a46c9bac894f071f4,0
