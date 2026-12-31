@@ -1,0 +1,8 @@
+# Testing changes of the orbital clock in new TESS images
+
+The screen uses all suitable OGLE-IV data. Its six-harmonic phase includes a linear and a quadratic correction. Rankings and the first Galactic-disk screening results have been inspected. Freeze the following rules before requesting new TESS images. This is an archival follow-up selected with OGLE.
+
+* Use the first 20 entries with I brighter than 16.0 in gd4_top.csv. Keep every field, including empty responses and failed fits. Ask MAST for every available sector and use the same 9 by 9 reductions as the previous campaign.
+* Fit the main two-per-orbit harmonic with the first four orbital harmonics included. Use flux loss with the sign of an eclipse positive. Require at least 300 samples, amplitude above five local errors estimated in two-day blocks and at least five blocks. Use the original reduction as primary. Check alternate apertures separately.
+* Estimate the same harmonic phase on the OGLE photometry after correcting for the fitted quadratic and separately a refitted linear clock. Compare each at the mean sector time. Periodic phase errors wrap at half a binary orbit. Test the last eligible sector per field centred later than day 10620 and later than that field's OGLE data. Count wins and paired absolute errors. Also show earlier measurements. Use a two-sided sign comparison for context only.
+* A changing waveform, a faint neighbour in a large pixel, unequal passbands, timing conversions and a partial cycle of light travel time can bias the measurements. No merger, mass transfer or new companion can be inferred from a parabola. The estimates are local, and a catalogue period comes from the same observations as the screen.
