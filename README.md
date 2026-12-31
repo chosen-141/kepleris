@@ -1,10 +1,18 @@
 # KEPLERIS
 
+## Changing eclipse gaps in OGLE and TESS
+
+**One binary’s second eclipse moved 4.22 hours closer to its first.** In another, SMC-04686, TESS supports an apsidal period near 47 years. Both are known systems. No new planet or previously unknown system is confirmed.
+
+[Research note and ten findings](NEXT.md) · [Explore 14 systems](https://chosen-141.github.io/kepleris/#crosscheck) · [46 field records](research/next/FIELDS.md) · [Methods](research/next/README.md) · [Independent workbook](research/next/LAB.md) · [Retest in Colab](https://colab.research.google.com/github/chosen-141/kepleris/blob/main/notebooks/retest.ipynb)
+
+![Two prediction tests](research/next/prediction.svg)
+
 > **Literature update.** [Zasche et al. (2020)](https://arxiv.org/abs/2008.08362) reported apsidal motion in OGLE-LMC-ECL-14013 and estimated a 40.1 ± 11.1 year cycle. The 17-hour change below remeasures a known effect. [Our comparison of 342 published solutions](research/priority/README.md) finds prior work on 23 of the 68 systems and tests three candidate period revisions.
 
-[Explore the interactive atlas](https://chosen-141.github.io/kepleris/) · [Read the findings](ACCELERATIONS.md) · [Open the continuation notebook](https://colab.research.google.com/github/chosen-141/kepleris/blob/main/notebooks/continue.ipynb)
+[Explore the interactive atlas](https://chosen-141.github.io/kepleris/) · [Previous findings](ACCELERATIONS.md) · [Open the continuation notebook](https://colab.research.google.com/github/chosen-141/kepleris/blob/main/notebooks/continue.ipynb)
 
-## Latest results
+## Previous Magellanic survey
 
 **A 17-hour change between eclipses.** Seven intervals trace a striking shift in OGLE-LMC-ECL-14013. We compare a rotating eccentric orbit with independent timing curves and test the predictions on later data. A ranking method recovered 223 of 344 large shifts in the highest tenth of an additional sample.
 

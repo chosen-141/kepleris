@@ -18,9 +18,9 @@ case "${1:-verify}" in
   milkyway) tasks collect bulge; python stars.py gd2 gd3 gd4 blg2 blg3; tasks census
       python galaxy.py gd; python galaxy.py blg
       tasks bulge_targets bulge_test prior_blg seasons blgmodel bspace btestspace second diskspace detest clocks gspace gtiming gdjoint spatial ;;
-  clouds) (cd ../magellanic && python sources.py)
+  clouds) (cd ../magellanic && g++ -std=c++17 -O3 unpack.cpp -lz -o "$OG/unpack" && python sources.py)
       tasks acquire check reduce project timing locate smc smctest map_smc direct joint disks recovery ;;
   crossmatch) tasks db gsearch papers; python papers.py 2202.05790 2309.14200 2510.27470 2110.02391 1903.00674 1910.07108 2608.22935 2608.26931 2203.05098 2306.10849 2407.01160 2506.05631; tasks known ;;
-  finish) tasks check robustness audit ;;
+  finish) tasks check robustness audit assemble forecast charts cards practice atlas_next ;;
   *) echo 'Choose verify, milkyway, clouds, crossmatch or finish' >&2; exit 2 ;;
 esac
