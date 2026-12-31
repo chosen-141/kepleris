@@ -1,0 +1,8 @@
+# Independent follow-up on the remaining disk fields
+
+These decisions were recorded before acquiring new TESS photometry for ranks 17–51 of gdsplit.csv. Selection used OGLE throughout. The first sixteen TESS targets motivated this test and are not eligible. The check is retrospective and does not constitute an external preregistration.
+
+* Request all available TESS sectors for each of the remaining 35 OGLE entries. Use the same 9 × 9 cutouts, quality rules and timing method as the first group. The source list, OGLE periods, initial branches and prediction inputs are frozen in gdsplit.csv.
+* Primary test uses the last time group (day 10457 or later) with at least 600 usable points. Use the original aperture, Gaussian dips, both positive depths exceeding five local errors, no parameter bound, gap error below 0.008. Count missing or failed cases separately. Use the same earlier groups for a secondary check.
+* Predict the TESS gap using (i) the later OGLE gap, or (ii) a straight line through the two OGLE gap estimates at their mean dates. Primary metric is paired absolute error in cycles. Report median errors and number of wins, with an exact sign test for context. As a sensitivity check, repeat among systems whose early and late TESS gaps both qualify, and count whether their motion has the same sign as OGLE. Report alternate aperture and shape results without changing the primary selection.
+* All quoted evidence is conditional on this OGLE ranking and local fit success. Measurements sharing sectors may be correlated. No physical discovery criterion follows from this experiment.
