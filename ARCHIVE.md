@@ -38,6 +38,12 @@ If all the delay arose from orbital light travel time, the eccentric solution wo
 
 **A test observers can make.** The four circular and eccentric models with linear or quadratic baselines predict an increase of **15.14–15.22 km/s** in the binary’s centre-of-mass velocity from July 2027 to July 2030. Measure several phases of the 0.465-day inner orbit in each season, then compare the fitted systemic velocities on the same instrumental scale. This prediction comes from differentiating the fitted light-time term. It is not a spectroscopic detection. The narrow range describes agreement among models. The wider central 95% ranges in the two-year residual block tests collectively extend from 12.1 to 17.7 km/s, conditional on those models. [Annual predictions](research/extend/velocities.csv) · [Stress tests](research/extend/rvstress.csv)
 
+**Do the two eclipses agree without imposing the same period of modulation?** We split the observations at orbital quadrature and searched each half separately over 2.2–25 years. In 14 OGLE-IV seasons the measured shifts correlate at 0.985. The standard deviation of their average is 11.04 minutes. The standard deviation of half their difference is 0.96 minutes. Allowing separate reference levels in each survey, the 16 fits give 5.78–5.93 years and predict a velocity rise of 14.3–17.1 km/s. These fits share observing seasons and a catalogue period. A common timing change has more support than an exactly periodic orbit.
+
+![Independent timing estimates on opposite sides of the orbit](research/extend/agreement.svg)
+
+Each dot compares two disjoint sets of observations in one season. We subtract the mean separately for each survey and each half. The line marks identical timing shifts. In BLG-280041 the halves agree closely, even though the orbital interpretation is sensitive to correlated noise. [Paired shifts](research/extend/split_pair.csv) · [Separate searches](research/extend/split_fit.csv)
+
 ### 2 · TrES-2 b challenges a proposed steady decay
 
 ![Timing against an early reference clock](research/extend/timing.svg)

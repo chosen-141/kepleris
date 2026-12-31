@@ -44,5 +44,11 @@ def run():
     assert np.allclose((rv[2030]-rv[2027]).sort_index(),pred.delta)
     assert pred.draws.sum()==4096
     assert (pred.loc['OGLE-BLG-ECL-194940'].delta.between(15.13,15.23)).all()
+    split=read('split_fit').query('tag==194940')
+    assert len(split)==16 and split.dv_kms.between(14.2,17.2).all() and split.period.between(5.78,5.93).all()
+    q=read('halves').query("era=='4I' and name=='OGLE-BLG-ECL-194940'").copy()
+    q['year']=np.floor((q.day-50)/365.25)
+    r=q.pivot(index='year',columns='half',values='delay')
+    assert len(r)==14 and abs(r.corr().iloc[0,1]-.985439)<1.e-5
     print('Verified three date panels, timing fits, Gaia checks, blend controls and target records.')
 if __name__=='__main__':run()

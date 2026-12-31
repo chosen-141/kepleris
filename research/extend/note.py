@@ -41,7 +41,7 @@ def page(n,tag,title,lead):
     line(55)
     text(42,34,'Review copy    /    No discovery priority claimed',8.5,'text',muted)
     text(392,34,'Open the atlas ↗',8.5,'bold',green);c.linkURL(atlas,(389,29,493,46))
-    text(540,34,str(n)+' / 5',9,'bold')
+    text(540,34,str(n)+' / 6',9,'bold')
 def fig(key,caption):
     global y
     c.drawImage(str(W/(key+'.png')),39,y-191,width=534,height=191,preserveAspectRatio=True)
@@ -100,4 +100,13 @@ para('For BLG-194940, only 4 of 8,192 simulated panels with three-year correlate
 h('Scope and credit')
 para('The main screens covered 433,736 OGLE IDs and 436,396 light curves. We also analysed known planet timings and ran 4,096 transit injections. Ritvik Nayak set the research goals. AI performed the analysis and writing. Credit OGLE, MACHO, ESA/Gaia/DPAC, NASA Kepler and TESS, and MAST. The linked methods give full acknowledgements and limitations.',9.9)
 end([('Full research note',repo+'/blob/main/ARCHIVE.md'),('Methods and data',base+'extend/README.md'),('Hajdu et al. I','https://arxiv.org/abs/1903.00674'),('Hajdu et al. II','https://arxiv.org/abs/2110.02391')])
+page(6,'CROSS-CHECK','Do the two eclipses move together?','We split each binary’s observations into two sets on opposite sides of the orbit. In BLG-194940 the two sets independently favour a timing cycle close to six years.')
+fig('agreement','Each point compares the shifts in a single observing season. We removed the mean separately for each half and each survey. The diagonal marks equality. Both axes use minutes.')
+h('A shared change in timing')
+para('For BLG-194940 the 14 OGLE-IV pairs have a correlation of 0.985. The standard deviation of the average shift is 11.04 minutes. Half the difference varies by only 0.96 minutes. This favours a common timing shift over a process that simply moves the two eclipses in opposite directions. The earliest four pairs agree less well.')
+h('Stress test of the velocity forecast')
+para('We searched each side separately over 2.2–25 years, with a distinct timing zero for each survey. Including or excluding the oldest observations, varying the baseline and fitting circular or eccentric orbits gives periods between 5.78 and 5.93 years. The corresponding 2027–2030 velocity rises range from <b>14.3 to 17.1 km/s</b>. These are alternative fits to shared data.')
+h('What remains unresolved')
+para('The two halves of BLG-280041 also move together. A real change in a binary’s internal period can shift both eclipses even without a distant companion. Correlation alone cannot distinguish that process from light travel time. An independent velocity measurement can.',10.2)
+end([('Paired timing shifts',base+'extend/split_pair.csv'),('Separate fits',base+'extend/split_fit.csv'),('Observation plan',base+'extend/velocities.csv')])
 c.save()

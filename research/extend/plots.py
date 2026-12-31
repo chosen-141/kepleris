@@ -97,3 +97,20 @@ def gaia():
         ax.set_xlabel('Predicted loss (%)');ax.set_ylabel('Observed loss (%)')
     save('gaia')
 if __name__=='__main__':gaia()
+def pairs():
+    a=pd.read_csv('halves.csv')
+    for ax,tag,period in zip(panels(),['194940','280041'],[.4654535,.3709233]):
+        d=a[a.name.str.endswith(tag)&a.era.isin(['3I','4I'])].copy()
+        d['year']=np.floor((d.day-50)/365.25)
+        g=d.pivot(index=['era','year'],columns='half',values='delay').dropna()
+        g=(g-g.groupby(level=0).transform('mean'))*period*1440
+        ax.plot([-26,32],[-26,32],lw=1,color=navy)
+        for k,col,name in [('3I',blue,'OGLE III'),('4I',green,'OGLE IV')]:
+            q=g.loc[k]
+            ax.scatter(q[0],q[1],color=col,s=30,label=name,alpha=.9)
+        ax.set_title('OGLE-BLG-ECL-'+tag)
+        ax.set_xlim(-26,32);ax.set_ylim(-26,32)
+        ax.set_xlabel('First half shift (min)');ax.set_ylabel('Second half shift (min)')
+        ax.legend(loc='upper left',fontsize=9)
+    save('agreement')
+if __name__=='__main__':pairs()

@@ -12,7 +12,7 @@ verify) tasks verify; (cd ../sourcecheck && python verify.py); (cd ../history &&
 screen) python driftsearch.py gd 4; python driftsearch.py gd 3; python driftsearch.py blg 3
     tasks follow; python curvature.py gd4; python curvature.py blg3;;
 forecast) tasks future; python predict.py early; tasks broad cadence summary transfer second_date;;
-timing) tasks seasons coherence orbits velocities rvstress nullwaves ensemble;;
+timing) tasks seasons coherence split_fit orbits velocities rvstress nullwaves ensemble;;
 fourier) bash residual.sh; tasks flag neighbours pairs counts origin locate;;
 archives) tasks gaia external rotation stress gaia_bulge;;
 papers) tasks references prior literature prior_tables;;
