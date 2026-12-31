@@ -1,0 +1,6 @@
+file,url,sha256
+ps319,https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+%2A+from+ps+where+pl_name+like+%27KOI-319%25%27&format=csv,9f12f967dbfcac7792bca193aeae46619621ab049615393ed37bf8ee107cd70d
+arxiv319,https://export.arxiv.org/api/query?search_query=all%3A%22KOI-319%22+OR+all%3A%22Kepler-2004%22&max_results=20,90ff1246edaf0808fafb38da1429cd932f5ef2e9c2958f61a8dee184b40062ab
+nsource,https://arxiv.org/src/1405.2060,2dd79cdb100be1cdcdf8fe53e89b24d65584054f21187e480ecbfbfebbcd33b6
+arxiv13,https://export.arxiv.org/api/query?search_query=%28all%3A%22Kepler-13%22+OR+all%3A%22KOI-13%22%29+AND+%28all%3A%22precession%22+OR+all%3A%22TESS%22%29&max_results=20,45020714259bbfb3ade826ad23a9f52a3d32fa1a91553293172d7681ac7b45d3
+arxivTDV,https://export.arxiv.org/api/query?search_query=all%3A%22Kepler%22+AND+all%3A%22transit+duration+variations%22&max_results=35,bb4661de45c0a3d722d79a3c1ce572ac30bf3d141b80f514a67cd119b62eab11
