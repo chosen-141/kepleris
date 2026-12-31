@@ -43,7 +43,7 @@ def check(f,v,u,a):
                 except ValueError:continue
     print(f,v,u,'split trial',len(r),len(rows),flush=True)
     return fits
-def test(f):
+def screen_field(f):
     b=[];c=[];x=ii(f,3)
     if f=='gd':
         y=ii(f,4)
@@ -67,4 +67,4 @@ def test(f):
     print('keepers',len(r),flush=True)
     r=r.join(cat(f)).join(extra(f,set(r.index)));r.to_csv(f+'split.csv',float_format='%.8g')
     print(r[['P','left','right','D','D3','score','pa','pb','qa','qb','remark']].head(12).round(4).to_string(),flush=True)
-if __name__=='__main__':test(sys.argv[1])
+if __name__=='__main__':screen_field(sys.argv[1])
