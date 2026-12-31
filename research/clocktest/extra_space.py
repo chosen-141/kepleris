@@ -1,4 +1,4 @@
-"""Evenly sample up to 12 TESS sectors for each of three leads before extracting."""
+"""Retrieve every available sector outside the original sample."""
 from common import catalog
 import os
 from pathlib import Path
@@ -19,5 +19,5 @@ if __name__=='__main__':
     def attempt(job):
         try:get(job)
         except Exception as exc:print(str(exc)[:80],flush=True)
-    with ThreadPoolExecutor(2)as pool:list(pool.map(attempt,[a[i]for i in range(100)for a in jobs if i<len(a) and url(*a[i])[0] not in seen]))
+    with ThreadPoolExecutor(2)as pool:list(pool.map(attempt,[a[i]for i in range(max(map(len,jobs),default=0))for a in jobs if i<len(a) and url(*a[i])[0] not in seen]))
     if (D/'used.tsv').exists():pd.read_csv(D/'used.tsv',sep='\t',names=['file','url','size','hash']).to_csv('southern.csv',index=False)

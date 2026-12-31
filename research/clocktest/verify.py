@@ -50,6 +50,18 @@ def verify():
     t=read('velocity');t=t[t.name.str.endswith('20642')]
     diff=t['2030']-t['2027']
     assert len(t)==12 and 38.8<diff.min()<39 and 40.5<diff.max()<40.9
+    a=read('early_test')
+    assert len(a)==30
+    j=a[a.name.str.endswith('20642')]
+    assert (j.cycle < j[['line','quad']].min(axis=1)).all()
+    assert abs(j[j.order==8].cycle.iloc[0]-138.48)<.01
+    v=read('wild')
+    assert v.draws.sum()==98304
+    assert (v[v.name.str.endswith('20642')].vlo>36).all()
+    a=read('centers')
+    assert len(a)==267 and (np.hypot(a.east,a.north)>10).sum()==1
+    a=read('windows')
+    assert len(a)==48 and a.elevation_deg.min()>32 and a.moon_sep_deg.min()>45
     a=read('fields')
     assert len(a)==a.name.nunique()==45 and a.name.tolist()==[q['name']for q in json.loads(Path('fields.json').read_text())]
     assert all(Path(f).exists() for f in [*a.figure,*a.evidence])

@@ -1,4 +1,4 @@
-"""Evenly sample up to 12 TESS sectors for each of three leads before extracting."""
+"""Retrieve the original evenly spaced sample, even if the archive has grown."""
 from common import catalog
 import os
 from pathlib import Path
@@ -8,14 +8,14 @@ os.environ['V']=os.environ['A']=str(D)
 from diskspace import url,fetch,get,ThreadPoolExecutor,json,pd,np
 names=['OGLE-LMC-ECL-20642','OGLE-LMC-ECL-05057','OGLE-SMC-ECL-02828']
 if __name__=='__main__':
-    jobs=[]
+    jobs=[]; initial=set(pd.read_csv('initial_south.csv').file)
     for r in catalog().loc[names,['ra','dec']].itertuples():
         k=url(r)
         if not fetch(k):continue
         seq=sorted({int(z['sector'])for z in json.loads((D/k[0]).read_text())['results']},reverse=True)
         print(r.Index,len(seq),seq,flush=True)
         if not seq:continue
-        jobs.append([(r,seq[i])for i in np.round(np.linspace(0,len(seq)-1,min(12,len(seq)))).astype(int)])
+        jobs.append([(r,i) for i in seq if url(r,i)[0] in initial])
     def attempt(job):
         try:get(job)
         except Exception as exc:print(str(exc)[:80],flush=True)

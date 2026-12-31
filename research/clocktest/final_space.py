@@ -6,6 +6,9 @@ def run(output='cloud_tess.csv'):
     rows=[]
     for n in targets():
         files=sorted((X/'southern').glob('G'+n[-5:]+'-s*.npz'))
+        if output=='cloud_tess.csv':
+            keep=set(pd.read_csv('initial_south.csv').file)
+            files=[f for f in files if f.with_suffix('.fits').name in keep]
         if not files:continue
         t,m,e,w=get(n)
         r=catalog().loc[n]
