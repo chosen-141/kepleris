@@ -1,0 +1,12 @@
+key,url,status,bytes,sha256,hits194940,hits280041
+arxiv0,https://export.arxiv.org/api/query?search_query=all%3A%22OGLE-BLG-ECL-200302%22&max_results=50&sortBy=submittedDate&sortOrder=descending,200,728,270d595efec36b0655f19d591682e679e57878a0e5f307e7747f0f1ce7cdf3f0,0,0
+work0,https://api.crossref.org/works?query.bibliographic=%22OGLE-BLG-ECL-200302%22&rows=20&select=DOI%2Ctitle%2Cpublished,200,3237,7d321c42438aec02d32fd229cf24d034942202af05ec9211668ddd5483e59473,0,0
+simbad0,https://simbad.cds.unistra.fr/simbad/sim-id?Ident=OGLE-BLG-ECL-200302&output.format=ASCII,404,0,,0,0
+arxiv1,https://export.arxiv.org/api/query?search_query=all%3A%22OGLE-BLG-ECL-280041%22&max_results=50&sortBy=submittedDate&sortOrder=descending,200,728,b706d17f3ab0f8cb426846fdbcaf91c336dcb2a4ec0992793a941e69ff16e322,0,2
+work1,https://api.crossref.org/works?query.bibliographic=%22OGLE-BLG-ECL-280041%22&rows=20&select=DOI%2Ctitle%2Cpublished,200,3237,ad57e9780c2bbf02819670299abe2efe371e3ad5460757319f0515f1877635fb,0,0
+simbad1,https://simbad.cds.unistra.fr/simbad/sim-id?Ident=OGLE-BLG-ECL-280041&output.format=ASCII,404,0,,0,0
+arxiv2,https://export.arxiv.org/api/query?search_query=all%3A%22OGLE-BLG-ECL-194940%22&max_results=50&sortBy=submittedDate&sortOrder=descending,200,728,8281566f5823fe08a077fc08cda267f3026c48e0222836fa42c7e8920d99acb6,2,0
+work2,https://api.crossref.org/works?query.bibliographic=%22OGLE-BLG-ECL-194940%22&rows=20&select=DOI%2Ctitle%2Cpublished,200,3237,664d9b12c093cdd0795d3573d707d10c54ea9e5ffa8725bfd979340516c068f2,0,0
+simbad2,https://simbad.cds.unistra.fr/simbad/sim-id?Ident=OGLE-BLG-ECL-194940&output.format=ASCII,404,0,,0,0
+arxiv3,https://export.arxiv.org/api/query?search_query=all%3A%22OGLE%22+AND+all%3A%22eclipse+timing%22&max_results=50&sortBy=submittedDate&sortOrder=descending,200,34645,bb6c80b1aeb33134c5cfd9d9bf046300f39500c9f41d73dfdec417f6617e497e,0,0
+arxiv4,https://export.arxiv.org/api/query?search_query=all%3A%22OGLE%22+AND+all%3A%22light+travel+time%22&max_results=50&sortBy=submittedDate&sortOrder=descending,200,34819,231ba6adebf83c5c4b95be53fbdf1e656bc17cee8c78b8f9f39a2f0e2b21a2e6,0,0

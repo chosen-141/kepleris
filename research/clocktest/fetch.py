@@ -23,7 +23,7 @@ def get(job):
         return [n,b,src,200,len(body),len(a),hashlib.sha256(body).hexdigest()]
     except Exception as ex:return [n,b,src,type(ex).__name__,0,0,'']
 def download(names,tag,b='I'):
-    rows=[];p=Path(tag+'.csv')
+    rows=[];p=(X if tag=='inputs' else Path('.'))/(tag+'.csv')
     with ThreadPoolExecutor(3)as pool:
         for k in range(0,len(names),12):
             rows+=list(pool.map(get,[(n,b)for n in names[k:k+12]]))
