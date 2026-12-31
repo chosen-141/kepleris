@@ -1,5 +1,7 @@
 # A 17-hour change in OGLE-LMC-ECL-14013
 
+> **Literature update.** [Zasche et al. (2020)](https://arxiv.org/abs/2008.08362) reported apsidal motion in OGLE-LMC-ECL-14013 and estimated a 40.1 ± 11.1 year cycle. The 17-hour change below remeasures a known effect. [Our comparison of 342 published solutions](../priority/README.md) finds prior work on 23 of the 68 systems and tests three candidate period revisions.
+
 **Status** · Measured timing anomaly in a known binary. A rotating eccentric orbit predicts observations beyond the fit. A unique physical solution and priority remain unestablished.
 
 The centre of the first dip remains within about 0.016 cycles of the catalogue phase in seven accepted windows. The second moves from phase 0.6324 to 0.3425. Thus the separation shrinks from 0.64771 to 0.33287 of a 2.2730841-day orbit between mean HJD 2452580 and 2458410. The change is **17.18 hours over 15.96 years**. The endpoint error scales are 0.00324 and 0.00222 cycles. These are clustered local fit sensitivities. Using them alone in quadrature would give about 0.21 hours of uncertainty. They omit shape, timing-model and selection errors.

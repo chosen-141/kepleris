@@ -1,5 +1,7 @@
 # Drafts for review by the project owner
 
+> **Literature update.** [Zasche et al. (2020)](https://arxiv.org/abs/2008.08362) reported apsidal motion in OGLE-LMC-ECL-14013 and estimated a 40.1 ± 11.1 year cycle. The 17-hour change below remeasures a known effect. [Our comparison of 342 published solutions](../priority/README.md) finds prior work on 23 of the 68 systems and tests three candidate period revisions.
+
 Neither draft has been sent. Both describe AI-generated work on public data. Check programme scope and prior literature before sharing.
 
 ## For an eclipsing-binary specialist

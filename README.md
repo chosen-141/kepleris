@@ -1,5 +1,7 @@
 # KEPLERIS
 
+> **Literature update.** [Zasche et al. (2020)](https://arxiv.org/abs/2008.08362) reported apsidal motion in OGLE-LMC-ECL-14013 and estimated a 40.1 ± 11.1 year cycle. The 17-hour change below remeasures a known effect. [Our comparison of 342 published solutions](research/priority/README.md) finds prior work on 23 of the 68 systems and tests three candidate period revisions.
+
 [Explore the interactive atlas](https://chosen-141.github.io/kepleris/) · [Read the findings](ACCELERATIONS.md) · [Open the continuation notebook](https://colab.research.google.com/github/chosen-141/kepleris/blob/main/notebooks/continue.ipynb)
 
 ## Latest results

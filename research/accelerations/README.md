@@ -1,5 +1,7 @@
 # Testing three fast photometric clocks
 
+> **Literature update.** [Zasche et al. (2020)](https://arxiv.org/abs/2008.08362) reported apsidal motion in OGLE-LMC-ECL-14013 and estimated a 40.1 ± 11.1 year cycle. The 17-hour change below remeasures a known effect. [Our comparison of 342 published solutions](../priority/README.md) finds prior work on 23 of the 68 systems and tests three candidate period revisions.
+
 See [the research report](../../ACCELERATIONS.md). This directory is an extension of [the survey](../magellanic/README.md). All source observations are public. No raw survey data are redistributed.
 
 Start by completing the previous survey download through `python sources.py` in its directory. Set OG to that absolute cache directory. No need to repeat its discovery sweep. Use the Python dependencies from that study, Astropy and the pdftotext command from Poppler. Then run the following commands here.

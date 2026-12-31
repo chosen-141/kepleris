@@ -1,5 +1,7 @@
 # A 17-hour shift between eclipses in the Large Magellanic Cloud
 
+> **Literature update.** [Zasche et al. (2020)](https://arxiv.org/abs/2008.08362) reported apsidal motion in OGLE-LMC-ECL-14013 and estimated a 40.1 ± 11.1 year cycle. The 17-hour change below remeasures a known effect. [Our comparison of 342 published solutions](research/priority/README.md) finds prior work on 23 of the 68 systems and tests three candidate period revisions.
+
 **KEPLERIS · research note and verification register**  
 [Explore the 17-hour shift](https://chosen-141.github.io/kepleris/#rapid) · [68 other systems](https://chosen-141.github.io/kepleris/#cycles) · [Measurement index](research/accelerations/evidence.csv) · [Follow-up list](research/accelerations/priorities.csv) · [Run the analysis](research/accelerations/README.md) · [Independent lab](notebooks/check_clocks.ipynb)
 
