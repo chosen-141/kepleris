@@ -36,12 +36,12 @@ def measure(r):
             group=np.unique(np.floor(t/size),return_inverse=True)[1]
             influence=np.bincount(group,(unit@B[inds])*res)
             se=np.linalg.norm(influence)
-            yield [r.name,label,len(t),size,g,2/g,amp,signed,se,signed/amp,signed/se,phase,len(influence)]
+            yield [r.name,label,len(t),size,g,2/g,amp,signed,se,signed/amp,signed/se,phase,len(influence),*unit]
 if __name__=='__main__':
     c=pd.read_csv('second.csv')
     c=c[c.name.str.endswith(('001749','000259'))]
     assert set(c.name.str[-6:])=={'001749','000259'}
     rows=[v for r in c.itertuples()for v in measure(r)]
-    df=pd.DataFrame(rows,columns='name obs n block freq double_period amplitude projected err ratio score phase_offset groups'.split())
+    df=pd.DataFrame(rows,columns='name obs n block freq double_period amplitude projected err ratio score phase_offset groups unit_cos unit_sin'.split())
     df.to_csv('octave.csv',index=False,float_format='%.10g')
     print(df[df.block==2][['name','obs','double_period','ratio','score','phase_offset']].round(6).to_string(index=False))

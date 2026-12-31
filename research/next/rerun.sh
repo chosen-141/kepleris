@@ -22,7 +22,7 @@ case "${1:-verify}" in
       tasks acquire check reduce project timing locate smc smctest map_smc direct joint disks recovery ;;
   crossmatch) tasks db gsearch papers; python papers.py 2202.05790 2309.14200 2510.27470 2110.02391 1903.00674 1910.07108 2608.22935 2608.26931 2203.05098 2306.10849 2407.01160 2506.05631; tasks known ;;
   validation) (export V="$V/validation"; export A="$V"; mkdir -p "$V"; tasks reserve validate reserve_map reserve_gaia)
-      tasks reversal influence octave halfmap companion nearby gaia_period cohort ;;
+      tasks reversal influence octave halfnull halfmap companion nearby gaia_period cohort ;;
   finish) tasks check robustness audit assemble forecast charts cards practice atlas_next ;;
   *) echo 'Choose verify, milkyway, clouds, crossmatch, validation or finish' >&2; exit 2 ;;
 esac

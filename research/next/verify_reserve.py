@@ -50,5 +50,12 @@ def run():
     a=read('octave')
     b=a[a.obs.str.startswith('s')&a.name.str.endswith('001749')]
     assert (b.groupby('block').score.apply(lambda s:sum(s>4))==7).all()
+    d=read('halfnull')
+    assert d[d.scale>0].trials.sum()==49152 and d[d.scale==0].trials.sum()==16384
+    z=d[d.name.str.endswith('001749')]
+    assert list(z[z.scale==1].recovered)==[4094,3818]
+    assert list(z[z.scale==.5].recovered)==[2764,1389]
+    assert z[z.scale==0].ge_observed.sum()==0
+    assert np.all(d.recovered<=d.trials)
     print('81 distinct fields, 630 cutouts, 590 retained. All 16 cohort summaries reproduced.')
 if __name__=='__main__':run()
