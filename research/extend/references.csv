@@ -1,0 +1,13 @@
+key,url,status,bytes,sha256,hits194940,hits280041
+cit0,https://api.crossref.org/works?query.bibliographic=OGLE-BLG-ECL-194940&rows=15&select=DOI%2Ctitle%2Cpublished%2Cvolume%2Cpage,503,0,,0,0
+abs0,https://export.arxiv.org/api/query?search_query=all%3AOGLE-BLG-ECL-194940&max_results=30,503,0,,0,0
+cit1,https://api.crossref.org/works?query.bibliographic=Hajdu+OGLE+eclipsing+binaries+timing+triples&rows=15&select=DOI%2Ctitle%2Cpublished%2Cvolume%2Cpage,503,0,,0,0
+abs1,https://export.arxiv.org/api/query?search_query=all%3AHajdu+AND+all%3AOGLE+AND+all%3Aeclipsing&max_results=30,503,0,,0,0
+cit2,https://api.crossref.org/works?query.bibliographic=OGLE+binary+eclipse+timing+variations+bulge&rows=15&select=DOI%2Ctitle%2Cpublished%2Cvolume%2Cpage,503,0,,0,0
+abs2,https://export.arxiv.org/api/query?search_query=all%3AOGLE+AND+all%3Abinary+AND+all%3Aeclipse&max_results=30,503,0,,0,0
+cit3,https://api.crossref.org/works?query.bibliographic=OGLE-BLG-ECL-280041&rows=15&select=DOI%2Ctitle%2Cpublished%2Cvolume%2Cpage,503,0,,0,0
+abs3,https://export.arxiv.org/api/query?search_query=all%3AOGLE-BLG-ECL-280041&max_results=30,503,0,,0,0
+194940simbad,https://simbad.cds.unistra.fr/simbad/sim-coo?Coord=269.067875+-31.1704167&Radius=4&Radius.unit=arcsec&output.format=ASCII,503,0,,0,0
+194940viz,https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-c=269.067875+-31.1704167&-c.rs=3&-out.max=300&-out.add=_r,503,0,,0,0
+280041simbad,https://simbad.cds.unistra.fr/simbad/sim-coo?Coord=270.9575+-29.693111&Radius=4&Radius.unit=arcsec&output.format=ASCII,503,0,,0,0
+280041viz,https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-c=270.9575+-29.693111&-c.rs=3&-out.max=300&-out.add=_r,503,0,,0,0

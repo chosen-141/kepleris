@@ -1,0 +1,7 @@
+# Transfer of the fixed phase correction
+
+This is a second archival test, specified after inspecting the day 9400 experiment. Freeze it before computing the new errors. The prior whole-series curvature search included these sources. It has already exposed overall trends. The following test is only a check on whether a forecasting rule transfers to a different sample.
+
+Apply the same six-harmonic method to OGLE-III disk and bulge I. Exclude every source in the 6,111 early disk selections and the 75 follow-up bulge targets. Use the earlier eligibility criteria (at least 130 raw measurements, amplitude above .06, period in [0.15,2) days, defined epoch) and split at day 4300. Require an early span of at least 800 days, 85 early usable points, convergence step under .002, signal amplitude over twice residual scatter, early curvature score above 5 and at least 40 later points with the same error cut. Keep both regions even if one is empty.
+
+The primary statistic is the fraction of stars with smaller median absolute error after retaining the fitted end correction b while holding the mean frequency fixed, compared with refitting a constant period. Also show a full parabola and a constant final frequency. Report the pooled and separate results regardless of direction. No tuning on this comparison. Shorter forecast horizons and different noise or observing cadence can change the ranking.
