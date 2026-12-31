@@ -1,0 +1,9 @@
+key,url,status,bytes,sha256,hits194940,hits280041
+doi0,https://doi.org/10.1093/mnras/stz592,403,0,,0,0
+pre0,https://arxiv.org/src/1903.00674,200,14218014,6613790eec5cab254c7730a5f49147eacebc5610580298fffd8304b691b8a548,0,0
+index0,https://cdsarc.cds.unistra.fr/ftp/J/MNRAS/485/2562/ReadMe,404,0,,0,0
+cross0,https://api.crossref.org/works/10.1093/mnras/stz592,200,12463,3475385abc624827556c2c70ba5e72d77946b16c7c035f618df24cf7e1ccaa6b,0,0
+doi1,https://doi.org/10.1093/mnras/stab2931,403,0,,0,0
+pre1,https://arxiv.org/src/2110.02391,200,8821164,59ea1c8d4443e38f19794c9d9f3a58e90b7676c51c1a3b11395a1c9c73d66622,0,0
+index1,https://cdsarc.cds.unistra.fr/ftp/J/MNRAS/509/246/ReadMe,404,0,,0,0
+cross1,https://api.crossref.org/works/10.1093/mnras/stab2931,200,12123,e2234ee4c7845741d39cac59c55169ceb1b2b0e04846248dc022f169188cf9e5,0,0
