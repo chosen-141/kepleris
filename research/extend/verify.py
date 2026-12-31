@@ -50,5 +50,10 @@ def run():
     q['year']=np.floor((q.day-50)/365.25)
     r=q.pivot(index='year',columns='half',values='delay')
     assert len(r)==14 and abs(r.corr().iloc[0,1]-.985439)<1.e-5
+    from depth import audit
+    depths=audit().query("mode=='pdc'")
+    assert len(depths)==27 and (depths.Kgt5+depths.Tgt5>0).all()
+    assert sum((depths.Kgt5>0)&(depths.Tgt5>0))==24
+    assert sum((depths.Kgt5>=2)&(depths.Tgt5>=2))==22
     print('Verified three date panels, timing fits, Gaia checks, blend controls and target records.')
 if __name__=='__main__':run()
