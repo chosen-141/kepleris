@@ -13,9 +13,9 @@
 | Distinct targets screened | 34,936 OGLE identifiers, including 23,125 in the Large and 7,305 in the Small Magellanic Cloud, 2,997 in the Galactic disk and 1,509 in the bulge |
 | Light curves processed | 35,841 survey, band or sector series with 110,526,691 input rows. Includes reanalysis and overlapping exposures. See [inventory](research/clocktest/counts.csv). |
 | Space and historical observations | 123 usable TESS target-sectors with 678,002 retained cadences, 15 Gaia sources with three bands, nine MACHO targets with two colours, and OGLE generations II through IV |
-| Artificial timing recovery | 30,850 of 32,000 shifts recovered within 300 seconds. Separate noise experiments used 2 million simulated series and 98,304 bootstrap refits. |
+| Artificial timing recovery | 30,850 of 32,000 shifts recovered within 300 seconds. Separate noise experiments used 2 million simulated series and 131,072 bootstrap refits. |
 | Planet search status | This extension tested binaries. Zero new planet recoveries or planetary candidates. The [earlier positive controls](research/extend/depth.csv) gave 27 known planet recoveries in at least one mission, 24 in both, at the supplied ephemerides and five local errors. |
-| Follow-up | Three priority timing cycles and three apparent period reversals in six known binaries. One apparent table inconsistency concerns one of those six. |
+| Follow-up | Three priority timing cycles, one additional short-baseline test and three apparent period reversals in seven known binaries. One apparent table inconsistency concerns one of those seven. |
 | Discovery status | **Zero independently confirmed new discoveries.** The data support repeatable timing patterns. Companion identities, physical causes and precedence remain open. |
 
 The counts overlap earlier KEPLERIS studies. Each catalogue ID can represent blended light from several stars. The unit of scientific evidence here is a repeatable measurement or a testable forecast. No organization has been contacted. The analysis used public archives and existing compute with no additional paid service.
@@ -25,6 +25,8 @@ The counts overlap earlier KEPLERIS studies. Each catalogue ID can represent ble
 ### 1 · The oldest light curves recover the slow clock in LMC-20642
 
 At RA 84.233583°, Dec −69.552389°, the OGLE source lies 0.154 arcsec from Gaia DR3 4657654817218732672. Its OGLE-III identification connects it to MACHO 81.9126.80. The measurements extend from 1992 to 2025. Fitting 37 OGLE I time bins yields a 2,101.4-day period and a 1,965-second timing semiamplitude. The two orbital halves correlate with the full timing model at 0.984 and 0.983. The halves share the fitted reference.
+
+A [separate frequency search on each half](research/clocktest/halves.csv) finds 2,101 and 2,094 days. Applying the first half’s cycle to the other half gives a median absolute timing error of 200 seconds, compared with 1,280 seconds for steady timing and 2,831 seconds if the shift is reversed. The reverse transfer gives 213, 1,544 and 2,850 seconds. This disfavours a simple explanation in which the two eclipses shift in opposite directions as the orbit rotates. Common timing trends can have other causes.
 
 ![Timing from the older MACHO data against the OGLE prediction](research/clocktest/decades.svg)
 
@@ -83,6 +85,16 @@ A second position match, SMC-01775 at 0.08 arcsec from MACHO 212.15966.318, also
 Simple Gaussian fits to all 89 TESS modulation maps give median separations of 1.55, 1.74 and 2.24 arcsec for LMC-20642, LMC-05057 and SMC-02828 respectively. One half of sector 66 for LMC-05057 peaks far away, with a fitted offset of 66 arcsec. These fits use roughly 21-arcsec pixels. The summed mean G flux of catalogued neighbours within 5 arcsec is 7.2% of the LMC-20642 source, against a 15.8% span between its 5th and 95th percentiles. This weakens a simple nearby contaminant explanation. Unresolved sources, outer neighbours and TESS bandpass effects remain possible.
 
 [Image positions](research/clocktest/centers.csv) · [Gaia flux comparison](research/clocktest/crowd.csv) · [Gaia metadata](research/clocktest/astrometry.csv)
+
+#### A faster test for a fourth target
+
+**OGLE-SMC-ECL-03437** at RA 14.125333°, Dec −72.048833°, Gaia DR3 4689067276019771392, has a 0.6990317-day inner period. The two eclipse halves separately select the same grid point near 597 days. The full fit gives a 596.25-day cycle with a 16.1-minute timing semiamplitude. The model also improves on both simpler clocks in all three Gaia bands. On the other hand, earlier OGLE III alone predicts the later timing with only a modest gain, and its inferred period varies with the assumed shape.
+
+![Timing data and a shorter spectroscopic test for SMC-03437](research/clocktest/quick.svg)
+
+In an exploratory search for useful observing dates across five systems, eight orbital variants for SMC-03437 predict **+65 to +68 km/s between 15 January and 15 October 2027**. The dates were selected to maximize agreement on a large difference. The central 95% ranges of conditional circular-model resampling collectively span about +60 to +76 km/s. The models share the same photometry and may all be wrong. This is a prediction about the common velocity of the pair. No such velocity was observed. Obtain updated eclipse timings before attempting spectroscopy.
+
+[Monthly predictions](research/clocktest/short_velocity.csv) · [All tested date pairs](research/clocktest/short_pairs.csv) · [Resampling](research/clocktest/quick.csv) · [Example dates in Chile](research/clocktest/quick_windows.csv)
 
 ### 6 · Three apparent periods move against forecasts
 

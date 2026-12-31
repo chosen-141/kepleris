@@ -14,8 +14,8 @@ historical) tasks fetch target panel harmonic ensemble; python timing.py bd; tas
 hong) tasks hong merger older longclock extrapolate later validate stress periods leave arcs forecast comparison direction nearby;;
 satellites) python satellite.py gaia tess; tasks independent; python follow.py gaia tess; tasks forced satellite_phase;;
 clouds) tasks cloud extra_scan cloud_check cloud_fit cloud_sources preprints check_ids vault; python vault.py gaia
-    tasks backwards baseline smc velocity redness early robustness alias_lit fields_lit;;
+    tasks backwards baseline smc velocity redness early robustness halves shorttest quick alias_lit fields_lit;;
 south) tasks space_clouds final_space; tasks extra_space evaluate images crowd;;
-report) tasks inventory results observe figures transfer atlas verify; python brief.py;;
+report) tasks inventory results observe figures transfer quick_plot atlas verify; python brief.py;;
 *) echo 'Use verify, archives, papers, historical, hong, satellites, clouds, south or report';exit 2;;
 esac

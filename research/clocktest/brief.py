@@ -41,7 +41,7 @@ def page(n,tag,title,lead):
     line(55)
     text(42,34,'Review copy    /    No discovery priority claimed',8.5,'text',muted)
     text(392,34,'Open the atlas ↗',8.5,'bold',green);c.linkURL(atlas,(389,29,493,46))
-    text(540,34,str(n)+' / 10',9,'bold')
+    text(540,34,str(n)+' / 11',9,'bold')
 def fig(key,caption):
     global y
     c.drawImage(str(W/(key+'.png')),39,y-191,width=534,height=191,preserveAspectRatio=True)
@@ -147,4 +147,13 @@ para('SMC-02828 also passes this check, with 99 seconds median error versus 583 
 h('Where is the light coming from?')
 para('Fitting a simple image model to TESS gives a typical offset of 1.55 arcseconds for LMC-20642. This is much smaller than one pixel, but the instrument response and close neighbours limit the accuracy. Resolved observations are still needed.',10.1)
 links(('Early fits','early_coeff.csv'),('Later test','early_test.csv'),('Image fits','centers.csv'),('Neighbours','crowd.csv'))
+page(11,'ADDITIONAL TARGET','A nine-month velocity test','OGLE-SMC-ECL-03437 offers a shorter experiment. Its two eclipse halves independently select periods near 597 days. A joint OGLE fit gives a 596-day cycle with a timing semiamplitude of 16 minutes.')
+fig('quick','Left, the two halves of the OGLE light curve move together. Right, each symbol is a conditional model prediction for the change in systemic velocity since 15 January 2027. No spectra were used.')
+h('What an observer could check')
+para('For 15 January to 15 October 2027 eight model variants predict a rise of <b>65 to 68 km/s</b> if the delay is caused by orbital motion. The dates were chosen after looking across five systems. Refitting circular models to resampled residuals gives a wider range, roughly 60 to 76 km/s.')
+h('Why this is a secondary target')
+para('All three Gaia bands favour the cycle. However, OGLE III alone predicts later OGLE IV timing with only a modest improvement. We could not obtain the proposed MACHO comparison. Continuing photometry is important before committing to spectroscopy.')
+h('Practical limits')
+para('The target is Gaia DR3 4689067276019771392 at G about 16.5. Measure both stars across the 0.699-day orbit with consistent calibration. A different common velocity trend would challenge the timing interpretation. The cause and prior literature remain open.',10.2)
+links(('Date pairs','short_pairs.csv'),('Velocity models','short_velocity.csv'),('Window examples','quick_windows.csv'),('Resampling','quick.csv'))
 c.save()

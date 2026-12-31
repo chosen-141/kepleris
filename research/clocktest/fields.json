@@ -713,7 +713,7 @@
     "TESS_sectors":"",
     "source":"OGLE III and IV. Additional series in external.csv, smc_check.csv and all_tess.csv",
     "day_HJD_minus_2450000":"See cloud_shifts.csv and external.csv",
-    "result":"Fitted 596.2 d cycle, 16.1 minute scale. Inspect external controls before any follow-up.",
+    "result":"Fitted 596.2 d cycle, 16.1 minute scale. Exploratory velocity test for January and October 2027. Strong Gaia match, weak prediction from OGLE III alone. See short_pairs.csv.",
     "limits":"Check blends, varying eclipse shape, aliases and alternative timing laws. No novelty established.",
     "followup":"Obtain multiple spectra across the inner orbit at widely separated outer phases.",
     "evidence":"cloud_models.csv",

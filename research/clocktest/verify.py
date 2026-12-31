@@ -64,6 +64,12 @@ def verify():
     assert len(a)==267 and (np.hypot(a.east,a.north)>10).sum()==1
     a=read('windows')
     assert len(a)==48 and a.elevation_deg.min()>32 and a.moon_sep_deg.min()>45
+    a=read('halves')
+    assert len(a)==20 and (a.common<a[['opposite','steady']].min(axis=1)).all()
+    a=read('short_velocity')
+    a=a[a.name.str.endswith('03437')]
+    assert len(a)==8 and (a['2027-10-15']-a['2027-01-15']).between(65,69).all()
+    assert read('quick').draws.sum()==32768 and len(read('quick_windows'))==8
     a=read('fields')
     assert len(a)==a.name.nunique()==45 and a.name.tolist()==[q['name']for q in json.loads(Path('fields.json').read_text())]
     assert all(Path(f).exists() for f in [*a.figure,*a.evidence])
