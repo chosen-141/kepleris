@@ -1,0 +1,13 @@
+url,results,sha256
+https://export.arxiv.org/api/query?search_query=all%3A%22TrES-2%22+AND+%28all%3A%22decay%22+OR+all%3A%22TESS%22%29&max_results=40,1,6fe4db4a1d5cbd14dcad120fd226be6fb418a292f9234257213d6a5ff44fee39
+https://export.arxiv.org/api/query?search_query=all%3A%22Kepler%22+AND+all%3A%22tidal+decay%22+AND+all%3A%22TESS%22&max_results=40,2,c3d05aa2c2bc2c3c71f7d36db7ac3a0ce070704164094e3412c11beb2886ab09
+https://export.arxiv.org/api/query?search_query=all%3A%22HAT-P-7%22+AND+%28all%3A%22decay%22+OR+all%3A%22timing%22%29&max_results=40,12,87f1c97eeb50cd0129ff284a30ef5360ed7cb0b1e06d27b0083deb0c473c06af
+https://export.arxiv.org/api/query?search_query=all%3A%22Kepler-17%22+AND+%28all%3A%22decay%22+OR+all%3A%22timing%22%29&max_results=40,8,bd7885937e04a6fbb8a52e3dfe87c7c4314ad39de8107594e04af51b052a7a60
+https://export.arxiv.org/api/query?search_query=all%3A%22orbital+decay%22+AND+all%3A%22TESS%22+AND+all%3A%22hot+Jupiters%22&max_results=40,36,88a72fb147d91ad23e0f08e7e1a21d4fb5cbd981785a43d07679f0b3da638546
+https://export.arxiv.org/api/query?search_query=all%3A%22HAT-P-7b%22+AND+%28all%3A%22timing%22+OR+all%3A%22acceleration%22%29&max_results=40,14,5c12b2038bb3568d05c916e62dcb029fab0ad6911cb3ad8f2986332be48860b8
+https://export.arxiv.org/api/query?search_query=all%3A%22HAT-P-7%22+AND+all%3A%22light+travel%22&max_results=40,0,b57211f52f0f8c53d6583cff0eb82e0163acda0362add48d8081855698aa768b
+https://export.arxiv.org/api/query?search_query=all%3A%22HAT-P-7%22+AND+all%3A%22TESS%22&max_results=40,2,1c24551659b5ef9257e75421753b7682b6304f52de85c0b2a5321368c1732d04
+https://export.arxiv.org/api/query?search_query=all%3A%22HAT-P-7%22+AND+all%3A%22Romer%22&max_results=40,0,32defc57eeee046ae238679c8a93a230fa88e7ac74670cca709f4a5c0612904b
+https://export.arxiv.org/api/query?search_query=all%3A%22TrES-2b%22+AND+%28all%3A%22decay%22+OR+all%3A%22tidal%22%29&max_results=40,1,c353e8d540b28c936142b9de06318cf060f58a9d7ae5f0fd9f378cb1d39a7190
+https://export.arxiv.org/api/query?search_query=all%3A%22TrES-2%22+AND+all%3A%22timing%22&max_results=40,12,9a3db7870bbc70025129ee24310b59cb18b515b268dc794ee90edaa202c7b3db
+https://export.arxiv.org/api/query?search_query=all%3A%22TrES-2b%22+AND+all%3A%22TESS%22&max_results=40,1,89e058a552006183b203ba9a2fbc38915db38125f805dc6e574e2b44d2eff84f

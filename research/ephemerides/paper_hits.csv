@@ -1,0 +1,90 @@
+query,id,title,date
+0,2209.10752v1,Evidence of Long-Term Period Variations in the Exoplanet Transit Database (ETD),2022-09-22
+1,1810.02826v2,Observations of the Kepler Field with TESS: Predictions for Planet Yield and Observable Features,2018-10-05
+1,2611.07427v1,Prospects for detecting hot-Jupiter tidal decay through transit timing with the mission Earth 2.0,2026-11-05
+2,2202.08279v1,Reassessing the Evidence for Time Variability in the Atmosphere of the Exoplanet HAT-P-7 b,2022-02-16
+2,1704.06271v2,Constraints on the Magnetic Field Strength of HAT-P-7 b and other Hot Giant Exoplanets,2017-04-20
+2,1810.11021v1,Eccentricity is Not Responsible for Odd Harmonics in HAT-P-7 and Kepler-13A,2018-10-25
+2,2505.07927v1,"A third star in the HAT-P-7 system, and a new dynamical pathway to misaligned hot Jupiters",2025-05-12
+2,1103.0010v1,A Search for Additional Planets in Five of the Exoplanetary Systems Studied by the NASA EPOXI Mission,2011-02-28
+2,1503.05446v2,Spin-Orbit Angles of Kepler-13Ab and HAT-P-7b from Gravity-Darkened Transit Light Curves,2015-03-18
+2,1301.0250v1,Successful Asteroseismology for a Better Characterization of the Exoplanet HAT-P-7b,2013-01-02
+2,1508.00899v1,High Order Harmonics in Light Curves of Kepler Planets,2015-08-04
+2,1107.1235v1,Homogeneous studies of transiting extrasolar planets. IV. Thirty systems with space-based light curves,2011-07-06
+2,1301.4503v1,Kepler's Optical Secondary Eclipse of HAT-P-7b and Probable Detection of Planet-Induced Stellar Gravity Darkening,2013-01-18
+2,2606.03456v1,A comprehensive Rossiter-Mclaughlin Modelling Framework in TLCM: Application to HD 2685 $=$ TOI-135 system,2026-06-02
+2,0907.1268v1,Inflating and Deflating Hot Jupiters: Coupled Tidal and Thermal Evolution of Known Transiting Planets,2009-07-07
+3,1210.1676v1,Starspot activity and rotation of the planet-hosting star Kepler-17,2012-10-05
+3,1904.04489v1,Stellar activity and rotation of the planet host Kepler-17 from long-term space-borne photometry,2019-04-09
+3,1608.07322v1,Stellar magnetic cycles in the solar-like stars Kepler-17 and Kepler-63,2016-08-25
+3,2002.01086v1,Temporal Evolution of Spatially-Resolved Individual Star Spots on a Planet-Hosting Solar-type Star: Kepler 17,2020-02-04
+3,2512.01929v3,Nested Sampling for ARIMA Model Selection in Astronomical Time-Series Analysis,2025-12-01
+3,1403.7526v1,Stellar rotation--planetary orbit period commensurability in the HAT-P-11 system,2014-03-28
+3,1807.04886v1,Robust Transiting Exoplanet Radii in the Presence of Starspots from Ingress and Egress Durations,2018-07-13
+3,1408.5201v1,Using Transiting Planets to Model Starspot Evolution,2014-08-22
+4,2310.17225v2,Long-term Orbital Period Variation of Hot Jupiters from Transiting Time Analysis using TESS Survey Data,2023-10-26
+4,2311.06678v1,TESS Giants Transiting Giants V -- Two hot Jupiters orbiting red-giant hosts,2023-11-11
+4,2012.02211v1,Decaying Orbit of the Hot Jupiter WASP-12b: Confirmation with TESS Observations,2020-12-03
+4,2611.07427v1,Prospects for detecting hot-Jupiter tidal decay through transit timing with the mission Earth 2.0,2026-11-05
+4,2608.12790v1,Are Hot Jupiters Tidally Disrupted During Stellar Main Sequence?,2026-08-13
+4,2109.09257v2,Tidal migration of hot Jupiters: introducing the impact of gravity wave dissipation,2021-09-20
+4,2210.16061v1,Measuring the orbit shrinkage rate of hot Jupiters due to tides,2022-10-28
+4,2008.03262v1,Tidal dissipation in evolving low-mass and solar-type stars with predictions for planetary orbital decay,2020-08-07
+4,2111.06551v2,Transit Timing Variation of XO-3b: Evidence for Tidal Evolution of Hot Jupiter with High Eccentricity,2021-11-12
+4,2411.07797v1,A close outer companion to the ultra-hot Jupiter TOI-2109 b?,2024-11-12
+4,1810.02826v2,Observations of the Kepler Field with TESS: Predictions for Planet Yield and Observable Features,2018-10-05
+4,1903.02573v2,WASP-4b Arrived Early for the TESS Mission,2019-03-06
+4,2012.01486v5,Refined Ephemeris for Four Hot Jupiters using Ground-Based and TESS Observations,2020-12-02
+4,2411.04192v2,A Planet Candidate Orbiting near the Hot Jupiter TOI-2818 b Inferred through Transit Timing,2024-11-06
+4,2112.09621v1,Characterizing the WASP-4 system with TESS and radial velocity data: Constraints on the cause of the hot Jupiter's changing orbit and evidence of an outer planet,2021-12-17
+4,2401.03715v3,"Simultaneous multicolour transit photometry of hot Jupiters HAT-P-19b, HAT-P-51b, HAT-P-55b, and HAT-P-65b",2024-01-08
+4,2110.04761v1,Is the orbit of the exoplanet WASP-43b really decaying? TESS and MuSCAT2 observations confirm no detection,2021-10-10
+4,2102.00052v1,Phase curve and variability analysis of WASP-12b using TESS photometry,2021-01-29
+4,2609.26894v1,JWST and HST Confirm Transit Timing Variations for the Ultra-Hot Jupiter TOI-2109 b,2026-09-22
+4,2105.00889v3,The ultra-hot-Jupiter KELT-16 b: Dynamical Evolution and Atmospheric Properties,2021-05-03
+4,2201.04140v1,TESS Giants Transiting Giants II: The hottest Jupiters orbiting evolved stars,2022-01-11
+4,2211.05646v1,"Examining the orbital decay targets KELT-9 b, KELT-16 b and WASP-4 b, and the transit-timing variations of HD 97658 b",2022-11-10
+4,2604.05570v1,Investigation of Transit Timing and an Optical Transmission Spectrum of the Hot Jupiter WASP-11 b,2026-04-07
+4,2510.06589v2,Revisiting the Orbital Dynamics of the Hot Jupiter WASP-12 b with New Transit Times,2025-10-08
+4,2509.21551v1,"A Combined TESS and Ground-based Study of Transit Timing Variations in HAT-P-16, TOI-1516 and TOI-2046 Systems",2025-09-25
+4,2004.06781v1,Planet-star interactions with precise transit timing. II. The radial-velocity tides and a tighter constraint on the orbital decay rate in the WASP-18 system,2020-04-14
+4,2512.13937v1,Doomed Worlds II: Reassessing Suggestions of Orbital Decay for TrES-5 b,2025-12-15
+4,2409.12069v1,Probing the Possible Causes of the Transit Timing Variation for TrES-2b in TESS Era,2024-09-18
+4,2604.05907v1,The Transit Timing and Transmission Spectrum of Hot Jupiter WASP-43 b from a decade of Multi-band Transit Follow-up Observations,2026-04-07
+4,2209.04080v1,Revisiting the Transit Timing Variations in the TrES-3 and Qatar-1 systems with TESS data,2022-09-09
+4,2311.07098v1,The apparent tidal decay of WASP-4 b can be explained by the Rømer effect,2023-11-13
+4,2508.18355v1,In Search of Decay: An Analysis of Transit Times of Hot Jupiters in Main Sequence and Post-Main Sequence Systems,2025-08-25
+4,1907.08269v2,Transit timing variations in the WASP-4 planetary system,2019-07-18
+4,2611.13505v1,A Possible Non-Transiting Companion in the TOI-2109 System Supported by Transit Timing Variations,2026-11-10
+4,2402.10486v2,The tidal deformation and atmosphere of WASP-12b from its phase curve,2024-02-16
+4,2111.11531v1,Analysis of the Most Precise Light Curves of HAT-P-36 Detrended From Spot Signals,2021-11-22
+5,1307.6959v1,Investigation of systematic effects in Kepler data: Seasonal variations in the light curve of HAT-P-7b,2013-07-26
+5,2001.03668v1,Understanding the atmospheric properties and chemical composition of the ultra-hot Jupiter HAT-P-7b II. Mapping the effects of gas kinetics,2020-01-10
+5,1301.4503v1,Kepler's Optical Secondary Eclipse of HAT-P-7b and Probable Detection of Planet-Induced Stellar Gravity Darkening,2013-01-18
+5,1207.7229v3,Multiple planets or exomoons in Kepler hot Jupiter systems with transit timing variations?,2012-07-31
+5,1301.0250v1,Successful Asteroseismology for a Better Characterization of the Exoplanet HAT-P-7b,2013-01-02
+5,2505.07927v1,"A third star in the HAT-P-7 system, and a new dynamical pathway to misaligned hot Jupiters",2025-05-12
+5,1810.11021v1,Eccentricity is Not Responsible for Odd Harmonics in HAT-P-7 and Kepler-13A,2018-10-25
+5,1503.05446v2,Spin-Orbit Angles of Kepler-13Ab and HAT-P-7b from Gravity-Darkened Transit Light Curves,2015-03-18
+5,1602.04362v1,Inferring asymmetric limb cloudiness on exoplanets from transit light curves,2016-02-13
+5,1407.2245v2,Changing Phases of Alien Worlds: Probing Atmospheres of Kepler Planets with High-Precision Photometry,2014-07-08
+5,0803.0746v1,HAT-P-7b: An Extremely Hot Massive Planet Transiting a Bright Star in the Kepler Field,2008-03-05
+5,1103.0010v1,A Search for Additional Planets in Five of the Exoplanetary Systems Studied by the NASA EPOXI Mission,2011-02-28
+5,1011.3455v1,Prospects for Detection of Exoplanet Magnetic Fields Through Bow-Shock Observations During Transits,2010-11-15
+5,1611.05925v1,Odd Harmonics in Exoplanet Photometry: Weather or Artifact?,2016-11-17
+7,2106.02610v1,Visible-light Phase Curves from the Second Year of the TESS Primary Mission,2021-06-04
+7,2606.03456v1,A comprehensive Rossiter-Mclaughlin Modelling Framework in TLCM: Application to HD 2685 $=$ TOI-135 system,2026-06-02
+9,2409.12069v1,Probing the Possible Causes of the Transit Timing Variation for TrES-2b in TESS Era,2024-09-18
+10,0909.1564v2,Transit timing analysis of the exoplanets TrES-1 and TrES-2,2009-09-08
+10,1408.7022v1,Transit timing of TrES-2: a combined analysis of ground- and space-based photometry,2014-08-29
+10,0905.1842v1,Planetary transit observations at the University Observatory Jena: TrES-2,2009-05-12
+10,0905.4030v1,Detection of orbital parameter changes in the TrES-2 exoplanet ?,2009-05-25
+10,0704.2907v1,The Transit Light Curve Project. VI. Three Transits of the Exoplanet TrES-2,2007-04-23
+10,0909.3073v2,Detection of Planetary Emission from the Exoplanet TrES-2 using Spitzer /IRAC,2009-09-16
+10,1205.0969v1,A consistent analysis of three years of ground- and space-based photometry of TrES-2,2012-05-04
+10,1011.2229v1,"System parameters, transit times and secondary eclipse constraints of the exoplanet systems HAT-P-4, TrES-2, TrES-3 and WASP-3 from the NASA EPOXI Mission of Opportunity",2010-11-09
+10,1103.0010v1,A Search for Additional Planets in Five of the Exoplanetary Systems Studied by the NASA EPOXI Mission,2011-02-28
+10,1001.0142v1,Initial Characteristics of Kepler Short Cadence Data,2009-12-31
+10,1107.1235v1,Homogeneous studies of transiting extrasolar planets. IV. Thirty systems with space-based light curves,2011-07-06
+10,2004.07971v2,Exoplanet System Kepler-2 with comparisons to Kepler-1 and 13,2020-04-16
+11,2409.12069v1,Probing the Possible Causes of the Transit Timing Variation for TrES-2b in TESS Era,2024-09-18
