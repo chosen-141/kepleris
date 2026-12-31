@@ -1,7 +1,7 @@
 """Transfer circular, linear and quadratic OGLE clocks to TESS without phase adjustment."""
 from backwards import *
 from independent import measure as phase_fit
-def run():
+def run(output='cloud_tess.csv'):
     a=pd.read_csv('cloud_models.csv')
     rows=[]
     for n in targets():
@@ -35,7 +35,7 @@ def run():
                 q,_=phase_fit(t,Y[:,j],func,2.)
                 rows.append([n,int(f.stem.split('-s')[1]),j,len(t),t.mean(),peak,*[x[j]for x in scores],var.mean(),q[6],q[7],q[8],q[9]])
     a=pd.DataFrame(rows,columns='name sector aperture n day peak line quad cycle predicted offset se depth error'.split())
-    a.to_csv('cloud_tess.csv',index=False,float_format='%.9g')
+    a.to_csv(output,index=False,float_format='%.9g')
     for (n,j),g in a.groupby(['name','aperture']):
         print(n,j,len(g),sum(g.cycle>g.line),sum(g.cycle>g.quad),round(g.cycle.median(),3),sum(g.peak<22),round(abs(g.offset).median(),4))
 if __name__=='__main__':run()

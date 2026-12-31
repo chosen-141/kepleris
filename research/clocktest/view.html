@@ -1,0 +1,73 @@
+<!-- prediction begin -->
+<style>
+#prediction{padding:48px 0 36px;border-bottom:1px solid var(--line)}
+#prediction h1{margin:16px 0;font-size:clamp(36px,5vw,66px);line-height:1.03;letter-spacing:-.045em}
+#prediction .intro{font-size:1.06rem;color:#c6d4e3;max-width:76ch}
+#prediction .split{display:grid;grid-template-columns:minmax(204px,25%) minmax(0,1fr);gap:5%;align-items:center;margin:32px 0 10px}
+#prediction label,#prediction .hint{color:#b6c6d8;font-size:.9rem}
+#prediction select{color:#f3f7ff;background:#101d2b;padding:10px 8px;border:1px solid #425673;width:100%;border-radius:5px;margin:7px 0 18px}
+#prediction output{font:500 39px Georgia,serif;display:block;color:#8eebd1;margin:4px 0 8px}
+#prediction svg{width:100%;display:block}
+#prediction .bar{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;color:#bacadc;font-size:.88rem}
+#prediction .season{font-size:.94rem;min-height:3em;font-variant-numeric:tabular-nums;color:#dce8f7}
+#prediction .links{display:flex;gap:10px 22px;flex-wrap:wrap;margin-top:20px;font-size:.92rem}
+#prediction .links a{color:#92e5d3;text-decoration:underline;text-underline-offset:4px}
+#prediction circle{cursor:pointer;outline:none}
+#prediction circle:hover,#prediction circle:focus{stroke:white;stroke-width:3}
+@media(max-width:760px){#prediction .split{display:block;margin:18px 0}#prediction{padding:28px 0}#prediction output{font-size:34px}#prediction .bar{gap:4px;margin-top:14px}}
+</style>
+<section id="prediction" class="wrap">
+<div class="overline">ECLIPSE TIMING &nbsp; / &nbsp; 32 BINARY SYSTEMS</div>
+<h1>When the eclipses fell behind</h1>
+<p class="intro">In 28 of 32 binaries selected for rapidly shortening periods, the typical later eclipse arrived after the published prediction. Explore how far the timings drifted and compare the measured periods with the forecasts.</p>
+<div class="split"><div>
+<label for="clockChoice">OGLE binary</label><select id="clockChoice"></select>
+<div class="hint">Measured period change</div>
+<output id="clockNumber" for="clockChoice"></output>
+<div id="clockExpected" class="hint"></div>
+<p class="hint">Two stretches of OGLE data, from 2016–2020 and 2022–2025. A positive change means a longer apparent period.</p>
+</div><div>
+<div class="bar"><span>Minutes relative to the 2024 model</span><span><span style="color:#80deca">● OGLE</span> &nbsp; <span style="color:#ffbe8a">● TESS</span> &nbsp; ▧ Later dates</span></div>
+<svg role="group" id="clockTrace" aria-label="Timing residuals by date. Focus a point to read it."></svg>
+<div class="season" id="clockHint" aria-live="polite"></div></div></div>
+<p class="hint">The zero line follows the historical clock. Timing shifts may reflect orbital motion, a changing stellar surface or nearby stars. TESS measurements use the nearest half-cycle to a later OGLE estimate. Their errors omit blending and uncertainty in the cycle count. No merger has been established.</p>
+<div class="links"><a href="https://github.com/chosen-141/kepleris/blob/main/PREDICTIONS.md">Read the findings</a><a href="https://github.com/chosen-141/kepleris/tree/main/research/clocktest">Data and methods</a><a href="https://github.com/chosen-141/kepleris/blob/main/research/clocktest/LAB.md">Student lab</a><a href="#archive">Explore recurring shifts ↓</a></div>
+</section>
+<script>
+(()=>{
+const all=@@records@@;
+const get=id=>document.getElementById(id),pick=get('clockChoice'),svg=get('clockTrace');
+all.forEach(([name],i)=>pick.add(new Option('OGLE-BLG-ECL-'+name,i)));
+const signed=x=>(x>0?'+':'')+x.toFixed(2);
+function draw(){
+ const [name,data,stats]=all[+pick.value],W=Math.max(svg.clientWidth,280),H=W<460?235:276;
+ get('clockNumber').textContent=stats.length?signed(stats[0])+' s':'No estimate';
+ get('clockExpected').textContent=stats.length?'The historical model predicts '+signed(stats[1])+' s.':'Too few observations for both period fits.';
+ svg.setAttribute('viewBox','0 0 '+W+' '+H);
+ const low=Math.min(-1,...data.map(p=>p[1]-p[2])),high=Math.max(1,...data.map(p=>p[1]+p[2]));
+ const step=[1,2,5,10,20,30,60,90,120,180,240,360].find(s=>s>=(high-low)/5)||500;
+ const bot=Math.floor(low/step)*step,top=Math.ceil(high/step)*step;
+ const X=x=>42+(x-5200)*(W-62)/5800,Y=y=>16+(top-y)*(H-60)/(top-bot);
+ let a='<rect x="'+X(9600)+'" y="12" width="'+(X(11000)-X(9600))+'" height="'+(H-54)+'" fill="#203345"/>';
+ const line=(x,y,u,v,c)=>'<path d="M'+x+' '+y+'L'+u+' '+v+'" stroke="'+c+'" fill="none"/>';
+ const txt=(x,y,q,align)=>'<text x="'+x+'" y="'+y+'" text-anchor="'+align+'" fill="#b8cadc" font-size="12">'+q+'</text>';
+ for(let j=bot;j<=top;j+=step)a+=line(42,Y(j),W-16,Y(j),j?'#334657':'#e6ecf5')+txt(34,Y(j)+4,j,'end');
+ for(let j=5500;j<=10500;j+=(W<500?1500:1000))a+=txt(X(j),H-24,j,'middle');
+ a+=txt((W+20)/2,H-5,'Day since JD 2450000','middle');
+ let last;
+ data.forEach(([t,v,e,k],i)=>{
+  const x=X(t),y=Y(v),color=k==='I'?'#80deca':'#ffbe8a';
+  if(k==='I'&&last)a+=line(...last,x,y,'#64b6aa');
+  if(k==='I')last=[x,y];
+  a+=line(x,Y(v-e),x,Y(v+e),color)+'<circle tabindex="0" cx="'+x+'" cy="'+y+'" r="4.8" stroke="#0d1826" fill="'+color+'"/>';
+ });
+ svg.innerHTML=a;
+ const tip=([t,v,e,k])=>(k==='I'?'OGLE I':'TESS '+k.slice(1))+' · Day '+t+' · '+Math.abs(v).toFixed(2)+' min '+(v>0?'late':'early')+' (local error ±'+e.toFixed(2)+' min)';
+ const show=d=>get('clockHint').textContent=tip(d);
+ svg.querySelectorAll('circle').forEach((el,i)=>{el.setAttribute('aria-label',tip(data[i]));['focus','pointerenter','click'].forEach(k=>el.addEventListener(k,()=>show(data[i])));});
+ show(data.filter(d=>d[3]==='I').pop());
+}
+pick.onchange=draw;window.addEventListener('resize',draw);draw();
+})();
+</script>
+<!-- prediction end -->
