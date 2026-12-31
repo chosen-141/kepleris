@@ -32,7 +32,7 @@ def main():
             if f=='all_tess':add(r.name,'TESSs'+str(r.sector),r.n);continue
             add(r.name,'TESS'+r.band if r.band.startswith('s')else 'Gaia'+r.band,r.n)
     if Path('external.csv').exists():
-        for r in pd.read_csv('external.csv').itertuples():
+        for r in pd.concat([pd.read_csv(k+'.csv')for k in ['external','smc_check']]).itertuples():
             if r.band in ('g','bp','rp'):k='Gaia'+r.band
             elif r.band in ('red','blue'):k='MACHO'+r.band
             elif r.band=='3V':k='3V'

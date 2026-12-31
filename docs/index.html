@@ -12,15 +12,131 @@
   <script src="eclipse.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#archive">Skip to data</a>
+<a class="skip" href="#prediction">Skip to data</a>
 <header>
   <div class="wrap">
     <a class="brand" href="./" aria-label="Kepleris home"><svg width="39" height="39" viewBox="-21 -21 42 42" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle r="13"/><ellipse rx="22" ry="5.4" transform="rotate(-35)"/><circle cx="12" cy="-13" r="3.5" fill="#ffb47b" stroke="#090e17"/></svg>KEPLERIS</a>
-    <nav><a href="#archive">Timing</a><a href="#cycles">Cycles</a><a href="#explore">TESS</a><a href="#kepler">Kepler</a><a href="#event">Field note</a><a href="#methods">Methods</a></nav>
+    <nav><a href="#prediction">Timing</a><a href="#cycles">Cycles</a><a href="#explore">TESS</a><a href="#kepler">Kepler</a><a href="#event">Field note</a><a href="#methods">Methods</a></nav>
     <a class="git" href="https://github.com/chosen-141/kepleris">GitHub</a>
   </div>
 </header>
 <main>
+<!-- prediction begin -->
+<style>
+#prediction{padding:48px 0 36px;border-bottom:1px solid var(--line)}
+#prediction h1{margin:16px 0;font-size:clamp(36px,5vw,66px);line-height:1.03;letter-spacing:-.045em}
+#prediction .intro{font-size:1.06rem;color:#c6d4e3;max-width:76ch}
+#prediction .split{display:grid;grid-template-columns:minmax(204px,25%) minmax(0,1fr);gap:5%;align-items:center;margin:32px 0 10px}
+#prediction label,#prediction .hint{color:#b6c6d8;font-size:.9rem}
+#prediction select{color:#f3f7ff;background:#101d2b;padding:10px 8px;border:1px solid #425673;width:100%;border-radius:5px;margin:7px 0 18px}
+#prediction output{font:500 39px Georgia,serif;display:block;color:#8eebd1;margin:4px 0 8px}
+#prediction svg{width:100%;display:block}
+#prediction .bar{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;color:#bacadc;font-size:.88rem}
+#prediction .season{font-size:.94rem;min-height:3em;font-variant-numeric:tabular-nums;color:#dce8f7}
+#prediction .links{display:flex;gap:10px 22px;flex-wrap:wrap;margin-top:20px;font-size:.92rem}
+#prediction .links a{color:#92e5d3;text-decoration:underline;text-underline-offset:4px}
+#prediction circle{cursor:pointer;outline:none}
+#prediction circle:hover,#prediction circle:focus{stroke:white;stroke-width:3}
+@media(max-width:760px){#prediction .split{display:block;margin:18px 0}#prediction{padding:28px 0}#prediction output{font-size:34px}#prediction .bar{gap:4px;margin-top:14px}}
+</style>
+<section id="prediction" class="wrap">
+<div class="overline">ECLIPSE TIMING &nbsp; / &nbsp; 32 BINARY SYSTEMS</div>
+<h1>When the eclipses fell behind</h1>
+<p class="intro">In 28 of 32 binaries selected for rapidly shortening periods, the typical later eclipse arrived after the published prediction. Explore how far the timings drifted and compare the measured periods with the forecasts.</p>
+<div class="split"><div>
+<label for="clockChoice">OGLE binary</label><select id="clockChoice"></select>
+<div class="hint">Measured period change</div>
+<output id="clockNumber" for="clockChoice"></output>
+<div id="clockExpected" class="hint"></div>
+<p class="hint">Two stretches of OGLE data, from 2016–2020 and 2022–2025. A positive change means a longer apparent period.</p>
+</div><div>
+<div class="bar"><span>Minutes relative to the 2024 model</span><span><span style="color:#80deca">● OGLE</span> &nbsp; <span style="color:#ffbe8a">● TESS</span> &nbsp; ▧ Later dates</span></div>
+<svg role="group" id="clockTrace" aria-label="Timing residuals by date. Focus a point to read it."></svg>
+<div class="season" id="clockHint" aria-live="polite"></div></div></div>
+<p class="hint">The zero line follows the historical clock. Timing shifts may reflect orbital motion, a changing stellar surface or nearby stars. TESS measurements use the nearest half-cycle to a later OGLE estimate. Their errors omit blending and uncertainty in the cycle count. No merger has been established.</p>
+<div id="orbitTest" style="margin:30px 0 12px;border-top:1px solid #314354;padding-top:30px">
+<div class="overline">INDEPENDENT OBSERVATIONS &nbsp; / &nbsp; MAGELLANIC CLOUDS</div>
+<h2 style="margin:12px 0">A clock that reaches back to 1992</h2>
+<p class="intro">The curve uses OGLE alone. Orange points from MACHO test its prediction for earlier seasons. If changing light travel time explains the pattern, the binary should move toward and away from us at a measurable speed.</p>
+<div class="split"><div><label for="lightSelect">Binary</label><select id="lightSelect"><option value="0">OGLE-LMC-ECL-20642</option><option value="1">OGLE-LMC-ECL-05057</option><option value="2">OGLE-SMC-ECL-02828</option></select>
+<div class="hint">Fitted timing cycle</div><output id="lightYears"></output>
+<p class="hint" id="lightTest"></p>
+</div><div><div class="bar"><span>Delay in minutes</span><span><span style="color:#ffbe8a">● MACHO</span> &nbsp; <span style="color:#80deca">● OGLE</span> &nbsp; ─ OGLE fit</span></div>
+<svg role="group" id="longDelay" aria-label="Test of a sinusoidal model on historical observations"></svg>
+<div id="longHint" aria-live="polite" class="season"></div></div></div>
+<p class="hint">These are known binaries. A cycle can arise from processes inside the binary too. A third body remains a hypothesis. Each MACHO point combines the available colours in one time interval.</p>
+</div>
+<script>
+(()=>{
+const records=[[2101.43661815, 15.765616006002658, -0.8655263557072942, 29.410816539667277, 14.417579948542887, [[-1037, -3.302], [-855, -3.721], [-455, -4.22], [-82, 29.44], [292, 56.949], [646, 38.076], [983, 15.975], [1381, -7.184], [2245, 44.326], [2610, 44.606], [2683, 42.328], [2964, 17.773], [3069, 10.699], [3316, -8.782], [3420, -3.109], [3695, -12.696], [3779, -13.91], [4042, 18.274], [4417, 45.384], [4531, 49.009], [4786, 36.919], [4895, 20.694], [5292, -3.837], [5519, -13.056], [5635, -12.422], [5874, -6.837], [6002, 0.192], [6228, 26.63], [6381, 39.238], [6607, 57.241], [6977, 34.796], [7088, 20.243], [7346, 6.303], [7449, -7.36], [7705, -25.567], [7817, -18.336], [8077, 2.125], [8190, 12.698], [8419, 37.807], [8547, 42.19], [8785, 50.788], [9917, -15.709], [10001, -13.386], [10276, 7.946], [10370, 18.075]]], [1924.55762074, -2.9453434063587953, -5.617146761975141, 10.031285422899183, -9.588984279590132, [[-1086, 7.755], [-819, -4.282], [-444, -16.106], [-78, 6.384], [318, 19.051], [656, 11.667], [1019, 1.917], [1394, -12.885], [2241, 15.083], [2608, 9.754], [2685, 7.777], [2964, -0.403], [3068, -4.985], [3314, -12.115], [3416, -14.743], [3689, -12.039], [3776, -3.551], [4041, 13.284], [4416, 10.968], [4526, 8.402], [4786, 0.76], [4893, -1.683], [5292, -12.624], [5519, -18.593], [5639, -15.04], [5874, 9.618], [6002, 13.71], [6239, 14.857], [6365, 9.817], [6599, 4.587], [6971, -3.341], [7094, -10.277], [7342, -17.599], [7449, -20.438], [7705, -6.196], [7817, 5.446], [8077, 11.902], [8190, 4.419], [8436, 3.184], [8547, 1.476], [8784, -6.029], [9917, 1.52], [10001, 2.833], [10276, -2.098], [10370, -3.596]]], [2204.53580068, -1.6256522239196853, -3.1501812660335355, 5.961447874541001, -11.267395310748087, [[-772, 10.808], [-429, 16.122], [-58, 5.853], [322, -2.459], [656, -4.03], [1024, -0.135], [1401, 13.514], [2200, 1.176], [2406, -4.6], [2561, -7.822], [2775, -8.832], [2924, -9.353], [3115, -1.54], [3282, -3.236], [3653, 9.728], [4021, 15.116], [4263, 10.173], [4394, 0.7], [4762, -8.162], [5380, -7.67], [5483, -6.388], [5718, 3.004], [5856, 8.273], [6019, 13.437], [6228, 12.99], [6595, 0.78], [6748, -4.581], [6953, -7.989], [7321, -13.826], [7665, -6.666], [7998, 6.009], [8436, 8.647], [8595, 1.467], [8779, -2.82], [9885, -9.915], [10132, 1.492], [10232, 4.83], [10348, 7.945]]]],get=id=>document.getElementById(id),svg=get('longDelay'),pick=get('lightSelect');
+function draw(){
+ const [T,c,d,u,v,points]=records[+pick.value],W=Math.max(svg.clientWidth,280),H=250;
+ get('lightYears').textContent=(T/365.25).toFixed(2)+' years';
+ get('lightTest').textContent=+pick.value===2?'The OGLE prediction fits both MACHO colours. Five of seven seasons favour the cycle over a steady clock.':+pick.value?'A circular model gives a velocity semi-amplitude of 9.4 km/s. Eccentric models vary widely.':'Twelve orbital models predict a velocity rise of 39–41 km/s between January 2027 and January 2030.';
+ const model=t=>c+d*(t-6500)/3652.5+u*Math.cos((t-6500)*2*Math.PI/T)+v*Math.sin((t-6500)*2*Math.PI/T);
+ const X=t=>34+(t+1350)*(W-52)/12200,Y=y=>113-y*(+pick.value?3.6:1.94);
+ svg.setAttribute('viewBox','0 0 '+W+' '+H);
+ let h='';
+ for(let i=-2;i<=2;i++){
+ const y=i*(+pick.value?10:20);
+ h+='<path d="M34 '+Y(y)+'H'+(W-10)+'" stroke="#334657"/><text fill="#b8cadc" text-anchor="end" x="27" y="'+(Y(y)+4)+'" font-size="12">'+y+'</text>';
+ }
+ for(let j=1993;j<=2025;j+=W<420?8:4)h+='<text x="'+X((j-2000)*365.25+1545)+'" y="238" text-anchor="middle" font-size="12" fill="#b8cadc">'+j+'</text>';
+ h+='<path stroke="#c2cfea" fill="none" stroke-width="1.5" d="M';
+ for(let t=-1300;t<=10750;t+=30)h+=X(t)+' '+Y(model(t))+' ';
+ h+='"/>';
+ for(const [t,y]of points)h+='<circle tabindex="0" cx="'+X(t)+'" cy="'+Y(y)+'" r="4" fill="'+(t<1800?'#ffbe8a':'#80deca')+'" stroke="#0d1826"/>';
+ svg.innerHTML=h;
+ svg.querySelectorAll('circle').forEach((el,i)=>{
+ const [t,y]=points[i],tip=(t<1800?'MACHO':'OGLE')+' · HJD '+(t+2450000)+' · '+y.toFixed(1)+' min measured · '+model(t).toFixed(1)+' min predicted';
+ const show=()=>get('longHint').textContent=tip;
+ if(i===2)show();
+ el.setAttribute('aria-label',tip);['click','focus','pointerenter'].forEach(k=>el.addEventListener(k,show));
+ });
+}
+pick.onchange=draw;window.addEventListener('resize',draw);draw();
+})();
+</script>
+<div class="links"><a href="https://github.com/chosen-141/kepleris/blob/main/PREDICTIONS.md">Read the findings</a><a href="https://github.com/chosen-141/kepleris/tree/main/research/clocktest">Data and methods</a><a href="https://github.com/chosen-141/kepleris/blob/main/research/clocktest/LAB.md">Student lab</a><a href="#archive">Explore recurring shifts ↓</a></div>
+</section>
+<script>
+(()=>{
+const all=[["218952",[[5376,0.73,0.44,"I"],[5737,0.23,0.42,"I"],[6092,1.26,0.67,"I"],[6456,-0.93,0.76,"I"],[6821,-2.07,0.65,"I"],[7181,-0.35,0.7,"I"],[7564,-0.37,0.49,"I"],[7913,-0.19,0.63,"I"],[8288,0.43,0.65,"I"],[8658,-2.2,0.7,"I"],[8911,-2.35,2.09,"I"],[9826,16.29,1.69,"I"],[10121,30.06,0.73,"I"],[10494,54.85,0.72,"I"],[10787,100.18,22.66,"s91"],[10816,148.26,40.94,"s92"]],[1.48,-2.04]],["314826",[[5364,6.63,1.83,"I"],[5730,1.24,2.86,"I"],[6085,8.33,2.26,"I"],[6458,0.09,2.43,"I"],[6819,-3.53,3.03,"I"],[7186,-14.76,2.3,"I"],[7549,-8.97,4.54,"I"],[7917,-7.41,3.13,"I"],[8292,-2.34,2.29,"I"],[8638,3.52,1.95,"I"],[8904,36.86,22.21,"I"],[9839,74.92,4.24,"I"],[10111,108.77,4.7,"I"],[10488,162.08,3.79,"I"],[10786,200.2,15.91,"s91"],[10816,239.32,7.86,"s92"]],[2.39,-3.25]],["151250",[[5375,-1.08,1.03,"I"],[5735,-3.1,1.05,"I"],[6093,0.04,1.01,"I"],[6454,-0.25,1.06,"I"],[6821,1.56,1.01,"I"],[7181,0.72,0.94,"I"],[7567,1.54,1.35,"I"],[7913,1.55,0.94,"I"],[8282,-0.43,0.91,"I"],[8658,-3.98,0.85,"I"],[8911,-3.36,2.74,"I"],[9826,13.24,2.64,"I"],[10105,19.41,3.05,"I"],[10493,35.02,3.66,"I"],[10788,40.58,51.96,"s91"],[10816,40.58,36.22,"s92"]],[1.84,-1.2]],["069847",[[5370,-4.95,2.76,"I"],[5722,-2.57,3.23,"I"],[6092,-0.79,3.13,"I"],[6453,8.58,3.7,"I"],[6826,0.87,2.97,"I"],[7166,-4.94,2.89,"I"],[7555,-9.99,3.0,"I"],[10104,34.04,3.3,"I"],[10478,49.31,4.05,"I"]],[]],["088600",[[5376,3.09,1.89,"I"],[5733,1.22,1.48,"I"],[6092,-1.6,1.78,"I"],[6450,-0.92,1.55,"I"],[6814,-0.24,1.47,"I"],[7175,-1.3,1.33,"I"],[7542,0.8,3.4,"I"],[7906,1.21,1.57,"I"],[8289,1.83,1.45,"I"],[8659,-1.99,1.39,"I"],[8910,-8.41,4.86,"I"],[9825,4.86,6.86,"I"],[10104,-0.82,3.16,"I"],[10476,8.39,2.34,"I"]],[-1.51,-1.89]],["112600",[[5377,-3.61,3.24,"I"],[5733,0.87,2.5,"I"],[6092,-2.5,2.46,"I"],[6450,-0.77,2.71,"I"],[6814,0.2,2.25,"I"],[7175,4.96,2.6,"I"],[7542,5.24,3.76,"I"],[7906,5.16,2.72,"I"],[8289,3.55,2.9,"I"],[8659,1.57,2.32,"I"],[8910,-2.87,12.68,"I"],[9825,1.81,8.01,"I"],[10104,8.35,4.3,"I"],[10476,18.01,4.42,"I"]],[-0.82,-2.59]],["115269",[[5359,3.64,2.74,"I"],[5734,-3.88,2.58,"I"],[6091,-6.53,3.52,"I"],[6445,-1.45,3.87,"I"],[6825,2.47,3.09,"I"],[7177,5.87,2.47,"I"],[7559,-0.04,3.72,"I"],[7910,1.15,2.63,"I"],[8286,0.18,2.95,"I"],[8658,1.91,2.22,"I"],[8911,-0.33,5.26,"I"],[9825,10.36,7.35,"I"],[10106,3.85,6.61,"I"],[10487,10.33,4.67,"I"]],[-1.73,-2.0]],["161150",[[5375,1.02,1.89,"I"],[5735,-0.34,1.29,"I"],[6093,1.01,1.27,"I"],[6452,0.5,1.34,"I"],[6820,0.1,1.22,"I"],[7181,-2.04,1.36,"I"],[7566,-4.3,1.87,"I"],[7914,-1.06,1.28,"I"],[8282,-1.11,1.31,"I"],[8658,2.31,1.23,"I"],[8911,4.94,4.38,"I"],[9826,-12.26,3.74,"I"],[10105,-17.68,3.98,"I"],[10493,-18.65,4.54,"I"]],[-3.23,-2.36]],["169991",[[5374,-5.09,2.33,"I"],[5746,2.32,1.92,"I"],[6085,1.09,1.87,"I"],[6450,-0.43,2.03,"I"],[6814,0.8,1.89,"I"],[7177,-1.35,2.39,"I"],[7570,-12.9,2.29,"I"],[7915,-14.41,1.74,"I"],[8280,-17.55,1.58,"I"],[8638,-16.25,1.48,"I"],[8914,-20.14,5.45,"I"],[9825,13.76,3.02,"I"],[10105,31.34,4.13,"I"],[10497,69.94,3.82,"I"],[10787,60.95,44.18,"s91"],[10816,108.35,28.86,"s92"],[10843,81.26,23.17,"s93"]],[-0.01,-6.11]],["186358",[[5376,-2.1,1.01,"I"],[5737,-2.67,0.98,"I"],[6099,-1.86,1.01,"I"],[6462,3.62,1.0,"I"],[6826,2.62,1.01,"I"],[7185,-1.18,0.99,"I"],[7564,-4.19,1.04,"I"],[7914,-0.25,1.34,"I"],[8282,0.84,1.35,"I"],[8658,-2.72,1.37,"I"],[8911,1.22,5.02,"I"],[9827,6.16,3.95,"I"],[10122,16.14,1.73,"I"],[10494,29.47,1.71,"I"]],[-0.81,-1.67]],["192939",[[5376,-0.73,0.73,"I"],[5737,-0.04,0.73,"I"],[6099,0.19,0.76,"I"],[6462,0.48,0.77,"I"],[6826,-0.42,0.68,"I"],[7185,0.52,0.67,"I"],[7564,0.36,0.91,"I"],[7914,-0.78,1.11,"I"],[8282,-0.84,1.04,"I"],[8658,-1.58,1.15,"I"],[8911,-0.55,4.35,"I"],[9827,12.33,3.18,"I"],[10122,27.59,1.28,"I"],[10494,47.52,1.31,"I"]],[-0.62,-2.39]],["212252",[[5373,1.57,1.23,"I"],[5736,-1.56,1.05,"I"],[6095,-1.38,0.99,"I"],[6451,1.7,1.0,"I"],[6818,0.06,1.02,"I"],[7180,-1.03,0.97,"I"],[7567,-0.52,1.38,"I"],[7914,-0.78,0.97,"I"],[8282,1.45,0.95,"I"],[8657,3.23,0.97,"I"],[8911,6.68,3.49,"I"],[9825,9.27,3.09,"I"],[10117,6.02,3.76,"I"],[10507,19.56,2.95,"I"]],[-0.93,-1.12]],["218355",[[5376,5.43,0.64,"I"],[5737,-1.82,0.7,"I"],[6092,-5.41,1.07,"I"],[6454,-0.83,1.13,"I"],[6821,1.1,1.18,"I"],[7181,-1.0,1.21,"I"],[7564,1.03,0.88,"I"],[7914,1.84,1.12,"I"],[8282,-0.7,1.18,"I"],[8658,3.03,1.09,"I"],[8911,3.3,4.58,"I"],[9826,-18.87,3.17,"I"],[10121,-36.12,1.4,"I"],[10494,-48.03,1.18,"I"],[10786,-77.71,37.08,"s91"],[10816,-70.7,20.43,"s92"]],[-2.09,-1.1]],["220028",[[5373,1.78,1.87,"I"],[5736,-2.52,0.62,"I"],[6095,0.91,0.69,"I"],[6451,1.79,0.67,"I"],[6818,-0.82,0.62,"I"],[7181,-1.39,0.63,"I"],[7567,-0.35,0.85,"I"],[7914,0.46,0.67,"I"],[8283,1.64,0.59,"I"],[8657,-0.52,0.65,"I"],[8911,1.47,2.25,"I"],[9826,0.27,1.73,"I"],[10106,3.76,1.76,"I"],[10502,21.69,2.52,"I"]],[0.7,-0.75]],["224851",[[5376,9.95,0.87,"I"],[5737,-3.98,0.99,"I"],[6099,-11.12,1.0,"I"],[6462,-2.98,0.99,"I"],[6826,5.45,0.86,"I"],[7185,5.24,0.83,"I"],[7564,4.2,1.14,"I"],[7914,4.56,1.44,"I"],[8282,0.69,1.5,"I"],[8658,0.35,1.39,"I"],[8911,-8.06,7.8,"I"],[9830,19.85,3.37,"I"],[10122,55.79,1.58,"I"],[10494,87.79,1.83,"I"],[10788,158.69,35.91,"s91"],[10816,145.83,28.6,"s92"]],[-2.29,-4.52]],["231595",[[5370,0.28,1.22,"I"],[5739,0.23,0.96,"I"],[6093,-0.75,1.22,"I"],[6453,-1.41,1.13,"I"],[6820,1.48,1.14,"I"],[7178,0.39,0.97,"I"],[7558,-1.71,1.52,"I"],[7916,-2.02,0.92,"I"],[8280,-2.32,0.88,"I"],[8639,-3.38,0.83,"I"],[8915,-1.91,3.6,"I"],[9824,9.68,1.87,"I"],[10106,12.96,2.44,"I"],[10487,16.83,1.55,"I"]],[-0.98,-1.38]],["241388",[[5401,-4.13,2.08,"I"],[5737,-3.58,1.53,"I"],[6092,-1.36,2.18,"I"],[6456,4.0,1.93,"I"],[6821,5.15,1.67,"I"],[7181,7.82,1.67,"I"],[7564,9.75,1.17,"I"],[7914,9.71,1.74,"I"],[8282,3.47,1.31,"I"],[8658,-3.45,1.68,"I"],[8911,4.16,4.07,"I"],[9826,1.14,3.25,"I"],[10122,15.38,2.01,"I"],[10494,28.67,1.88,"I"]],[-0.42,-2.92]],["256434",[[5421,2.46,1.65,"I"],[5735,0.75,1.14,"I"],[6089,-0.22,1.06,"I"],[6452,-0.13,1.17,"I"],[6806,-2.4,2.05,"I"],[7169,-0.86,1.69,"I"],[7550,3.16,2.07,"I"],[7901,2.15,1.36,"I"],[8294,0.81,1.4,"I"],[8638,0.48,1.83,"I"],[9826,4.92,4.69,"I"],[10105,14.76,2.49,"I"],[10490,33.69,1.93,"I"]],[0.06,-1.26]],["260102",[[5362,0.95,1.77,"I"],[5747,-0.73,0.69,"I"],[6099,0.57,0.43,"I"],[6455,0.12,0.51,"I"],[6826,-0.22,0.4,"I"],[7185,-0.23,0.39,"I"],[7564,0.83,0.52,"I"],[7905,-0.48,0.65,"I"],[8282,-0.41,0.63,"I"],[8657,-1.81,0.62,"I"],[8912,-1.94,2.35,"I"],[9826,4.6,1.74,"I"],[10122,7.7,0.7,"I"],[10493,16.28,0.76,"I"]],[-1.78,-2.74]],["264774",[[5372,-0.37,1.97,"I"],[5740,2.74,2.21,"I"],[6092,1.49,1.98,"I"],[6448,-0.95,1.87,"I"],[6815,-1.76,2.09,"I"],[7177,-0.87,1.68,"I"],[7557,-1.54,2.34,"I"],[7916,-0.86,1.25,"I"],[8280,-1.77,1.29,"I"],[8638,4.55,1.25,"I"],[8914,20.0,4.5,"I"],[9822,90.29,3.87,"I"],[10110,127.94,4.42,"I"],[10505,-136.2,6.91,"I"],[10787,212.47,48.4,"s91"],[10816,264.22,68.31,"s92"]],[0.61,-2.66]],["272254",[[5372,-0.8,0.57,"I"],[5738,-1.13,0.39,"I"],[6099,-0.65,0.21,"I"],[6462,-0.53,0.25,"I"],[6827,0.1,0.21,"I"],[7185,1.51,0.21,"I"],[7564,1.07,0.25,"I"],[7913,0.84,0.4,"I"],[8283,0.54,0.37,"I"],[8657,1.21,0.35,"I"],[8912,0.29,1.57,"I"],[9826,-0.04,0.8,"I"],[10122,4.62,0.42,"I"],[10493,14.76,0.42,"I"]],[0.18,-1.05]],["272282",[[5372,-2.55,1.2,"I"],[5736,0.16,1.22,"I"],[6093,-1.61,1.14,"I"],[6456,1.5,1.21,"I"],[6821,-0.17,1.17,"I"],[7181,0.56,1.12,"I"],[7544,-0.11,1.04,"I"],[7914,0.43,1.01,"I"],[8283,-0.25,1.06,"I"],[8657,0.41,1.04,"I"],[8912,-5.77,3.8,"I"],[9826,-4.74,3.57,"I"],[10122,0.85,1.15,"I"],[10493,-0.93,1.3,"I"]],[-1.54,-1.78]],["273301",[[5373,-3.67,1.96,"I"],[5736,-0.32,1.68,"I"],[6093,-0.07,1.49,"I"],[6455,-0.14,1.36,"I"],[6821,1.14,1.26,"I"],[7181,0.7,1.24,"I"],[7544,4.26,1.07,"I"],[7914,0.23,1.14,"I"],[8283,0.12,1.01,"I"],[8657,-1.34,1.11,"I"],[8912,2.31,4.35,"I"],[9825,4.41,2.86,"I"],[10122,13.6,1.36,"I"],[10493,24.26,1.44,"I"]],[-0.18,-1.2]],["287793",[[5372,-0.93,1.01,"I"],[5736,-0.71,0.95,"I"],[6093,1.14,0.92,"I"],[6456,1.38,0.89,"I"],[6821,0.48,0.96,"I"],[7181,-0.97,0.94,"I"],[7544,0.08,0.79,"I"],[7914,1.15,0.95,"I"],[8283,0.66,0.95,"I"],[8657,2.45,0.92,"I"],[8912,0.17,3.25,"I"],[9826,5.66,2.42,"I"],[10122,18.57,1.05,"I"],[10493,33.14,1.17,"I"]],[-0.9,-2.11]],["288727",[[5372,-1.63,0.6,"I"],[5736,-1.32,0.62,"I"],[6093,0.87,0.57,"I"],[6452,0.21,0.66,"I"],[6822,2.17,0.58,"I"],[7181,-1.27,0.61,"I"],[7544,0.23,0.55,"I"],[7914,1.44,0.6,"I"],[8283,-1.43,0.59,"I"],[8657,-2.22,0.59,"I"],[8912,-1.91,2.28,"I"],[9829,2.58,1.64,"I"],[10122,2.37,0.64,"I"],[10493,4.77,0.61,"I"]],[-1.8,-2.04]],["288979",[[5372,-0.89,2.4,"I"],[5740,-0.52,1.9,"I"],[6092,-1.64,1.48,"I"],[6442,0.83,1.29,"I"],[6815,2.24,1.5,"I"],[7178,1.07,1.64,"I"],[7556,-0.36,2.58,"I"],[7916,-0.53,1.54,"I"],[8280,0.88,1.58,"I"],[8638,2.65,1.49,"I"],[8914,3.81,4.07,"I"],[9824,5.17,3.16,"I"],[10105,8.98,2.64,"I"],[10500,32.15,2.94,"I"]],[-1.58,-2.27]],["289109",[[5372,6.4,0.57,"I"],[5738,3.65,0.53,"I"],[6099,-2.61,0.33,"I"],[6460,-3.79,0.35,"I"],[6827,-0.63,0.29,"I"],[7186,4.89,0.32,"I"],[7564,5.73,0.4,"I"],[7913,2.81,0.58,"I"],[8283,-0.43,0.46,"I"],[8657,-2.96,0.45,"I"],[8912,-2.56,1.5,"I"],[9826,14.58,1.5,"I"],[10122,27.58,0.59,"I"],[10493,48.57,0.55,"I"]],[-0.02,-1.68]],["292951",[[5372,1.82,0.76,"I"],[5736,-1.01,0.9,"I"],[6093,-1.08,0.73,"I"],[6456,0.57,0.79,"I"],[6821,1.01,0.71,"I"],[7181,-0.16,0.95,"I"],[7544,-0.79,0.7,"I"],[7914,-1.87,0.75,"I"],[8283,-0.15,0.73,"I"],[8657,-0.24,0.73,"I"],[8912,1.72,2.9,"I"],[9826,15.21,2.04,"I"],[10122,21.69,0.92,"I"],[10493,37.3,0.77,"I"]],[-0.53,-1.82]],["293210",[[5372,-1.16,1.59,"I"],[5737,1.02,0.96,"I"],[6093,-2.18,0.92,"I"],[6456,0.74,1.02,"I"],[6821,2.32,0.9,"I"],[7181,-0.69,0.89,"I"],[7544,-2.25,0.79,"I"],[7914,2.71,0.94,"I"],[8283,1.77,0.95,"I"],[8657,0.7,0.89,"I"],[8912,2.86,2.67,"I"],[9826,11.75,2.55,"I"],[10122,19.21,1.15,"I"],[10493,34.44,1.13,"I"]],[-0.53,-1.45]],["319624",[[5363,-7.14,1.4,"I"],[5739,-3.99,1.09,"I"],[6085,0.81,1.01,"I"],[6448,4.05,1.08,"I"],[6816,5.58,1.14,"I"],[7176,-4.14,1.01,"I"],[7556,-6.87,1.24,"I"],[7915,-5.34,0.92,"I"],[8279,-3.93,0.94,"I"],[8639,-2.73,0.94,"I"],[8915,-1.86,2.67,"I"],[9825,1.93,2.02,"I"],[10107,8.4,3.56,"I"],[10497,20.85,2.47,"I"]],[-0.68,-1.57]],["339477",[[5396,0.89,2.32,"I"],[5726,2.88,2.11,"I"],[6086,1.05,1.8,"I"],[6448,-0.85,2.08,"I"],[6814,-2.28,1.68,"I"],[7178,-0.7,1.76,"I"],[7552,-0.59,2.69,"I"],[7907,0.9,2.15,"I"],[8287,-0.15,1.89,"I"],[8638,1.82,2.28,"I"],[8911,16.09,15.52,"I"],[9825,7.83,5.93,"I"],[10110,24.17,3.17,"I"],[10491,35.47,3.6,"I"]],[0.95,-1.31]],["346785",[[5396,-2.22,1.38,"I"],[5727,0.09,0.99,"I"],[6086,-0.64,1.07,"I"],[6451,-0.38,1.28,"I"],[6814,-2.43,1.33,"I"],[7178,0.58,1.23,"I"],[7553,0.78,1.47,"I"],[7907,0.84,1.28,"I"],[8287,-1.06,1.46,"I"],[8638,-0.22,1.56,"I"],[8911,6.63,3.98,"I"],[9827,3.94,3.5,"I"],[10116,-1.56,1.9,"I"],[10493,-0.44,2.13,"I"]],[-2.28,-1.81]]];
+const get=id=>document.getElementById(id),pick=get('clockChoice'),svg=get('clockTrace');
+all.forEach(([name],i)=>pick.add(new Option('OGLE-BLG-ECL-'+name,i)));
+const signed=x=>(x>0?'+':'')+x.toFixed(2);
+function draw(){
+ const [name,data,stats]=all[+pick.value],W=Math.max(svg.clientWidth,280),H=W<460?235:276;
+ get('clockNumber').textContent=stats.length?signed(stats[0])+' s':'No estimate';
+ get('clockExpected').textContent=stats.length?'The historical model predicts '+signed(stats[1])+' s.':'Too few observations for both period fits.';
+ svg.setAttribute('viewBox','0 0 '+W+' '+H);
+ const low=Math.min(-1,...data.map(p=>p[1]-p[2])),high=Math.max(1,...data.map(p=>p[1]+p[2]));
+ const step=[1,2,5,10,20,30,60,90,120,180,240,360].find(s=>s>=(high-low)/5)||500;
+ const bot=Math.floor(low/step)*step,top=Math.ceil(high/step)*step;
+ const X=x=>42+(x-5200)*(W-62)/5800,Y=y=>16+(top-y)*(H-60)/(top-bot);
+ let a='<rect x="'+X(9600)+'" y="12" width="'+(X(11000)-X(9600))+'" height="'+(H-54)+'" fill="#203345"/>';
+ const line=(x,y,u,v,c)=>'<path d="M'+x+' '+y+'L'+u+' '+v+'" stroke="'+c+'" fill="none"/>';
+ const txt=(x,y,q,align)=>'<text x="'+x+'" y="'+y+'" text-anchor="'+align+'" fill="#b8cadc" font-size="12">'+q+'</text>';
+ for(let j=bot;j<=top;j+=step)a+=line(42,Y(j),W-16,Y(j),j?'#334657':'#e6ecf5')+txt(34,Y(j)+4,j,'end');
+ for(let j=5500;j<=10500;j+=(W<500?1500:1000))a+=txt(X(j),H-24,j,'middle');
+ a+=txt((W+20)/2,H-5,'Day since JD 2450000','middle');
+ let last;
+ data.forEach(([t,v,e,k],i)=>{
+  const x=X(t),y=Y(v),color=k==='I'?'#80deca':'#ffbe8a';
+  if(k==='I'&&last)a+=line(...last,x,y,'#64b6aa');
+  if(k==='I')last=[x,y];
+  a+=line(x,Y(v-e),x,Y(v+e),color)+'<circle tabindex="0" cx="'+x+'" cy="'+y+'" r="4.8" stroke="#0d1826" fill="'+color+'"/>';
+ });
+ svg.innerHTML=a;
+ const tip=([t,v,e,k])=>(k==='I'?'OGLE I':'TESS '+k.slice(1))+' · Day '+t+' · '+Math.abs(v).toFixed(2)+' min '+(v>0?'late':'early')+' (local error ±'+e.toFixed(2)+' min)';
+ const show=d=>get('clockHint').textContent=tip(d);
+ svg.querySelectorAll('circle').forEach((el,i)=>{el.setAttribute('aria-label',tip(data[i]));['focus','pointerenter','click'].forEach(k=>el.addEventListener(k,()=>show(data[i])));});
+ show(data.filter(d=>d[3]==='I').pop());
+}
+pick.onchange=draw;window.addEventListener('resize',draw);draw();
+})();
+</script>
+<!-- prediction end -->
 <!-- archive begin -->
 <style>
 #archive{padding:44px 0 36px;border-bottom:1px solid var(--line)}
@@ -44,7 +160,8 @@
 </style>
 <section class="wrap" id="archive">
 <div class="overline">ORBITAL TIMING &nbsp; / &nbsp; OGLE II–IV</div>
-<h1>When eclipses run early and late</h1>
+<h2>When eclipses run early and late</h2>
+<p class="details">Hong et al. (2022) already reported a 9.5-year modulation for BLG-280041. Its recovery here does not establish the cause.</p>
 <p class="lede">Two known binaries toward the Galactic bulge show recurring shifts in eclipse time. A distant companion could change how far the light travels. Changes on the stars themselves can also shift the measured timing.</p>
 <div class="timebox"><div>
 <label for="waveID">Binary</label><select id="waveID"><option value="0">OGLE-BLG-ECL-194940</option><option value="1">OGLE-BLG-ECL-280041</option></select>

@@ -8,10 +8,10 @@ from astropy.utils import iers
 iers.conf.auto_download=False
 from independent import light
 from pathlib import Path
-def external(n):
+def external(n,manifest='vault.csv'):
     r=catalog().loc[n]
-    if Path('vault.csv').exists():
-        d=pd.read_csv('vault.csv')
+    if Path(manifest).exists():
+        d=pd.read_csv(manifest)
         for m in d[(d.name==n)&(d.status=='ok')].itertuples():
             p=H/m.file
             if m.file.endswith('.txt'):
@@ -25,6 +25,7 @@ def external(n):
             else:
                 t,y,e=np.loadtxt(p,usecols=(0,1,2)).T
                 yield m.file[5:].split('.')[0],t-2450000,y,e
+    if manifest!='vault.csv':return
     if Path('mc_near.csv').exists():
         D=pd.read_csv('mc_near.csv',dtype={'id':str})
         for m in D[(D.name==n)&(D.sep<.7)].itertuples():
@@ -39,7 +40,7 @@ def external(n):
                 j=np.isfinite(y+t+e)&(y>0)&~(a['variability_flag_'+k+'_reject'].eq(True)|a.rejected_by_photometry.eq(True)).values
                 yield k,t[j],-2.5*np.log10(y[j]),1.086*e[j]/y[j]
     yield '3V',*series(n,'3V')
-def main():
+def main(manifest='vault.csv',output='external.csv'):
     a=pd.read_csv('cloud_models.csv')
     data=[]
     for n in targets():
@@ -49,7 +50,7 @@ def main():
         cyc=g[g.model=='cycle'].iloc[0]
         c=cyc[['const','slope','cos','sin']].values.astype(float)
         v=template(((t-r.E)/r.P-design(t,cyc['T'])@c)%1,light(m),w,8)
-        for band,t,y,s in external(n):
+        for band,t,y,s in external(n,manifest):
             j=(s>0)&(s<.15)&np.isfinite(t+y+s)
             if not sum(j):continue
             j&=abs(y-np.median(y[j]))<1.
@@ -77,6 +78,6 @@ def main():
             losses=[loss(u-design(t+k*cyc['T']/100,cyc['T'])[:,2:]@c[2:]-design(t,0)@c[:2])[0] for k in range(1,100)]
             data.append([n,band,len(t),min(t),max(t),len(set(ids)),*scores,loss(p)[1],sum(np.array(losses)<=scores[-1]),h,se])
     z=pd.DataFrame(data,columns='name band n start end blocks line quad cycle corr offsets phase error'.split())
-    z.to_csv('external.csv',index=False,float_format='%.8g')
+    z.to_csv(output,index=False,float_format='%.8g')
     print(z[~z.band.isin(['bp','rp','3V'])][['name','band','n','line','quad','cycle','corr','offsets','phase']].round(4).to_string(index=False))
 if __name__=='__main__':main()

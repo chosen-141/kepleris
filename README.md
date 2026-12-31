@@ -1,5 +1,11 @@
 # KEPLERIS
 
+## A timing prediction across three decades
+
+**OGLE-LMC-ECL-20642** shows a 5.75-year cycle in eclipse times. Older photometry predicts the later shifts with a median absolute error of 2.3 minutes. The fitted cycle beats two simpler clocks in 23 of 26 additional TESS sectors. If light travel time explains the shifts, the velocity of the eclipsing pair should rise by about 40 km/s from January 2027 to January 2030. The system is known. The cause and publication history of the modulation require review.
+
+[Ten findings](PREDICTIONS.md) · [Interactive data](https://chosen-141.github.io/kepleris/#orbitTest) · [Methods](research/clocktest/README.md) · [Field dossiers](research/clocktest/fields.csv) · [Observing examples](research/clocktest/windows.csv) · [Notebook](notebooks/predictions.ipynb) · [Student lab](research/clocktest/LAB.md)
+
 ## A testable prediction for a Galactic binary
 
 **OGLE-BLG-ECL-194940 shows a timing cycle near 5.9 years.** If orbital light travel time explains it, the binary’s centre-of-mass velocity should rise by about 15 km/s from July 2027 to July 2030. The cause and publication history remain open. Separately, a Kepler-calibrated timing test raises a question about the reported steady decay of TrES-2 b. No new planet or companion is confirmed.

@@ -60,6 +60,8 @@ OGLE, TESS and Gaia all show light consistent with the additional 0.94055-day wa
 
 ### 4 · BLG-280041 has a less secure companion-like pattern
 
+**Subsequent identification.** [Hong et al. (2022), Table 3](https://doi.org/10.3847/1538-3881/ac4e98) report a 9.5 ± 0.3 year cycle for this system. Treat the pattern as a recovery of known timing variability. See the [later comparison](PREDICTIONS.md).
+
 The second panel in finding 1 shows the 0.3709233-day binary. A conditional eccentric fit across 25 seasons gives **8.86 years**. A simple wave beats a straight line on the last five seasons. The eccentric model extrapolates poorly into the oldest three. Under three-year correlated noise, 4,893 of 8,192 later-only panels matched or exceeded this signal. Keep it as a comparison target. Inferring a third body would be premature. [All model choices](research/extend/orbits.csv)
 
 ### 5 · The 1990s eclipses support LMC-07352’s rotating orbit

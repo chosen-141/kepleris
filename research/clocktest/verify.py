@@ -6,8 +6,10 @@ def read(k):return pd.read_csv(k+'.csv')
 def verify():
     d=read('counts')
     z=d[(d.field=='all')&(d.source=='all')].iloc[0]
-    assert (z.objects,z.series,z.input_points)==(34936,35837,110523006)
+    assert (z.objects,z.series,z.input_points)==(34936,35841,110526691)
     assert d[(d.field=='all')&(d.source!='all')].series.sum()==z.series
+    z=read('smc_check')
+    assert z.n.sum()==3685 and (z.cycle<z[['quad','line']].min(axis=1)).all()
     assert read('coverage').timings.sum()==37892
     q=pd.concat([read('input_'+str(i))for i in range(3)])
     assert q.name.nunique()==987 and q['count'].sum()==13380165

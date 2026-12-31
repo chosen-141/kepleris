@@ -21,7 +21,7 @@ def summary():
     G=pd.read_csv('period_change.csv').query('K==5').set_index('name')
     D=pd.read_csv('targets.csv',index_col=0)
     notes={'218952':'Primary target for a period check. Both eclipse halves lengthen and the late TESS phase is uncertain.','314826':'Large positive residual. Table 4 has two apparent half-cycle omissions. TESS sector 91 has a displaced peak.','151250':'Positive two-arc change. The long outer model remains uncertain.','264774':'Large positive drift with ambiguous last half-cycle.','218355':'Negative drift. Check changes in both eclipse times.','224851':'OGLE V also trends late. Crowded TESS images limit localization.','169991':'An extreme published rate. Season deletion allows either sign.'}
-    tips={'20642':'Best cross-survey timing signal. Test the predicted velocity rise near 40 km/s.','05057':'Both MACHO colours favour the cycle. Sensitivity to eccentricity is large.','02828':'Strong Gaia G transfer. No historical MACHO series tested.','17823':'Reject the simple cycle. The quadratic predicts historical and Gaia data better.','15444':'The cycle extrapolates poorly to MACHO.','11658':'Already studied for inclination changes. A second eclipse pattern may bias timing.'}
+    tips={'20642':'Best cross-survey timing signal. Test the predicted velocity rise near 40 km/s.','05057':'Both MACHO colours favour the cycle. Sensitivity to eccentricity is large.','02828':'Gaia G and both MACHO colours support the timing model. Crowding remains a concern.','17823':'Reject the simple cycle. The quadratic predicts historical and Gaia data better.','15444':'The cycle extrapolates poorly to MACHO.','11658':'Already studied for inclination changes. A second eclipse pattern may bias timing.'}
     out=[]
     for n in [*D.index,*G.index,*[k for k in S.index if k not in G.index],*C.index]:
         a=sky[sky.name==n].sort_values('sep')
@@ -49,7 +49,7 @@ def summary():
         else:
             r=catalog().loc[n]
             P=r.P
-            source='OGLE III and IV. Additional series in external.csv and all_tess.csv'
+            source='OGLE III and IV. Additional series in external.csv, smc_check.csv and all_tess.csv'
             dates='See cloud_shifts.csv and external.csv'
             s=C.loc[n];status='exploratory timing pattern'
             value='Fitted %.1f d cycle, %.1f minute scale. '%(s['T'],np.hypot(s['cos'],s['sin'])*P*1440)+tips.get(n[-5:],'Inspect external controls before any follow-up.')

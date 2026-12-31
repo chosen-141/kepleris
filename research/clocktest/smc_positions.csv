@@ -1,0 +1,10 @@
+field,tile,seq,ra,dec,sep,name,url,hash
+207,16199,863,00:53:47.8555,-72:38:48.9770,0.522439751,OGLE-SMC-ECL-02828,https://macho.nci.org.au/macho_stars/DumpStar_207.txt.gz,a78918e672d16b68e71fb6e09e85fd41270d8829a755361466c65ea950579726
+207,16199,3058,00:53:47.2963,-72:38:50.4490,2.51791252,OGLE-SMC-ECL-02828,https://macho.nci.org.au/macho_stars/DumpStar_207.txt.gz,a78918e672d16b68e71fb6e09e85fd41270d8829a755361466c65ea950579726
+207,16199,3618,00:53:47.0879,-72:38:48.9280,2.91755782,OGLE-SMC-ECL-02828,https://macho.nci.org.au/macho_stars/DumpStar_207.txt.gz,a78918e672d16b68e71fb6e09e85fd41270d8829a755361466c65ea950579726
+207,16199,4298,00:53:46.9654,-72:38:46.9440,3.97937842,OGLE-SMC-ECL-02828,https://macho.nci.org.au/macho_stars/DumpStar_207.txt.gz,a78918e672d16b68e71fb6e09e85fd41270d8829a755361466c65ea950579726
+203,,,,,,OGLE-SMC-ECL-03437,https://macho.nci.org.au/macho_stars/DumpStar_203.txt.gz,404 Client Error: Not Found for url: https://macho.nci.org.au/macho_stars/DumpStar_203.txt.gz
+212,15966,318,00:49:59.1449,-72:57:20.9550,0.08020298,OGLE-SMC-ECL-01775,https://macho.nci.org.au/macho_stars/DumpStar_212.txt.gz,0335a79a8f8d6372b17ac968dee92cceb661db362b8b3ae242017615325d45cc
+212,15966,3594,00:49:59.7427,-72:57:20.2890,2.65874813,OGLE-SMC-ECL-01775,https://macho.nci.org.au/macho_stars/DumpStar_212.txt.gz,0335a79a8f8d6372b17ac968dee92cceb661db362b8b3ae242017615325d45cc
+212,15966,4333,00:49:58.5673,-72:57:23.9400,3.92864223,OGLE-SMC-ECL-01775,https://macho.nci.org.au/macho_stars/DumpStar_212.txt.gz,0335a79a8f8d6372b17ac968dee92cceb661db362b8b3ae242017615325d45cc
+212,15966,2884,00:49:58.5171,-72:57:23.8810,4.0360622,OGLE-SMC-ECL-01775,https://macho.nci.org.au/macho_stars/DumpStar_212.txt.gz,0335a79a8f8d6372b17ac968dee92cceb661db362b8b3ae242017615325d45cc

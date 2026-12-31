@@ -16,10 +16,10 @@ for n in sorted(q.name.unique(),key=lambda n:({'218952':0,'314826':1,'151250':2}
     rows.append([n[-6:],values,[round(k.loc[n,f],2)for f in ['change','expected']] if n in k.index else []])
 block=Path('view.html').read_text().replace('@@records@@',json.dumps(rows,separators=(',',':')))
 records=[]
-for n in ['20642','05057']:
+for n in ['20642','05057','02828']:
     a=pd.read_csv('cloud_models.csv').query("model=='cycle'")
     v=a[a.name.str.endswith(n)].iloc[0]
-    b=pd.read_csv('historical.csv')
+    b=pd.read_csv('smc_seasons.csv' if n=='02828' else 'historical.csv')
     m=b[b.name.str.endswith(n)].groupby('k')[['day','observed']].mean()
     c=pd.read_csv('cloud_shifts.csv').query('half==-1')
     z=c[c.name.str.endswith(n)][['day','phase']]

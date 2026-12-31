@@ -1,7 +1,7 @@
 """Recover seasonal MACHO delays, triangulate orbital scale and test repeatability."""
 from backwards import *
 from scipy.stats import pearsonr
-def run():
+def run(manifest='vault.csv',output='historical.csv'):
     a=pd.read_csv('cloud_models.csv')
     g=pd.read_csv('cloud_shifts.csv').query('half==-1')
     rows=[];fitrows=[]
@@ -14,7 +14,7 @@ def run():
         c=h[['const','slope','cos','sin']].values.astype(float)
         T=h['T']
         v=template(((t-r.E)/r.P-design(t,T)@c)%1,light(m),w,8)
-        for band,x,y,s in external(n):
+        for band,x,y,s in external(n,manifest):
             if band not in ['red','blue','Idia']:continue
             j=(s>0)&(s<.15)&np.isfinite(x+y+s)
             if not sum(j):continue
@@ -44,9 +44,9 @@ def run():
             K=2*np.pi*299792.458*A/(new*86400)
             fitrows.append([n,label,len(sample),x.min(),x.max(),new,A,F,K,np.median(abs(res))*r.P*86400])
     u=pd.DataFrame(rows,columns='name band k n day observed err pred line scale'.split())
-    u.to_csv('historical.csv',index=False,float_format='%.9g')
+    u.to_csv(output,index=False,float_format='%.9g')
     h=pd.DataFrame(fitrows,columns='name source n start end period delay f_mass K_kms mae'.split())
-    h.to_csv('physics.csv',index=False,float_format='%.9g')
+    if manifest=='vault.csv':h.to_csv('physics.csv',index=False,float_format='%.9g')
     print(h[h.name.str.endswith(('20642','05057','02828'))].round(2).to_string(index=False))
     for n,d in u.groupby('name'):
         k=d.groupby('k')[['observed','pred','line']].mean()

@@ -2,7 +2,7 @@
 <div class="overline">INDEPENDENT OBSERVATIONS &nbsp; / &nbsp; MAGELLANIC CLOUDS</div>
 <h2 style="margin:12px 0">A clock that reaches back to 1992</h2>
 <p class="intro">The curve uses OGLE alone. Orange points from MACHO test its prediction for earlier seasons. If changing light travel time explains the pattern, the binary should move toward and away from us at a measurable speed.</p>
-<div class="split"><div><label for="lightSelect">Binary</label><select id="lightSelect"><option value="0">OGLE-LMC-ECL-20642</option><option value="1">OGLE-LMC-ECL-05057</option></select>
+<div class="split"><div><label for="lightSelect">Binary</label><select id="lightSelect"><option value="0">OGLE-LMC-ECL-20642</option><option value="1">OGLE-LMC-ECL-05057</option><option value="2">OGLE-SMC-ECL-02828</option></select>
 <div class="hint">Fitted timing cycle</div><output id="lightYears"></output>
 <p class="hint" id="lightTest"></p>
 </div><div><div class="bar"><span>Delay in minutes</span><span><span style="color:#ffbe8a">● MACHO</span> &nbsp; <span style="color:#80deca">● OGLE</span> &nbsp; ─ OGLE fit</span></div>
@@ -16,7 +16,7 @@ const records=@@long@@,get=id=>document.getElementById(id),svg=get('longDelay'),
 function draw(){
  const [T,c,d,u,v,points]=records[+pick.value],W=Math.max(svg.clientWidth,280),H=250;
  get('lightYears').textContent=(T/365.25).toFixed(2)+' years';
- get('lightTest').textContent=+pick.value?'A circular model gives a velocity semi-amplitude of 9.4 km/s. Eccentric models vary widely.':'Twelve orbital models predict a velocity rise of 39–41 km/s between January 2027 and January 2030.';
+ get('lightTest').textContent=+pick.value===2?'The OGLE prediction fits both MACHO colours. Five of seven seasons favour the cycle over a steady clock.':+pick.value?'A circular model gives a velocity semi-amplitude of 9.4 km/s. Eccentric models vary widely.':'Twelve orbital models predict a velocity rise of 39–41 km/s between January 2027 and January 2030.';
  const model=t=>c+d*(t-6500)/3652.5+u*Math.cos((t-6500)*2*Math.PI/T)+v*Math.sin((t-6500)*2*Math.PI/T);
  const X=t=>34+(t+1350)*(W-52)/12200,Y=y=>113-y*(+pick.value?3.6:1.94);
  svg.setAttribute('viewBox','0 0 '+W+' '+H);
