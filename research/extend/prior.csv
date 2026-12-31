@@ -1,5 +1,5 @@
 key,url,status,bytes,sha256,hits194940,hits280041
-triples,https://api.crossref.org/works?query.author=Hajdu&query.title=OGLE+triples+eclipsing&rows=10&select=DOI%2Ctitle%2Cpage%2Cvolume,503,0,,0,0
-ogletiming,https://export.arxiv.org/api/query?search_query=all%3AOGLE+AND+au%3AHajdu&max_results=30,503,0,,0,0
-194940exact,https://api.openalex.org/works?search=%22OGLE-BLG-ECL-194940%22&per_page=10,503,0,,0,0
-280041exact,https://api.openalex.org/works?search=%22OGLE-BLG-ECL-280041%22&per_page=10,503,0,,0,0
+triples,https://api.crossref.org/works?query.author=Hajdu&query.title=OGLE+triples+eclipsing&rows=10&select=DOI%2Ctitle%2Cpage%2Cvolume,200,2197,829c0f9f44d6f72067e119cb8bfdec017de4c6f7f9a56a3f80bcd7ed2f25e512,0,0
+ogletiming,https://export.arxiv.org/api/query?search_query=all%3AOGLE+AND+au%3AHajdu&max_results=30,200,51649,14cff8804a8f0a9b319cf14fc7ce4b5a4cb8194b2a3233ec9bc3dcc7ce6bd4e8,0,0
+194940exact,https://api.openalex.org/works?search=%22OGLE-BLG-ECL-194940%22&per_page=10,200,1109,4d56531f68d9c5b212d4e5bb73f1e18d4370625678c0e1eea655e42835ea8090,4,0
+280041exact,https://api.openalex.org/works?search=%22OGLE-BLG-ECL-280041%22&per_page=10,429,0,,0,0

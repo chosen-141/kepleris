@@ -1,0 +1,4 @@
+key,url,status,bytes,sha256,hits194940,hits280041
+published_tables,https://tapvizier.cds.unistra.fr/TAPVizieR/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+table_name%2Cdescription+FROM+TAP_SCHEMA.tables+WHERE+table_name+LIKE+%27%25MNRAS%2F485%2F2562%25%27+OR+table_name+LIKE+%27%25MNRAS%2F509%2F246%25%27,503,0,,0,0
+edition0,https://doi.org/10.1093/mnras/stz592,503,0,,0,0
+edition1,https://doi.org/10.1093/mnras/stab2931,503,0,,0,0

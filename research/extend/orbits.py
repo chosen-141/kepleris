@@ -6,7 +6,7 @@ def basis(t,p,e,phi,degree):
     E=a.copy()
     for j in range(10):E-=(E-e*np.sin(E)-a)/(1-e*np.cos(E))
     return np.column_stack([design(t,0,degree),np.cos(E)-e,np.sqrt(1-e**2)*np.sin(E)])
-def model(d,p0,degree,ecc,short=False):
+def model(d,p0,degree,ecc,short=False,return_coeff=False):
     t=d.day.values;y=d.delay.values
     w=1/np.hypot(.002,d.error.values)
     def full(v):
@@ -21,7 +21,8 @@ def model(d,p0,degree,ecc,short=False):
         opts.append(least_squares(lambda v:full(v)[0],start,bounds=(lo,hi)))
     b=min(opts,key=lambda r:r.cost)
     r,z,pred=full(b.x)
-    return [b.x[0],b.x[1] if ecc else 0.,np.linalg.norm(z[-2:]),np.sqrt(r@r/(w@w)),b.success],pred
+    result=[b.x[0],b.x[1] if ecc else 0.,np.linalg.norm(z[-2:]),np.sqrt(r@r/(w@w)),b.success],pred
+    return (*result,z) if return_coeff else result
 def run():
     a=pd.read_csv('blg3_top.csv',index_col=0)
     rows=[];fore=[];cuts=[]

@@ -1,5 +1,11 @@
 # KEPLERIS
 
+## A testable prediction for a Galactic binary
+
+**OGLE-BLG-ECL-194940 shows a timing cycle near 5.9 years.** If orbital light travel time explains it, the binary’s centre-of-mass velocity should rise by about 15 km/s from July 2027 to July 2030. The cause and publication history remain open. Separately, a Kepler-calibrated timing test raises a question about the reported steady decay of TrES-2 b. No new planet or companion is confirmed.
+
+[Ten findings](ARCHIVE.md) · [Interactive measurements](https://chosen-141.github.io/kepleris/#archive) · [Data and code](research/extend/README.md) · [Field records](research/extend/fields.csv) · [Check in Colab](https://colab.research.google.com/github/chosen-141/kepleris/blob/main/notebooks/archive.ipynb) · [Independent lab](research/extend/LAB.md)
+
 ## Changing eclipse gaps in OGLE and TESS
 
 **One binary’s second eclipse moved 4.22 hours closer to its first.** In another, SMC-04686, TESS supports an apsidal period near 47 years. Both are known systems. No new planet or previously unknown system is confirmed.

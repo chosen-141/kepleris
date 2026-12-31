@@ -72,3 +72,28 @@ def orbit():
     b.set_xlabel('Interval centre (HJD − 2450000)');b.set_ylabel('Apsidal period (years)');b.legend(loc='lower left',fontsize=9)
     save('history')
 if __name__=='__main__':timing();waves();colour();orbit()
+def reversals():
+    d=pd.concat(pd.read_csv(p) for p in glob('season_*.csv'))
+    for ax,n,P in zip(panels(),['350456','306321'],[.7414383,.2803434]):
+        ax.set_title('OGLE-BLG-ECL-'+n)
+        both=d[(d.name.str.endswith(n))&d.era.isin(['3I','4I'])].sort_values('day').copy()
+        both['shift']=np.unwrap(both.delay.values,period=.5)
+        # Use one continuous branch, closest to the catalogue phase at the end.
+        both['shift']-=.5*np.round(both['shift'].iloc[-1]/.5)
+        for era,c in [('3I',blue),('4I',green)]:
+            g=both[both.era==era]
+            ax.errorbar(g.day,g['shift']*P*1440,g.error*P*1440,fmt='o-',lw=1.2,ms=5,color=c,label='OGLE '+('III' if era=='3I' else 'IV'))
+        ax.set_xlabel('HJD − 2450000 (days)');ax.set_ylabel('Timing shift (minutes)');ax.legend(loc='upper right' if n=='306321' else 'upper left',fontsize=8)
+    save('reversals')
+if __name__=='__main__':reversals()
+def gaia():
+    a=pd.read_csv('gaia_predictions.csv')
+    for ax,tag in zip(panels(),['116892','04686']):
+        g=a[(a.stage=='early')&(~a.fixed)&a.name.str.endswith(tag)]
+        ax.set_title(g.name.iloc[0])
+        ax.scatter(g.iloc[:,-1]*100,g.iloc[:,-3]*100,s=26,color=green)
+        x=np.linspace(*ax.get_xlim())
+        ax.plot(x,x,color=navy,lw=1)
+        ax.set_xlabel('Predicted loss (%)');ax.set_ylabel('Observed loss (%)')
+    save('gaia')
+if __name__=='__main__':gaia()

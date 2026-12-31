@@ -1,0 +1,5 @@
+key,url,status,bytes,sha256,hits194940,hits280041
+tables0,https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=J%2FMNRAS%2F485%2F2562&-out.max=10000&-out.all=1,503,0,,0,0
+read0,https://cdsarc.cds.unistra.fr/ftp/J/MNRAS/485/2562/ReadMe,503,0,,0,0
+tables1,https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=J%2FMNRAS%2F509%2F246&-out.max=10000&-out.all=1,503,0,,0,0
+read1,https://cdsarc.cds.unistra.fr/ftp/J/MNRAS/509/246/ReadMe,503,0,,0,0
