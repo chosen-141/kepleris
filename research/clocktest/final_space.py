@@ -1,11 +1,11 @@
 """Transfer circular, linear and quadratic OGLE clocks to TESS without phase adjustment."""
 from backwards import *
 from independent import measure as phase_fit
-def run(output='cloud_tess.csv'):
+def run(output='cloud_tess.csv',folder='southern'):
     a=pd.read_csv('cloud_models.csv')
     rows=[]
     for n in targets():
-        files=sorted((X/'southern').glob('G'+n[-5:]+'-s*.npz'))
+        files=sorted((X/folder).glob('G'+n[-5:]+'-s*.npz'))
         if output=='cloud_tess.csv':
             keep=set(pd.read_csv('initial_south.csv').file)
             files=[f for f in files if f.with_suffix('.fits').name in keep]

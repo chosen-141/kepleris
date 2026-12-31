@@ -1,0 +1,11 @@
+file,url,size,hash
+G03437-sectors,https://mast.stsci.edu/tesscut/api/v0.1/sector?ra=14.1253333&dec=-72.0488333,652,1f719b5e2c8ec97ed7c73c3231d43dddc34b9d7c4eb7e1cf9ea79cd968d03986
+G03437-s1.fits,https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=14.1253333&dec=-72.0488333&sector=1&x=9&y=9&units=px,2203200,8e258d6679c2395ecb29e29ada9320bd99e329f59a228a0e707aa351cb6d1560
+G03437-s2.fits,https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=14.1253333&dec=-72.0488333&sector=2&x=9&y=9&units=px,2139840,80d2898134e4a440486d0b0255aaf02922eb1d0934deedb0311c38d2190b90e8
+G03437-s27.fits,https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=14.1253333&dec=-72.0488333&sector=27&x=9&y=9&units=px,5705280,ed99cc2d551f4df92faab83db89cd27b17d7789dae0c096e1aae0092bb5f0063
+G03437-s28.fits,https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=14.1253333&dec=-72.0488333&sector=28&x=9&y=9&units=px,5880960,9626cc1ade55e0b2550cb9bc51d9a8ef56596f9b2dd5e3ecd6785add19799d7e
+G03437-s67.fits,https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=14.1253333&dec=-72.0488333&sector=67&x=9&y=9&units=px,19800000,cb4323b320e4730169e2c342f700b3f029e2fb834ce2c534b060e9ef95c3322d
+G03437-s68.fits,https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=14.1253333&dec=-72.0488333&sector=68&x=9&y=9&units=px,19664640,19ca49494b7976a22116df47a1a463a5989cbeb942042a3204cb483b0ae5f045
+G03437-s94.fits,https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=14.1253333&dec=-72.0488333&sector=94&x=9&y=9&units=px,18423360,d880c48a4b2929915c46ba7bfcd2709bab3599f71f030c5d7488c242d93fbf6a
+G03437-s95.fits,https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=14.1253333&dec=-72.0488333&sector=95&x=9&y=9&units=px,17519040,94fd172b42da1012d061cfc923dceeb9489f40b474c95fc0e2b13d2b6dc51568
+G03437-s96.fits,https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=14.1253333&dec=-72.0488333&sector=96&x=9&y=9&units=px,18282240,eafe5dbfb73bc5f16cdab6bc9c7ccedb8c0b6152419a5b70f4f6e9e2c753446d

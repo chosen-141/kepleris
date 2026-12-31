@@ -16,6 +16,7 @@ satellites) python satellite.py gaia tess; tasks independent; python follow.py g
 clouds) tasks cloud extra_scan cloud_check cloud_fit cloud_sources preprints check_ids vault; python vault.py gaia
     tasks backwards baseline smc velocity redness early robustness halves shorttest quick alias_lit fields_lit;;
 south) tasks space_clouds final_space; tasks extra_space evaluate images crowd;;
+review) tasks test3437 score3437 challenge; python -c "import final_space; final_space.run('challenge.csv','paired_test')"; tasks unbinned spacecraft inspect_phase audit_review;;
 report) tasks inventory results observe figures transfer quick_plot atlas verify; python brief.py;;
-*) echo 'Use verify, archives, papers, historical, hong, satellites, clouds, south or report';exit 2;;
+*) echo 'Use verify, archives, papers, historical, hong, satellites, clouds, south, review or report';exit 2;;
 esac

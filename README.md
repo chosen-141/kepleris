@@ -1,5 +1,9 @@
 # KEPLERIS
 
+[New TESS and Kepler results](REVIEW.md) · [Explore the independent timing measurements](https://chosen-141.github.io/kepleris/#phaseCheck)
+
+The 596-day cycle for SMC-03437 predicts all eight usable TESS sectors better than steady or quadratic timing. Direct brightness fits broaden the conditional January to October 2027 velocity forecast to roughly +65 to +76 km/s across methods. No companion has been confirmed.
+
 ## A timing prediction across three decades
 
 **OGLE-LMC-ECL-20642** shows a 5.75-year cycle in eclipse times. Older photometry predicts the later shifts with a median absolute error of 2.3 minutes. The fitted cycle beats two simpler clocks in 23 of 26 additional TESS sectors. If light travel time explains the shifts, the velocity of the eclipsing pair should rise by about 40 km/s from January 2027 to January 2030. The system is known. The cause and publication history of the modulation require review.

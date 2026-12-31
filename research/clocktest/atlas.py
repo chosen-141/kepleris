@@ -25,5 +25,8 @@ for n in ['20642','05057','02828']:
     z=c[c.name.str.endswith(n)][['day','phase']]
     records.append([v['T'],*[v[k]*v.P*1440 for k in ['const','slope','cos','sin']],[[int(round(t)),round(y*v.P*1440,3)]for t,y in [*m.values,*z.values]]])
 block=block.replace('<div class="links">',Path('ribbon.html').read_text().replace('@@long@@',json.dumps(records))+'<div class="links">')
+ph=pd.read_csv('phase_plot.csv')
+pts=[[int('LMC' in r.name),r.harmonic,r.sector,round(r.predicted_min,2),round(r.measured_min,2)]for r in ph.itertuples()]
+block=block.replace('<div id="orbitTest"',Path('comparison.html').read_text().replace('@@phase@@',json.dumps(pts))+'<div id="orbitTest"')
 s=s.replace('<main>\n','<main>\n'+block)
 p.write_text(s)

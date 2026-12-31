@@ -1,0 +1,33 @@
+<div id="phaseCheck" style="border-top:1px solid #345;padding-top:24px">
+<div class="overline">NEW TEST &nbsp; / &nbsp; TESS PHOTOMETRY</div>
+<h2 style="margin:12px 0">Do the eclipse shifts match?</h2>
+<p class="intro">An OGLE clock predicts the timing shifts in each TESS sector. The two harmonics measure the pattern twice and four times per orbit using the same images. A point on the diagonal matches the prediction.</p>
+<div class="split"><div>
+<label for="phaseName">Target</label><select id="phaseName"><option>SMC-03437</option><option>LMC-20642</option></select>
+<label for="phaseH">Harmonic</label><select id="phaseH"><option>2</option><option>4</option></select>
+<div class="hint">Measured scale relative to prediction</div><output id="phaseScale"></output>
+<div class="hint">1.00 means equal amplitude. Each series has its own linear trend removed.</div>
+</div><div>
+<div class="bar">Timing shift in minutes · OGLE across, TESS up</div>
+<svg role="group" aria-label="Predicted and measured timing by sector" id="phaseDots"></svg>
+<div class="season" id="phaseInfo" aria-live="polite"></div></div></div>
+<p class="hint">A shared timing pattern can have several causes. Only four observing years contribute to SMC-03437 and six to LMC-20642. The sectors are correlated.</p>
+<a style="color:#92e5d3" href="https://github.com/chosen-141/kepleris/blob/main/REVIEW.md">Read the new tests and limitations ↗</a>
+</div>
+<script>
+(()=>{
+const data=@@phase@@,g=id=>document.getElementById(id),s=g('phaseDots'),a=g('phaseName'),b=g('phaseH');
+function draw(){
+const rows=data.filter(r=>r[0]===a.selectedIndex&&r[1]===+b.value),l=a.selectedIndex?50:20;
+const x=v=>175+v*130/l,y=v=>150-v*130/l;
+let html='<path d="M45 280L305 20" stroke="#f7b985"/>';
+for(const v of [-l,-l/2,0,l/2,l])html+='<path stroke="#365061" d="M45 '+y(v)+'h260M'+x(v)+' 20v260"/><g fill="#bed1dd" text-anchor="middle" font-size="11"><text x="'+x(v)+'" y="298">'+v+'</text><text x="26" y="'+(y(v)+4)+'">'+v+'</text></g>';
+s.setAttribute('viewBox','0 0 350 308');s.style.maxHeight='360px';
+s.innerHTML=html+rows.map(r=>'<circle tabindex="0" r="4.6" fill="#80deca" cx="'+x(r[3])+'" cy="'+y(r[4])+'" aria-label="Sector '+r[2]+'"/>').join('');
+g('phaseScale').textContent=(rows.reduce((v,r)=>v+r[3]*r[4],0)/rows.reduce((v,r)=>v+r[3]**2,0)).toFixed(2);
+s.querySelectorAll('circle').forEach((e,i)=>{const r=rows[i];e.onfocus=e.onmouseenter=e.onclick=()=>g('phaseInfo').textContent='Sector '+r[2]+' · '+r[3]+' min predicted · '+r[4]+' min measured'});
+s.querySelector('circle').onfocus()
+}
+a.onchange=b.onchange=draw;draw()
+})();
+</script>

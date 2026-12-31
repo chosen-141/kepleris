@@ -29,3 +29,15 @@ While reconstructing the ephemeris in [Hong et al. 2024](https://doi.org/10.3847
 This is a known eclipsing binary, OGLE-LMC-ECL-05057, at RA 75.217542°, Dec −68.205750°. I would welcome an independent pixel check of TESS sector 66. The period is about 1.04216 days. An AI reduction found a displaced maximum for one half of the phased light curve, although the full curve usually peaks near the catalogue position. Could another variable or a residual image defect explain this?
 
 Please check each eclipse separately with neighbouring pixels and with another sector. This is a question for a discussion area that accepts known binaries. There is no planet claim. The [image fits](centers.csv) and [extraction details](README.md) are available for comparison.
+
+## For a spectroscopist working on the Small Magellanic Cloud
+
+**Subject — Can existing spectra test the timing cycle of OGLE-SMC-ECL-03437?**
+
+Could you advise whether spectra or a previous timing solution are available for Gaia DR3 4689067276019771392, at RA 14.125333°, Dec −72.048833°? This known eclipsing binary has a 0.699-day orbit and G ≈ 16.54.
+
+An AI analysis for KEPLERIS found a roughly 596-day timing modulation in OGLE data. The fixed cycle improved predictions over steady and quadratic timing in eight usable TESS sectors covering four observing years. The second and fourth harmonics in TESS both show timing shifts close to the predicted amplitude. The Gaia catalogue period comparison is inconclusive.
+
+If light travel time causes the shifts, the pair’s systemic velocity should increase by roughly 65–76 km/s between mid-January and mid-October 2027 across the models examined. The dates were selected for a large predicted difference. Could observations of both stars across the inner orbit test this? Any guidance on earlier identifications, spectra or sources of timing bias would be appreciated. This analysis awaits independent review.
+
+[Results and tests](https://github.com/chosen-141/kepleris/blob/main/REVIEW.md) · [Illustrative dates](quick_windows.csv)
