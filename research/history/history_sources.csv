@@ -1,0 +1,17 @@
+file,type,bytes,sha256,url
+m206.gz,download,9919287,48309d97e68e10fa5097725dfed1e349f502f4864f50c72493080e192783129e,https://macho.nci.org.au/macho_stars/DumpStar_206.txt.gz
+m212.gz,download,13782591,0335a79a8f8d6372b17ac968dee92cceb661db362b8b3ae242017615325d45cc,https://macho.nci.org.au/macho_stars/DumpStar_212.txt.gz
+m3.gz,download,8482145,eeef56bd6a4b14a749bbbf2a07ed70a3ae3d4be686abe47e123eb883cd427892,https://macho.nci.org.au/macho_stars/DumpStar_3.txt.gz
+m23.gz,download,7132992,d9f0585a7a9971f4afe2ae9c4a532738204b4d686f44cb602d06144c1957e9d9,https://macho.nci.org.au/macho_stars/DumpStar_23.txt.gz
+macho,download,3983,26f5d8b16c6dcd3e7ccc364126138b0c1a4ac9ace3360d92c178bb214b78a211,https://macho.nci.org.au/
+mf,download,11165,2072001b351e5a84d35f219bd473f756af2834859ed7d1033e04313fd1516f69,https://macho.nci.org.au/Macho_fields.html
+mt,download,84793,797dc8f1635376e2185725a35602d2dead8f114fe26c297a73ab3a69d1b9f10f,https://machotap.asvo.nci.org.au/ncitap/tap/tables
+sctable,download,228481,51cbc91debdea2220f48341e268c1d7bb771e642f0679cbe55468366f3fd7ea2,https://www.astrouw.edu.pl/ogle/ogle2/var_stars/smc/ecl/E.table
+scread,download,3926,54d7465b18abd02cea32a3df9b72e68406a340805e6e8baf3451013bfc0c82ae,https://www.astrouw.edu.pl/ogle/ogle2/var_stars/smc/ecl/README
+Idia.dat,download,10442,6b5c59891c5efeabdacb886f8863a8023a56290d54580f75eff4a0d4bcfd6daa,https://www.astrouw.edu.pl/ogle/ogle2/var_stars/smc/ecl/smc_sc6/phot/Idia/OGLE005228.46-731846.7.dat
+I.dat.gz,download,2731,5d4c9c32063e73fba0745f1ae8064a12c30010f35920ecdf98495e189d938273,https://www.astrouw.edu.pl/ogle/ogle2/var_stars/smc/ecl/smc_sc6/phot/I/OGLE005228.46-731846.7.dat.gz
+B.dat.gz,download,279,f1004f7c593251a6f686edf0950a11bf3dbbad74e63fe1fab0d44b1695939ac5,https://www.astrouw.edu.pl/ogle/ogle2/var_stars/smc/ecl/smc_sc6/phot/B/OGLE005228.46-731846.7.dat.gz
+V.dat.gz,download,429,5be340405000489076b96f8acbf969e9478873f9baff66456766572e4f716f78,https://www.astrouw.edu.pl/ogle/ogle2/var_stars/smc/ecl/smc_sc6/phot/V/OGLE005228.46-731846.7.dat.gz
+23.4150.200.txt,selected raw rows,75077,37beab6c22f16da5e801aa13fb12a136965c1ec7f58c42413d0fc2b51dbad786,https://macho.nci.org.au/macho_photometry/F_23/F_23.4150.gz
+3.6849.373.txt,selected raw rows,144953,ca85edea4690fbd14de067f217c725f0c531a78156d26a75481d383a457da7d3,https://macho.nci.org.au/macho_photometry/F_3/F_3.6849.gz
+212.16132.4864.txt,selected raw rows,169623,bd7e7b2462287bb6aec8d6557286278cc5b56ef7f7a115c54aefc653b95b8a80,https://macho.nci.org.au/macho_photometry/F_212/F_212.16132.gz
