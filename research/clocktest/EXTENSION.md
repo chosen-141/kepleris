@@ -1,0 +1,7 @@
+## Additional checks after the initial benchmark
+
+The published classifications, available dates, earlier KEPLERIS results (including BLG-280041) and preliminary Hajdu scores are known. These are exploratory, with selections recorded before scoring the additional panels.
+
+1. Hong et al. 2022 Table 3. Reconstruct a sinusoid at the reported outer period using OGLE III and IV through day 7400, with a common linear ephemeris. Compare with straight and parabolic trends on days ≥8800. Require 8 calibration seasons, 2 later seasons. This tests duration, with new fits to the amplitude and phase. Count median absolute errors per star.
+2. Hong et al. 2024 Tables 4 and 5. Test **all 32** already identified as potential merger systems. Use reported times less their O−C as the reference. Recover the quadratic by regression, add the predicted light delay for the Table 5 group using the printed elements and check the reconstruction against the authors' O−C3. Use only pre-7400 OGLE-IV for a photometric template. Report signed residuals at days ≥9600, explicitly later than all 1,536 published timings. Compare also to a clock continuing at the instantaneous period of the quadratic at day 9400. Look for exceptions, alternate epochs and coherent departures between eclipses. A successful prediction does not establish a merger, and a failure does not imply accelerated decay.
+3. The high-order Fourier measurements, field bootstrap, phase controls, additional passbands and all detail on 200302 beyond PLAN.md are diagnostic. They do not define new detection thresholds.
