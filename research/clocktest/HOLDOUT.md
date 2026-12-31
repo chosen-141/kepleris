@@ -1,0 +1,5 @@
+## Follow-up on two Cloud binaries
+
+LMC-20642 and LMC-05057 were selected after examining OGLE transfer, MACHO and a subset of TESS results. No TESS sector absent from the first sample has been used for this comparison here. This is a sequential prediction check, not a blinded discovery survey. The extra sectors overlap in calendar time with earlier data.
+
+Freeze the three I-band timing fits in cloud_models.csv. For both stars request every TESS sector not in the initial twelve per target (including failed extractions in those twelve). Keep the central Gaussian aperture as primary. The comparison uses the signed correlation with predicted flux loss, bigger is better. Report per-star number of wins against the linear and quadratic fits and median difference. Report the other three reductions and offsets from the free phase fit as checks. Include all valid extracted sectors. No new phase, period or sign is fitted in the correlation test. Shared sectors and systematics preclude interpreting wins as independent trials.

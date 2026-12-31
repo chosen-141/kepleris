@@ -1,0 +1,12 @@
+name,file,url,size,hash,status
+OGLE-LMC-ECL-05057,24.3338.31.txt,https://macho.nci.org.au/macho_photometry/F_24/F_24.3338.gz,68498,a134a3e9f77e6fa679d8b4eb99e6e6e51cc2dcd1102d9e2f4f53248979c88648,ok
+OGLE-LMC-ECL-09126,2.4904.441.txt,https://macho.nci.org.au/macho_photometry/F_2/F_2.4904.gz,181550,ff1349c693679ee566f845d8f42ebf35d3a62573a9ceaa0c1c8267ef9b92c7c5,ok
+OGLE-LMC-ECL-11658,78.5859.237.txt,https://macho.nci.org.au/macho_photometry/F_78/F_78.5859.gz,261074,d44a92f86a4d53017bec5e0cec7e948faee8891405ae0dc25f1373927018f0fe,ok
+OGLE-LMC-ECL-13239,78.6585.345.txt,https://macho.nci.org.au/macho_photometry/F_78/F_78.6585.gz,265233,57c32c402c9b7519f84267061baf5c8ad1ebb4f02a09dea1be1831fdb3fdec15,ok
+OGLE-LMC-ECL-15444,77.7433.283.txt,https://macho.nci.org.au/macho_photometry/F_77/F_77.7433.gz,271220,1af0e347265951c71b0d9529a0b812a81e83ea80708b24bb97ce39aaf8fc95c7,ok
+OGLE-LMC-ECL-17823,82.8161.14.txt,https://macho.nci.org.au/macho_photometry/F_82/F_82.8161.gz,149608,b975603d819b693227eb632d017676d4a7fd91db72f2df38b9e00e64a88ee6e9,ok
+OGLE-LMC-ECL-20642,81.9126.80.txt,https://macho.nci.org.au/macho_photometry/F_81/F_81.9126.gz,152501,2b193b2e4d6d35d58c672dfc355534ac74b8903b899cb0e0721f5a2ec30c65a7,ok
+OGLE-SMC-ECL-01775,01775Idia.dat,https://www.astrouw.edu.pl/ogle/ogle2/var_stars/smc/ecl/smc_sc5/phot/Idia/OGLE004959.15-725720.5.dat,9984,77fe2a85f2238837cd92eb624650fe2d0c7425aea23dc1832f121302c0ad089b,ok
+OGLE-SMC-ECL-01775,01775I.dat.gz,https://www.astrouw.edu.pl/ogle/ogle2/var_stars/smc/ecl/smc_sc5/phot/I/OGLE004959.15-725720.5.dat.gz,2817,028144eb2e70fc81b0ed1eb5f6d0009c9b474d4351f12c0cc71bafef933be7b9,ok
+OGLE-SMC-ECL-01775,01775B.dat.gz,https://www.astrouw.edu.pl/ogle/ogle2/var_stars/smc/ecl/smc_sc5/phot/B/OGLE004959.15-725720.5.dat.gz,311,95a3633d883b5c620068d9f8aa3ecd4a94098451b4ca0958e99524fe68a89e42,ok
+OGLE-SMC-ECL-01775,01775V.dat.gz,https://www.astrouw.edu.pl/ogle/ogle2/var_stars/smc/ecl/smc_sc5/phot/V/OGLE004959.15-725720.5.dat.gz,474,7c70f8492e0239d3ad27872b54498c3042ba97084202c916ec4fdd565de44d08,ok
