@@ -1,0 +1,11 @@
+key,url,status,bytes,sha256
+005881_gaia_followup,https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=164.63467+-60.730389&-c.rs=23&-out.max=100&-sort=_r&-out.add=_r,404,0,
+005881_vsx_followup,https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=164.63467+-60.730389&-c.rs=23&-out.max=100&-sort=_r&-out.add=_r,404,0,
+005881_gaiaeb_followup,https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=I%2F358%2Fveb&-c=164.63467+-60.730389&-c.rs=23&-out.max=100&-sort=_r&-out.add=_r,404,0,
+005881_tic_followup,https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=IV%2F39%2Ftic82&-c=164.63467+-60.730389&-c.rs=23&-out.max=100&-sort=_r&-out.add=_r,404,0,
+005881_viztap,https://tapvizier.cds.unistra.fr/TAPVizieR/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+150+Source%2CRA_ICRS%2CDE_ICRS%2CGmag+FROM+%22I%2F355%2Fgaiadr3%22+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2CRA_ICRS%2CDE_ICRS%29%2CCIRCLE%28%27ICRS%27%2C164.63467%2C-60.730389%2C0.006%29%29,503,0,
+001749_gaia_followup,https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=160.95058+-63.026167&-c.rs=23&-out.max=100&-sort=_r&-out.add=_r,404,0,
+001749_vsx_followup,https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=160.95058+-63.026167&-c.rs=23&-out.max=100&-sort=_r&-out.add=_r,404,0,
+001749_gaiaeb_followup,https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=I%2F358%2Fveb&-c=160.95058+-63.026167&-c.rs=23&-out.max=100&-sort=_r&-out.add=_r,404,0,
+001749_tic_followup,https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=IV%2F39%2Ftic82&-c=160.95058+-63.026167&-c.rs=23&-out.max=100&-sort=_r&-out.add=_r,404,0,
+001749_viztap,https://tapvizier.cds.unistra.fr/TAPVizieR/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+150+Source%2CRA_ICRS%2CDE_ICRS%2CGmag+FROM+%22I%2F355%2Fgaiadr3%22+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2CRA_ICRS%2CDE_ICRS%29%2CCIRCLE%28%27ICRS%27%2C160.95058%2C-63.026167%2C0.006%29%29,503,0,

@@ -23,7 +23,7 @@ def run():
         assert len(q['points'])==len(z)>2
         assert np.allclose(np.array(q['points'],object)[:,2].astype(float),100*z.gap,atol=.0001)
         assert len(q['curve'][0][1])==128
-    for name in ['turns','two','prediction','exercise']:
+    for name in ['turns','two','prediction','exercise','reversal']:
         ElementTree.parse(name+'.svg')
     forecast=read('forecast')
     assert len(forecast)==24

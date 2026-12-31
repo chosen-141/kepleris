@@ -2,7 +2,7 @@
 
 **KEPLERIS research note · archival analysis · preliminary**
 
-[Interactive atlas](https://chosen-141.github.io/kepleris/#crosscheck) · [46 field records](research/next/FIELDS.md) · [Catalogue CSV](research/next/catalog.csv) · [JSON](research/next/catalog.json) · [Reproduction](research/next/README.md) · [Independent exercises](research/next/LAB.md)
+[Interactive atlas](https://chosen-141.github.io/kepleris/#crosscheck) · [46 field records](research/next/FIELDS.md) · [81-field catalogue](research/next/all_fields.csv) · [JSON](research/next/all_fields.json) · [Reproduction](research/next/README.md) · [Independent exercises](research/next/LAB.md)
 
 **Two systems merit specialist review.** In OGLE-BLG-ECL-116892 the interval from the first to the second eclipse shortened from 22.74 to 18.51 hours. The second eclipse now falls before the midpoint of an orbit. In OGLE-SMC-ECL-04686 the measurements favor an apsidal period near 47 years, substantially longer than the published central estimate of 29.8 years. Both are known binaries. Publication priority remains open. We found **zero confirmed new planets, zero compelling new planetary candidates and zero independently confirmed new discoveries** in this extension.
 
@@ -69,6 +69,8 @@ For 02454 and 05247, [Hong et al. 2016](https://doi.org/10.1093/mnras/stw955) gi
 
 Both OGLE phases and eight usable TESS sectors exhibit a 2.12641 cycle/day signal after subtracting the main orbit. The two-frequency fold at 0.94055 days has alternating depths. This is a possible doubled period, not an established second orbit. The main and residual centres agree within TESS resolution. Gaia DR3 5241466285787840000 lies approximately 0.14 arcseconds from the catalogue position and has RUWE 5.95. A poor astrometric fit alone cannot identify a companion. Check for pulsation, rotation and unresolved stars with high-resolution imaging and spectroscopy.
 
+**A test of the alternating depths.** We used OGLE alone to estimate the phase of the weaker 0.940551-day component and checked for a component in that direction in TESS. In seven of eight sectors its projection exceeds four local errors with both two-day and five-day noise groups. The seven phase offsets are within 0.052 cycles of the OGLE phase. Sector 11 is inconclusive. The weaker component and the main binary have fitted light centres about 0.66 arcseconds apart, less than the positional uncertainty. This strengthens the case for a repeated waveform. Physical association remains open. Target choice followed earlier TESS inspection. [Measurements and known comparison](research/next/octave.csv) · [Three frequency maps](research/next/halfmap.csv).
+
 ### 8. A recovery that looked novel under a different ID
 
 The second period of GD-000259 agrees with 0.6449106 days listed by [Zasche et al. 2019](https://arxiv.org/abs/1910.07108) as GD-ECL-00259, citing Pietrukowicz et al. 2013. The modern remarks field alone misses this history. Seven TESS sectors recover the extra signal. A Gaia neighbour is only 1.06 arcseconds away. The primary shifts in phase when folded at one catalogue period. For GD-005656 our simple alias ranking did not recover the listed second period. [Literature comparisons](research/next/known.csv) · [Spatial fits](research/next/diskmap.csv) · [Gaia neighbours](research/next/gaiafield.csv).
@@ -90,6 +92,28 @@ TESS sectors 74, 75 and 80 place transits within about five minutes of an existi
 * All **256 model-conditional injection trials** recovered the nearer of two specified apsidal rates. Both starting solutions were given to the optimizer. This checks separation for four selected systems under the assumed model. It cannot calibrate the probability that an arbitrary detection is real. We also ran 180,000 grid resamples and 121 geometry fits with block omissions and other controls. [Audit](research/next/audit.json) · [Recovery](research/next/recovery.csv) · [Model sensitivity](research/next/robustness.csv).
 * The [literature audit](research/priority/README.md) found 342 solutions for 328 systems, including 23 of 68 in the earlier rotation list. Some individual catalogue requests failed. The absence of a match establishes no priority. Selection is retrospective, even where data after a cutoff were omitted from a fit.
 * Additional cautions include GD-004520's forecast failure, only noisy evidence for a changing second pair in LMC-06746, zero survivors of the stricter bulge II–III screen and no secure disappearance among the raw amplitude rankings. The [previous report](ACCELERATIONS.md) records the Kepler-100 detector artifact and unresolved Kepler-192 signal.
+
+## Separate test on 35 more disk fields
+
+We [recorded the scoring rules on GitHub](https://github.com/chosen-141/kepleris/commit/835534f8a6259bb1b0a4da96bb7b7170645e98fd) before requesting new TESS data for ranks 17–51. This second sample adds 211 cutouts, 197 usable, across 35 distinct fields. The **combined total is 630 TESS cutouts across 81 fields, with 590 retained**. Selection used OGLE and the test used archival TESS data. The two surveys can overlap in date.
+
+All 35 had enough points in the last time window. Ten failed the local timing criteria. Among the remaining 25, extending the OGLE trend had median absolute error **0.00499 cycles** compared with **0.01503** for holding the last gap fixed. Yet the trend won only **13 of 25** head-to-head comparisons (two-sided sign test p = 1.00). The two medians can differ even when the win count is balanced. One should not expect a straight line to win reliably for individual systems.
+
+In the secondary checks the trend was closer in 18/23 early and 15/17 middle windows. For 16/20 systems with usable early and late TESS data, the direction of motion matched OGLE (nominal p = 0.0118). That direction count changes to 14/19 with a different aperture. The tests share stars, some fields share sectors and we tried several variants. These are conditional comparisons, with no survey-wide discovery significance.
+
+[Protocol](research/next/HOLDOUT.md) · [Results including alternate reductions](research/next/reserved_results.csv) · [All paired errors](research/next/reserved_pairs.csv) · [Additional 35 field records](research/next/reserved_catalog.csv)
+
+![Paired errors in 25 fields and a post-selection investigation of the largest error](research/next/reversal.svg)
+
+### A third follow-up target from the biggest miss
+
+**OGLE-GD-ECL-005881** has a 1.8191424-day orbit. The two OGLE estimates increased from 0.5218 to 0.5897 cycles. Extrapolation predicted 0.64094. The actual late TESS gap was **0.50893 ± 0.00308**, a 5.76-hour forecast miss. Within TESS alone the gap shrank from 0.58101 ± 0.00267 to 0.50893, or **3.15 hours in about 6.4 years**. Four reductions give decreases of 0.0718 to 0.0748 cycles after rounding. The middle group failed the primary depth threshold. Four of seven individual sectors pass, including sectors 10, 11, 63 and 99. The two minima move in opposite directions.
+
+A geometric fit to all 1,816 OGLE I measurements gives a trial apsidal period of 42.3 years and gap 0.50824 near day 10948. That fit also predicts 0.6008 for sector 10, too high relative to 0.5814 ± 0.0024. Fitting only the earlier 1,788 points gives 37.9 years and a late prediction of 0.4686. Removing one late point at a time barely changes the full fit. Removing the 27 points in days 10000–10499 changes the forecast to 0.4688. This is a **post-selection investigation**. Neither period is secure. All block deletions predict a gap below 0.475 by day 11700, a testable model prediction.
+
+The two TESS difference-image centres lie 0.89 and 2.35 arcseconds from the catalogue position. The secondary's eastward jackknife scatter is 5.9 arcseconds. Gaia DR3 lists sources at 0.15 and 0.90 arcseconds and another variable at 4.16 arcseconds. TESS cannot isolate these sources. Obtain resolved photometry through both eclipses before interpreting the signal as orbital evolution. Prior publication of this behaviour remains unresolved.
+
+[Seven sector fits](research/next/reversal_tess.csv) · [Geometric models](research/next/reversal_models.csv) · [36 omission tests](research/next/influence.csv) · [Position fits](research/next/reserved_positions.csv) · [Gaia neighbours](research/next/reserved_gaia.csv)
 
 ## What would settle the two strongest cases?
 

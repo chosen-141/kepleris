@@ -4,7 +4,9 @@
 
 **One binary’s second eclipse moved 4.22 hours closer to its first.** In another, SMC-04686, TESS supports an apsidal period near 47 years. Both are known systems. No new planet or previously unknown system is confirmed.
 
-[Research note and ten findings](NEXT.md) · [Explore 14 systems](https://chosen-141.github.io/kepleris/#crosscheck) · [46 field records](research/next/FIELDS.md) · [Methods](research/next/README.md) · [Independent workbook](research/next/LAB.md) · [Retest in Colab](https://colab.research.google.com/github/chosen-141/kepleris/blob/main/notebooks/retest.ipynb)
+[Research note and ten findings](NEXT.md) · [Explore 14 systems](https://chosen-141.github.io/kepleris/#crosscheck) · [81-field catalogue](research/next/all_fields.csv) · [46 initial dossiers](research/next/FIELDS.md) · [Methods](research/next/README.md) · [Independent workbook](research/next/LAB.md) · [Retest in Colab](https://colab.research.google.com/github/chosen-141/kepleris/blob/main/notebooks/retest.ipynb)
+
+**Additional 35-field check.** The trend prediction won 13 of 25 paired tests. The largest miss, OGLE-GD-ECL-005881, showed a 3.15-hour decrease between TESS epochs. It is a crowded field. [Review the test and its limits](NEXT.md#separate-test-on-35-more-disk-fields).
 
 ![Two prediction tests](research/next/prediction.svg)
 
