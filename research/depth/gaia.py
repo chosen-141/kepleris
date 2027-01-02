@@ -20,7 +20,7 @@ def fetch(sid):
                 "https://gea.esac.esa.int/data-server/data?" + urlencode(args),
                 timeout=25,
             )
-            if r.ok and len(r.content) > 200:
+            if r.ok and b"source_id" in r.content[:180]:
                 path.write_bytes(r.content)
         except requests.RequestException:
             pass
@@ -51,7 +51,7 @@ if __name__ == "__main__":
 def batch():
     catalog_data = pd.read_csv("crowding.csv", dtype={"sourceID": str})
     ids = catalog_data[catalog_data.flag == "VARIABLE"].sourceID.to_list()
-    for k in range(0, len(ids), 10):
+    for k in reversed(range(0, len(ids), 10)):
         sids = ids[k : k + 10]
         args = dict(
             ID=",".join("Gaia DR3 " + s for s in sids),
@@ -64,10 +64,23 @@ def batch():
         try:
             r = requests.get(
                 "https://gea.esac.esa.int/data-server/data?" + urlencode(args),
-                timeout=70,
+                timeout=30,
             )
             print(k, r.status_code, len(r.content), r.content[:80], flush=True)
-            if r.ok and b"source_id" in r.content[:180]:
+            if r.ok and r.content.startswith(b"PK"):
+                with zipfile.ZipFile(io.BytesIO(r.content)) as z:
+                    for entry in z.namelist():
+                        data = z.read(entry)
+                        if b"source_id" not in data[:180]:
+                            continue
+                        sid = str(
+                            pd.read_csv(
+                                io.BytesIO(data), dtype={"source_id": str}
+                            ).source_id.iloc[0]
+                        )
+                        if sid in sids:
+                            (C / (sid + "-gaiaDepth")).write_bytes(data)
+            elif r.ok and b"source_id" in r.content[:180]:
                 table = pd.read_csv(
                     io.BytesIO(r.content), dtype={"source_id": str}, comment="#"
                 )

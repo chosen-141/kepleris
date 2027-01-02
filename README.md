@@ -1,5 +1,7 @@
 # KEPLERIS
 
+[Changing eclipse depths in 47 Magellanic binaries](research/depth/README.md) · [Interactive explorer](https://chosen-141.github.io/kepleris/depth.html)
+
 [New TESS and Kepler results](REVIEW.md) · [Explore the independent timing measurements](https://chosen-141.github.io/kepleris/#phaseCheck)
 
 The 596-day cycle for SMC-03437 predicts all eight usable TESS sectors better than steady or quadratic timing. Direct brightness fits broaden the conditional January to October 2027 velocity forecast to roughly +65 to +76 km/s across methods. No companion has been confirmed.

@@ -9,7 +9,7 @@ def read(k):
 
 d = read("targets")
 assert len(d) == d.name.nunique() == 47 and sum(d.known) == 12
-assert set(d.name) == set(read("refits.csv".split(".")[0]).query("selected").name)
+assert set(d.name) == set(read("refits").query("selected").name)
 v = read("validation")
 assert not v.duplicated(["name", "band"]).any() and len(v) == 94
 assert len(v.query('band=="4V" and not known and strict')) == 12
@@ -36,4 +36,13 @@ assert g.n.sum() == sum(a[a.error >= 0.10].groupby("name").size().loc[g.name]) -
     read("space").query("error>=.1").groupby("name").size().loc[g.name]
 )
 assert read("crowding").name.nunique() == 47
+assert set(e.name) == set(d.name)
+assert read("prior")["query"].nunique() == 59
+assert len(read("history")) == 33
+assert read("tails").query("name in @e.name").name.nunique() == 47
+deltas = read("cadence")
+strong = deltas[
+    (abs(deltas.slope) > 2 * deltas.err) & (abs(deltas.aperture) > 2 * deltas.apErr)
+]
+assert set(strong.name.str[-5:]) == {"29543", "06409", "03096"}
 print("Release checks passed")
