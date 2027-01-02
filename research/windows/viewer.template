@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KEPLERIS · Three dips, 1,007 days apart?</title>
+<style>
+*{box-sizing:border-box}body{background:#0b1720;color:#eaf3f6;max-width:1050px;margin:auto;padding:32px 5% 90px;font:16px/1.55 system-ui}nav{display:flex;flex-wrap:wrap;justify-content:space-between;border-bottom:1px solid #345161;padding-bottom:16px}a{color:#77dec5;text-underline-offset:4px}nav a{text-decoration:none}h1{letter-spacing:-.047em;line-height:1.06;font-size:clamp(36px,6vw,67px);margin:14px 0 20px}h2{font-size:24px;line-height:1.24;margin:0 0 13px}p{color:#c4d3df;max-width:76ch}header{padding:40px 0 18px}.kicker{color:#78d4c3;letter-spacing:2px;font:600 13px monospace}.row{display:grid;grid-template-columns:1fr 1fr;gap:6%}section,article{border-top:1px solid #385060;padding:28px 0;min-width:0}figure{margin:0}svg{display:block;width:100%;overflow:visible}figcaption,small{font-size:14px;color:#c2d3de}select,button{font:inherit;background:#142839;border:1px solid #496c83;color:white;padding:9px;max-width:100%;border-radius:3px}button{cursor:pointer;margin:5px 0}#metric{margin:16px 0;font-size:16px;font-variant-numeric:tabular-nums}.cool{color:#70dcca}.warm{color:#ffba6d}.key{font-size:14px;display:flex;gap:16px;margin:10px 0 4px}footer{border-top:1px solid #345161;padding-top:22px}strong{color:#f1f9fa} @media(max-width:760px){.row{display:block}nav{font-size:14px}}
+</style>
+<nav><a href="./">KEPLERIS</a><a href="depth.html">Earlier study</a><a href="https://github.com/chosen-141/kepleris/tree/main/research/windows">Methods &amp; data</a></nav>
+<header><div class="kicker">OGLE-LMC-ECL-08817 · TIC 40344898</div><h1>Three dips, 1,007 days apart?</h1>
+<p>In March 2024, OGLE saw a three-night dip at the position of a known binary in the Large Magellanic Cloud. Two earlier declines in NASA’s TESS images line up with it. One older observation challenges a simple repeating eclipse.</p></header>
+<section><h2>What the two telescopes saw</h2>
+<div style="overflow:auto;border-radius:10px;background:white">SPACING_GRAPHIC</div>
+<p>Each panel is centered on a trial date, separated by 1,007.29 days. The gray bands mark missing TESS data. Compare the timing of the declines. The two instruments measure brightness on different scales.</p>
+<p>Fitting the two TESS declines separately places the next decline about 81 minutes from the OGLE fit. OGLE helped select the dates. Both TESS dips run into spacecraft gaps, and an observation in November 2004 was near normal brightness just 1.5 hours from the extrapolated center.</p>
+<p>In relative flux, the March decline took about 8 hours. The earlier two took about 19–20 hours in the reference fit. The proposed spacing puts another test window around 14 December 2026. The series here end before that date.</p><p><a href="https://github.com/chosen-141/kepleris/blob/main/research/windows/FOLLOWUP.md">Read the observing brief and historical test →</a></p>
+<p><strong>Verdict</strong> · A possible recurrence worth checking. The source, period and physical cause remain open. No new companion has been confirmed.</p></section>
+<div class="row">
+<article><h2>Three nights in March 2024</h2>
+<div class="key"><span class="cool">● OGLE I</span><span class="warm">◆ OGLE V</span></div>
+<figure><div id="event"></div><figcaption>Higher points mean greater dimming. OGLE recorded 37 I-band measurements over the three nights. The plot groups adjacent measurements. The gaps are daylight or missing coverage.</figcaption></figure></article>
+<article><h2>A shorter dip in April 2023</h2>
+<div class="key"><span class="cool">● TESS weighted</span><span class="warm">◆ Aperture</span></div>
+<figure><div id="dip"></div><figcaption>OGLE caught a recovery during the shaded interval. TESS shows a dip after modeling 19 nearby sources. Its strength changes with the background correction. A link between the events remains speculative.</figcaption></figure></article>
+</div>
+<section><h2>Did the earlier trends repeat?</h2>
+<p>We tested ten systems using 217 additional TESS observations, each spanning a sector. All ten trends repeated in the simple fit. Seven survived both an exposure adjustment and the removal of any single sector in both reductions.</p>
+<label for="star">Select a binary</label><br><select id="star"></select> <button id="next">Next</button>
+<div id="metric" aria-live="polite"></div>
+<div class="key"><span class="cool">● Weighted</span><span class="warm">◆ Aperture</span></div>
+<figure><div id="trends"></div><figcaption>Each point is a new sector measurement at the phase predicted by OGLE. Larger values mean stronger eclipses. The slope estimate uses the weighted measurements. The adjusted fit allows a separate offset per exposure mode.</figcaption></figure>
+<p id="sensitivity"></p></section>
+<section><h2>Why the ten trends still need follow-up</h2><p>Near-simultaneous observations can share instrumental errors. We shuffled observing dates together across all ten systems. With three exposure groups, 22 of 100,000 comparisons including the observed data matched or exceeded the observed strength. Splitting the most recent observations into two campaigns raised that count to 4,720. No individual system passed the stricter campaign test after accounting for all ten searches.</p></section>
+<footer><a href="https://github.com/chosen-141/kepleris/blob/main/research/windows/README.md">Evidence and uncertainties</a><p>Ritvik Nayak · KEPLERIS · OGLE, NASA TESS / MAST and ESA Gaia<br>Analysis and code generated by AI for this project. No new companion has been confirmed.</p></footer>
+<script>
+const data=PAYLOAD,el=id=>document.getElementById(id),sel=el('star');
+for(let s of data.stars)sel.add(new Option(s.name));
+sel.selectedIndex=data.stars.findIndex(s=>s.name.endsWith('32192'));
+function chart(id,pts,x0,x1,dx,unit,time,shade){
+ let box=el(id),w=Math.max(275,box.clientWidth),h=278,left=44,right=w-21;
+ let lo=Math.min(0,...pts.map(p=>p[1]-p[2])),hi=Math.max(...pts.map(p=>p[1]+p[2]));
+ let X=a=>left+(a-x0)/(x1-x0)*(right-left), Y=a=>211-175*(a-lo)/(hi-lo);
+ let svg='<svg role="img" aria-label="'+unit+' by '+time+'" viewBox="0 0 '+w+' '+h+'"><g fill="#bbceda" font-size="12"><text x="0" y="14">'+unit+'</text>';
+ if(shade)svg+='<rect x="'+X(-.522)+'" y="30" width="'+(X(1.22)-X(-.522))+'" height="186" fill="#50938e" opacity=".23"/>';
+ for(let j=0;j<=4;j++){let z=lo+(hi-lo)*j/4,y=Y(z);svg+='<path d="M'+left+' '+y+' H'+right+'" stroke="#345061"/><text x="37" text-anchor="end" y="'+(y+4)+'">'+z.toFixed(1)+'</text>'}
+ for(let j=x0;j<=x1;j+=dx)svg+='<text x="'+X(j)+'" y="234" text-anchor="middle">'+j+'</text>';
+ svg+='<text x="'+w/2+'" y="260" text-anchor="middle">'+time+'</text>';
+ for(let [u,v,e,k,label] of pts){if(u<x0||u>x1)continue;let x=X(u),y=Y(v),c=k?'#ffba6d':'#70dcca';
+ svg+='<g fill="'+c+'"><title>'+label+' · '+v.toFixed(2)+'</title><path stroke="'+c+'" d="M'+x+' '+Y(v-e)+'V'+Y(v+e)+'"/>'+(k?'<path d="M'+x+' '+(y-4)+'l4 4 -4 4 -4 -4Z"/>':'<circle cx="'+x+'" cy="'+y+'" r="3.1"/>')+'</g>'}
+ box.innerHTML=svg+'</g></svg>'
+}
+function render(){
+ let a=data.stars[sel.selectedIndex];
+ chart('event',[data.main,data.other].flatMap((g,i)=>g.map(([t,x,e])=>[t-10381.5,x*1000,e*1000,i,'HJD '+(2450000+t)])),-4,4,2,'Dimming (millimagnitudes)','Days from HJD 2460381.5');
+ chart('dip',data.short.flatMap(([t,x,y])=>[[24*(t-10046.5),x,0,0,'Weighted'],[24*(t-10046.5),y,0,1,'Aperture']]),-12,12,6,'Residual loss (electrons/s)','Hours from HJD 2460046.5',true);
+ chart('trends',a.sectors.flatMap(([t,s,x,e,y,f])=>[[2000+(t-1545)/365.25,x,e,0,'Sector '+s],[2000+(t-1545)/365.25,y,f,1,'Sector '+s]]),2018,2026,2,'Eclipse signal (electrons/s)','Year');
+ el('metric').textContent=a.sectors.length+' sectors · Slope '+a.raw.toFixed(3)+' · Adjusted '+a.adjusted.toFixed(3)+' electrons/s per year';
+ el('sensitivity').textContent=a.stable?'Both exposure-adjusted reductions keep the previous trend direction when any one sector is omitted.':'This trend is sensitive to exposure adjustment or the removal of a sector.'
+}
+sel.onchange=render;el('next').onclick=()=>{sel.selectedIndex=(sel.selectedIndex+1)%data.stars.length;render()};window.onresize=render;render();
+</script></html>

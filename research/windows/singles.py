@@ -5,6 +5,10 @@ from fields import *
 
 def search(r):
     t, m, e = series(r.name)
+    return detect(r, t, m, e)
+
+
+def detect(r, t, m, e):
     sel = t >= 9700
     if sel.sum() < 850:
         return []

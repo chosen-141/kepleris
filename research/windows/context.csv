@@ -1,0 +1,9 @@
+service,request,status,excerpt
+TIC,https://tapvizier.cds.unistra.fr/TAPVizieR/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+5+TIC%2CRAJ2000%2CDEJ2000%2CTmag%2CGAIA+FROM+%22IV%2F39%2Ftic82%22+WHERE+1%3Dcontains%28point%28%27ICRS%27%2CRAJ2000%2CDEJ2000%29%2Ccircle%28%27ICRS%27%2C77.4156667%2C-68.9081944%2C0.003%29%29,503,
+SIMBAD,https://simbad.cds.unistra.fr/simbad/sim-tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+5+main_id%2Cra%2Cdec%2Cotype%2Cnbref+FROM+basic+WHERE+1%3Dcontains%28point%28%27ICRS%27%2Cra%2Cdec%29%2Ccircle%28%27ICRS%27%2C77.4156667%2C-68.9081944%2C0.003%29%29,404,
+Harvard,"https://simbad.cfa.harvard.edu/simbad/sim-tap/sync SELECT TOP 5 main_id,ra,dec,otype,nbref FROM basic WHERE 1=contains(point('ICRS',ra,dec),circle('ICRS',77.4156667,-68.9081944,0.003))",response,"main_id,ra,dec,otype,nbref
+""OGLE LMC-SC11 331582"",77.41561359002,-68.90816612127,""EB*"",8
+"
+NASA,"https://exoplanetarchive.ipac.caltech.edu/TAP/sync select pl_name,ra,dec from pscomppars where 1=contains(point('ICRS',ra,dec),circle('ICRS',77.4156667,-68.9081944,0.003))",response,"pl_name,ra,dec
+"
+TIC_MAST,https://mast.stsci.edu/vo-tap/api/v0.1/tic/sync,ReadTimeout,

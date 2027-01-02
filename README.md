@@ -1,5 +1,9 @@
 # KEPLERIS
 
+[Three dips roughly 1,007 days apart?](research/windows/README.md) · [Compare OGLE and TESS](https://chosen-141.github.io/kepleris/windows.html)
+
+Two declines in TESS images line up with a 2024 OGLE event toward the known binary OGLE-LMC-ECL-08817. A 2004 observation challenges a strict recurrence. The physical source and period remain uncertain.
+
 [Changing eclipse depths in 47 Magellanic binaries](research/depth/README.md) · [Interactive explorer](https://chosen-141.github.io/kepleris/depth.html)
 
 [New TESS and Kepler results](REVIEW.md) · [Explore the independent timing measurements](https://chosen-141.github.io/kepleris/#phaseCheck)
