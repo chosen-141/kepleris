@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KEPLERIS · Changing eclipses</title>
+<style>
+*{box-sizing:border-box}body{max-width:970px;margin:auto;background:#0b1622;color:#f5f8fa;font:16px/1.55 system-ui;padding:3vw 5vw 5em}a{color:#7fe4ce}nav{display:flex;justify-content:space-between;border-bottom:1px solid #355063;padding-bottom:16px}nav a{text-decoration:none}h1{font-size:clamp(32px,5vw,54px);letter-spacing:-.04em;line-height:1.05}p{color:#c4d1dd;max-width:78ch}label{display:block;font-size:13px;color:#a6bac9}select{background:#142739;color:white;padding:12px;max-width:100%;border:1px solid #537083;border-radius:4px;font-size:17px;margin:5px 0}section{border-top:1px solid #345268;margin-top:24px}h2{font-size:20px;margin-bottom:6px}#status{color:#7fe4ce;font-weight:600;margin:12px 0}.small{font-size:14px}svg{width:100%;display:block}#stats{font-variant-numeric:tabular-nums}.blue{color:#83c6ff}.orange{color:#ffbd71}button{background:transparent;border:1px solid #547687;border-radius:4px;padding:10px 14px;color:white;cursor:pointer}button:hover{background:#183955}footer{border-top:1px solid #355063;padding-top:20px;margin-top:30px}
+</style>
+<nav><a href="./">KEPLERIS / Atlas</a><a href="https://github.com/chosen-141/kepleris/tree/main/research/depth">Methods &amp; data</a></nav>
+<h1>When eclipses fade</h1>
+<p>Both eclipses in a binary can change together. Follow 35 candidates and 12 previously flagged systems in the Magellanic Clouds. The observations can show a change in light. They cannot identify a third star on their own.</p>
+<label for="target">OGLE catalogue identifier</label><select id="target"></select>
+<button id="next">Next →</button>
+<div id="status" aria-live="polite"></div><div id="stats"></div>
+<section><h2>How much light was lost?</h2><span class="blue">● Primary</span> &nbsp; <span class="orange">◆ Secondary</span>
+<div id="optical"></div><p class="small">I-band eclipse amplitudes as percentages of the median flux in each OGLE survey phase. Larger values mean deeper eclipses. Points show yearly fits with approximate one-error bars. Sparse or poorly sampled years can be missing. Values near or below zero can reflect measurement noise.</p></section>
+<section><h2>What did TESS see?</h2><div id="space"></div>
+<p class="small">Low-noise outliers are excluded. Each point estimates the combined eclipse signal in one TESS sector in electrons per second. The two surveys use different units. Crowding and camera response can affect the trend. Hover over a point for its value.</p></section>
+<section><h2>Did the pattern predict other observations?</h2><p id="test"></p><p class="small">This check withholds one V-band observing year at a time. The comparison allows timing drift and changing brightness outside eclipse. The separate V test also checks statistical strength and sensitivity to removing years. The TESS label uses the first and last three sectors only.</p></section>
+<footer>OGLE · NASA TESS / MAST · KEPLERIS<br><a href="https://github.com/chosen-141/kepleris/blob/main/research/depth/README.md">Read the evidence and limitations</a></footer>
+<script>
+const stars=DATA_HERE,el=id=>document.getElementById(id),sel=el('target');
+stars.forEach((s,i)=>sel.add(new Option(s.name,i)));
+function draw(id,pts,unit){
+ const box=el(id);if(!pts.length){box.textContent='No sector data in this study.';return}
+ let w=Math.max(290,box.clientWidth),h=255,l=52,r=w-22,b=210;
+ let times=pts.map(p=>p[0]),mn=Math.min(...times)-.35,mx=Math.max(...times)+.35;
+ let top=Math.max(.01,...pts.map(p=>p[1]+p[2])),bot=Math.min(0,...pts.map(p=>p[1]-p[2]));
+ const X=t=>l+(t-mn)/(mx-mn)*(r-l),Y=y=>b-(y-bot)/(top-bot)*(b-30);
+ let s='<svg role="img" aria-label="'+unit+' by year" viewBox="0 0 '+w+' '+h+'"><g fill="#b2ccda" font-size="12"><text x="2" y="14">'+unit+'</text>';
+ for(let i=0;i<=4;i++){let v=bot+i*(top-bot)/4,y=Y(v);s+='<path stroke="#30485d" d="M'+l+' '+y+'H'+r+'"/><text text-anchor="end" x="45" y="'+(y+4)+'">'+v.toFixed(1)+'</text>'}
+ let step=Math.max(1,Math.ceil((mx-mn)*62/(r-l)));
+ for(let yr=Math.ceil(mn);yr<=mx;yr+=step)s+='<text text-anchor="middle" x="'+X(yr)+'" y="235">'+yr+'</text>';
+ for(let [t,v,e,k,label] of pts){let x=X(t),y=Y(v),c=['#83c6ff','#ffbd71','#7fe4ce'][k];s+='<g fill="'+c+'"><title>'+label+' · '+t.toFixed(2)+' · '+v.toFixed(2)+' ± '+e.toFixed(2)+'</title><path stroke="'+c+'" d="M'+x+' '+Y(v-e)+'V'+Y(v+e)+'"/>'+(k===1?'<path d="M'+x+' '+(y-5)+'l5 5 -5 5 -5 -5Z"/>':'<circle cx="'+x+'" cy="'+y+'" r="4"/>')+'</g>'}
+ box.innerHTML=s+'</g></svg>'
+}
+const year=t=>2000+(t-1545)/365.25;
+function render(){let a=stars[sel.selectedIndex];el('status').textContent=a.status;el('stats').textContent='Period '+a.period+' days · '+a.n.toLocaleString()+' OGLE-IV I observations';
+ draw('optical',a.i.flatMap(([t,x,y,e,f])=>[[year(t),100*x,100*e,0,'Primary'],[year(t),100*y,100*f,1,'Secondary']]),'Flux lost (%)');
+ draw('space',a.t.map(([t,x,e,k])=>[year(t),x,e,2,'Sector '+k]),'Signal (e⁻/s)');
+ el('test').textContent='Adding the eclipse trend '+(a.gain>0?'reduced':'increased')+' held-out V-band loss by '+Math.abs(a.gain)+'% relative to the timing model.'}
+sel.onchange=render;el('next').onclick=()=>{sel.selectedIndex=(sel.selectedIndex+1)%stars.length;render()};window.onresize=render;render();
+</script></html>
