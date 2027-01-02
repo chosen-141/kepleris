@@ -9,6 +9,8 @@ from scipy.ndimage import gaussian_filter1d
 
 def phot(r, band):
     t, y, s = series(getattr(r, "Index", None) or r.name, band)
+    if not len(t):
+        return t, t, y, s
     f = 10 ** (-0.4 * (y - np.median(y)))
     return t, ((t - r.E) / r.P + 0.5) % 1 - 0.5, f, s * f * 0.921
 
